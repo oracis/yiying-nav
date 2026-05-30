@@ -1,0 +1,6375 @@
+{
+  "meta": {
+    "title": "全网优质资源大合集",
+    "subtitle": "电子书 · 漫画 · 影视 · 游戏 · 音乐 · 学习资料 · 办公软件",
+    "updated": "2026-05"
+  },
+  "categories": [
+    {
+      "id": "ebooks",
+      "name": "电子书合集",
+      "icon": "fa-book",
+      "color": "#165DFF"
+    },
+    {
+      "id": "games",
+      "name": "游戏合集",
+      "icon": "fa-gamepad",
+      "color": "#EF4444"
+    },
+    {
+      "id": "music",
+      "name": "音乐合集",
+      "icon": "fa-music",
+      "color": "#6366F1"
+    },
+    {
+      "id": "software",
+      "name": "手机/电脑软件",
+      "icon": "fa-laptop-code",
+      "color": "#374151"
+    },
+    {
+      "id": "study",
+      "name": "学习资料",
+      "icon": "fa-graduation-cap",
+      "color": "#16A34A"
+    },
+    {
+      "id": "biancheng",
+      "name": "编程资源",
+      "icon": "fa-code",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "fuye",
+      "name": "副业项目",
+      "icon": "fa-chart-line",
+      "color": "#10B981"
+    },
+    {
+      "id": "xunlei",
+      "name": "迅雷资源",
+      "icon": "fa-bolt",
+      "color": "#6366F1"
+    }
+  ],
+  "ebooks": [
+    {
+      "title": "Z-Library客户端（2026最新版）",
+      "link": "https://pan.quark.cn/s/883b0d8d883b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Olib开源图书（Win+安卓，Zlib无限下载器）",
+      "link": "https://pan.quark.cn/s/23da72b910d3",
+      "platform": "夸克"
+    },
+    {
+      "title": "安娜的档案客户端",
+      "link": "https://pan.quark.cn/s/e9fae4259281",
+      "platform": "夸克"
+    },
+    {
+      "title": "天涯神贴1000篇（精华贴PDF）",
+      "link": "https://pan.xunlei.com/s/VOSxaOjTVxQzSPYjb5eJ4GuWA1?pwd=gxtm",
+      "platform": "迅雷"
+    },
+    {
+      "title": "毛选集 全五卷（电子书+有声听书）",
+      "link": "https://pan.quark.cn/s/1465f44154f7",
+      "platform": "夸克"
+    },
+    {
+      "title": "邵鑫精读四大名著系列",
+      "link": "https://pan.baidu.com/s/1R-ZRwuL7QXonb1KyiDWzqw?pwd=abh2",
+      "platform": "百度"
+    },
+    {
+      "title": "金瓶梅书籍合集及品评",
+      "link": "https://pan.quark.cn/s/a72c5df7c039",
+      "platform": "夸克"
+    },
+    {
+      "title": "百家讲坛最全合集",
+      "link": "https://pan.quark.cn/s/391624bbfb58",
+      "platform": "夸克"
+    },
+    {
+      "title": "Zlibrary官方入口|镜像入口",
+      "link": "https://znew.pages.dev/",
+      "platform": "夸克"
+    },
+    {
+      "title": "网友汇总的电子书网站大全",
+      "link": "https://appxiazai.pages.dev/",
+      "platform": "夸克"
+    },
+    {
+      "title": "Zlibrary客户端下载【夸克网盘】",
+      "link": "https://pan.quark.cn/s/7d4d9ad42ed0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Zlibrary客户端下载【迅雷网盘】",
+      "link": "https://pan.xunlei.com/s/VOiInEkvW0MlZWIgdwD7J6EhA1?pwd=bumk",
+      "platform": "夸克"
+    },
+    {
+      "title": "zlibrary无限下载工具：OLIB图书馆安装包 ",
+      "link": "https://pan.quark.cn/s/050dd1dcf462",
+      "platform": "夸克"
+    },
+    {
+      "title": "Z-Lib网站电子书库种子(约1800万册)含目录索引",
+      "link": "https://pan.quark.cn/s/bf2c543e5673",
+      "platform": "夸克"
+    },
+    {
+      "title": "安娜的档案客户端（Windows版本）",
+      "link": "https://pan.quark.cn/s/c706ff9b778c",
+      "platform": "夸克"
+    },
+    {
+      "title": "天涯神贴1000篇精华帖",
+      "link": "https://pan.xunlei.com/s/VOSxaOjTVxQzSPYjb5eJ4GuWA1?pwd=gxtm",
+      "platform": "夸克"
+    },
+    {
+      "title": "毛选集 全卷【电子书+有声书】",
+      "link": "https://pan.quark.cn/s/1465f44154f7",
+      "platform": "夸克"
+    },
+    {
+      "title": "邓小平文选",
+      "link": "https://pan.quark.cn/s/84f168fb16f4",
+      "platform": "夸克"
+    },
+    {
+      "title": "邵鑫精读四大名著",
+      "link": "https://pan.baidu.com/s/1R-ZRwuL7QXonb1KyiDWzqw?pwd=abh2",
+      "platform": "夸克"
+    },
+    {
+      "title": "王德峰讲《道德经》《庄子》",
+      "link": "https://pan.quark.cn/s/bdcf9201ec27",
+      "platform": "夸克"
+    },
+    {
+      "title": "金瓶梅书籍合集及品评珍藏版（高清无码）",
+      "link": "https://pan.quark.cn/s/486ec13d0cd7",
+      "platform": "夸克"
+    },
+    {
+      "title": "全网最全的珍藏图鉴系列大全",
+      "link": "https://pan.quark.cn/s/0ee78ad8d129",
+      "platform": "夸克"
+    },
+    {
+      "title": "中小学生课外经典书",
+      "link": "https://pan.quark.cn/s/30d3b1a2b88c",
+      "platform": "夸克"
+    }
+  ],
+  "games": [
+    {
+      "title": "Switch游戏大库+模拟器",
+      "link": "https://pan.quark.cn/s/a40c40419171",
+      "platform": "夸克"
+    },
+    {
+      "title": "PC端游白嫖中文游戏大全",
+      "link": "https://pan.quark.cn/s/25d81c4f6102",
+      "platform": "夸克"
+    },
+    {
+      "title": "红警/帝国/植物大战单机集",
+      "link": "https://pan.quark.cn/s/e58d70bd45c3",
+      "platform": "夸克"
+    },
+    {
+      "title": "FC/MD/SFC家用机游戏集",
+      "link": "https://pan.quark.cn/s/e784c4bb4c29",
+      "platform": "夸克"
+    },
+    {
+      "title": "任天堂3DS/WSC掌机合集",
+      "link": "https://pan.quark.cn/s/09a6557c0c76",
+      "platform": "夸克"
+    },
+    {
+      "title": "PSV/PSP/GBA精品中文集",
+      "link": "https://pan.quark.cn/s/2624d0491201",
+      "platform": "夸克"
+    },
+    {
+      "title": "帝国时代 历代全版本合集",
+      "link": "https://pan.quark.cn/s/1ecbbf617e5b",
+      "platform": "夸克"
+    },
+    {
+      "title": "超1000+电脑|单机手游合辑",
+      "link": "https://wendeng.pages.dev/youxi",
+      "platform": "文档"
+    },
+    {
+      "title": "【中文游戏合集】PSV+PS1+PS2+SS+PSP+NDS+3DS+ps3+GBA+GB+GBC+wii【11.1TB】",
+      "link": "https://pan.quark.cn/s/2624d0491201",
+      "platform": "夸克"
+    },
+    {
+      "title": "手游游戏（Tap破解等大合集）",
+      "link": "https://pan.quark.cn/s/d218cc1e33c8",
+      "platform": "夸克"
+    },
+    {
+      "title": "老男人游戏（家机|掌机|任天堂等大合集）",
+      "link": "https://pan.quark.cn/s/bcea2638fd7c",
+      "platform": "夸克"
+    },
+    {
+      "title": "最远的边陲 官方中文 v0.8.2P2",
+      "link": "https://pan.quark.cn/s/c30acca3f89d",
+      "platform": "夸克"
+    },
+    {
+      "title": "虚构世界 Figment 官方中文 v1.6.0",
+      "link": "https://pan.quark.cn/s/65d5dd51a274",
+      "platform": "夸克"
+    },
+    {
+      "title": "死灵保安 官方中文 v1.1.6",
+      "link": "https://pan.quark.cn/s/5eef3d6e0099",
+      "platform": "夸克"
+    },
+    {
+      "title": "战匠杜沃 官方中文 v1.1.7",
+      "link": "https://pan.quark.cn/s/55f47eecf309",
+      "platform": "夸克"
+    },
+    {
+      "title": "末日求生 豪华中文 v1.25.0.2775",
+      "link": "https://pan.quark.cn/s/9740965fc3c9",
+      "platform": "夸克"
+    },
+    {
+      "title": "最远的边陲 官方中文 v0.9.0 初始存档版",
+      "link": "https://pan.quark.cn/s/ad3cc394d194",
+      "platform": "夸克"
+    },
+    {
+      "title": "死亡细胞 豪华中文 v34.3 重返恶魔城DLC",
+      "link": "https://pan.quark.cn/s/5ebc6a6636e0",
+      "platform": "夸克"
+    },
+    {
+      "title": "重装机犬 正式版 官方中文 v1.0",
+      "link": "https://pan.quark.cn/s/529545f0718d",
+      "platform": "夸克"
+    },
+    {
+      "title": "地下蚁国 官方中文 v0.31005",
+      "link": "https://pan.quark.cn/s/3e4b405f0d11",
+      "platform": "夸克"
+    },
+    {
+      "title": "寄梦远方 SEASON 官方中文 v123728",
+      "link": "https://pan.quark.cn/s/ba6c3bf1ecb4",
+      "platform": "夸克"
+    },
+    {
+      "title": "冰与火之舞 豪华中文 Build.10827262",
+      "link": "https://pan.quark.cn/s/204c22f68fbe",
+      "platform": "夸克"
+    },
+    {
+      "title": "地狱边境 官方中文 v20230109",
+      "link": "https://pan.quark.cn/s/563d8e02bc23",
+      "platform": "夸克"
+    },
+    {
+      "title": "这是我的战争完全版 豪华中文收藏版 v6.0.7.5",
+      "link": "https://pan.quark.cn/s/8c490836688b",
+      "platform": "夸克"
+    },
+    {
+      "title": "死亡细胞 豪华中文 v33HF2-联动重返恶魔城",
+      "link": "https://pan.quark.cn/s/39be0cc2c052",
+      "platform": "夸克"
+    },
+    {
+      "title": "公理边缘2 官方中文 v10518417",
+      "link": "https://pan.quark.cn/s/ed5699364fcb",
+      "platform": "夸克"
+    },
+    {
+      "title": "小兵带步枪 豪华中文 v1.97",
+      "link": "https://pan.quark.cn/s/7b7865cef4fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "梦幻引擎：游牧城市 官方中文 v0.11.478",
+      "link": "https://pan.quark.cn/s/3d982e200532",
+      "platform": "夸克"
+    },
+    {
+      "title": "药剂工艺：炼金术士模拟器 官方中文收藏版 v1.0.5",
+      "link": "https://pan.quark.cn/s/b569e423d8c9",
+      "platform": "夸克"
+    },
+    {
+      "title": "哆啦A梦牧场物语 自然王国与和乐家人 豪华中文",
+      "link": "https://pan.quark.cn/s/4eb4f7b1408c",
+      "platform": "夸克"
+    },
+    {
+      "title": "三角战略 豪华中文 Build.9842040",
+      "link": "https://pan.quark.cn/s/0d96de3bb3af",
+      "platform": "夸克"
+    },
+    {
+      "title": "派对杀手 Party Hard 豪华中文收藏版 v1.4.038",
+      "link": "https://pan.quark.cn/s/232648ba81b5",
+      "platform": "夸克"
+    },
+    {
+      "title": "餐瘾地城 官方中文 v1.4.2.13",
+      "link": "https://pan.quark.cn/s/0598fe4cdcf1",
+      "platform": "夸克"
+    },
+    {
+      "title": "新星之地 Nova Lands 豪华中文 v1.0.14",
+      "link": "https://pan.quark.cn/s/ba51a0840a31",
+      "platform": "夸克"
+    },
+    {
+      "title": "维多利亚3 Victoria 3 豪华中文 v1.3.1",
+      "link": "https://pan.quark.cn/s/a031c9c2132c",
+      "platform": "夸克"
+    },
+    {
+      "title": "缺氧：眼冒金星 正式版 官方中文 v20221216",
+      "link": "https://pan.quark.cn/s/27e393d08bde",
+      "platform": "夸克"
+    },
+    {
+      "title": "银河破裂者 豪华中文 v11380935",
+      "link": "https://pan.quark.cn/s/0a35e007723e",
+      "platform": "夸克"
+    },
+    {
+      "title": "历史巨轮 Through the Ages 豪华中文 v2.19.823",
+      "link": "https://pan.quark.cn/s/4ac0c034eddb",
+      "platform": "夸克"
+    },
+    {
+      "title": "纳瓦斯 Narvas 官方中文 Build.9461339",
+      "link": "https://pan.quark.cn/s/afd8b523be41",
+      "platform": "夸克"
+    },
+    {
+      "title": "双面教父 官方中文 v1.0.1.9",
+      "link": "https://pan.quark.cn/s/838100c67ef0",
+      "platform": "夸克"
+    },
+    {
+      "title": "野餐大冒险 豪华中文收藏版 v1.0.5",
+      "link": "https://pan.quark.cn/s/e455f9552f4f",
+      "platform": "夸克"
+    },
+    {
+      "title": "八方旅人 歧路旅人 官方中文收藏版",
+      "link": "https://pan.quark.cn/s/c93e99d69871",
+      "platform": "夸克"
+    },
+    {
+      "title": "泰坦工业 官方中文 v1.0.1",
+      "link": "https://pan.quark.cn/s/c95f1dcd48e7",
+      "platform": "夸克"
+    },
+    {
+      "title": "移形换位 Shift Happens 官方中文收藏版 v1.2",
+      "link": "https://pan.quark.cn/s/8d4f6fd48e33",
+      "platform": "夸克"
+    },
+    {
+      "title": "侏罗纪世界：进化 豪华中文收藏版 v1.12.4.52769",
+      "link": "https://pan.quark.cn/s/07f59a9a590d",
+      "platform": "夸克"
+    },
+    {
+      "title": "海鼠诅咒 官方中文 v1.0.19",
+      "link": "https://pan.quark.cn/s/d5781f6634fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "侠盗猎车手：罪恶都市重制版 中文版",
+      "link": "https://pan.quark.cn/s/a13d09cd9dd4",
+      "platform": "夸克"
+    },
+    {
+      "title": "铁锤守卫：周年纪念版 官方中文 v11938386",
+      "link": "https://pan.quark.cn/s/70ee6890bcbd",
+      "platform": "夸克"
+    },
+    {
+      "title": "火炬之光2 Torchlight II 官方中文收藏版 v1.25.9.5b",
+      "link": "https://pan.quark.cn/s/51c9632d4299",
+      "platform": "夸克"
+    },
+    {
+      "title": "刀剑神域-异绊集结",
+      "link": "https://pan.quark.cn/s/bbf1e00ff6e8",
+      "platform": "夸克"
+    },
+    {
+      "title": "废土帝国：人类复兴 官方中文 v0.6.356",
+      "link": "https://pan.quark.cn/s/6af467e644de",
+      "platform": "夸克"
+    },
+    {
+      "title": "荒野大镖客2：救赎",
+      "link": "https://pan.quark.cn/s/ad304fcfe8d5",
+      "platform": "夸克"
+    },
+    {
+      "title": "巴尔多 猫头鹰守卫者 官方中文 Build.10469116",
+      "link": "https://pan.quark.cn/s/e62070575dc5",
+      "platform": "夸克"
+    },
+    {
+      "title": "潜水员戴夫 官方中文 v0.6.1.532",
+      "link": "https://pan.quark.cn/s/9d346a176e6b",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔法门：英雄交锋决定版 官方中文 v1.0",
+      "link": "https://pan.quark.cn/s/af21ec3c49e5",
+      "platform": "夸克"
+    },
+    {
+      "title": "看门狗3：军团 v1.5.6 中文版",
+      "link": "https://pan.quark.cn/s/a8d02762125f",
+      "platform": "夸克"
+    },
+    {
+      "title": "面容 Visage 豪华中文收藏版 v3.04",
+      "link": "https://pan.quark.cn/s/5ac1a13fcbf5",
+      "platform": "夸克"
+    },
+    {
+      "title": "高殿战记 豪华中文 v1.3.7",
+      "link": "https://pan.quark.cn/s/800cdc9176fd",
+      "platform": "夸克"
+    },
+    {
+      "title": "废墟图书馆 官方中文收藏版 v1.1.0.6a13",
+      "link": "https://pan.quark.cn/s/b26c22f77e42",
+      "platform": "夸克"
+    },
+    {
+      "title": "忍者神龟：施莱德的复仇 官方中文收藏版",
+      "link": "https://pan.quark.cn/s/7cd77512a22a",
+      "platform": "夸克"
+    },
+    {
+      "title": "拼贴冒险传 正式版 v1.0 官方中文",
+      "link": "https://pan.quark.cn/s/8eff887e7b86",
+      "platform": "夸克"
+    },
+    {
+      "title": "森派竞技场 官方中文 v11485859",
+      "link": "https://pan.quark.cn/s/902249d01975",
+      "platform": "夸克"
+    },
+    {
+      "title": "GRIS 豪华中文收藏版 v1.03",
+      "link": "https://pan.quark.cn/s/757bd530cd77",
+      "platform": "夸克"
+    },
+    {
+      "title": "禁闭求生 豪华中文 v1.2.0.4091",
+      "link": "https://pan.quark.cn/s/0cd520f5de87",
+      "platform": "夸克"
+    },
+    {
+      "title": "地痞街区 Streets of Rogue 豪华中文 v98.2",
+      "link": "https://pan.quark.cn/s/27332c341299",
+      "platform": "夸克"
+    },
+    {
+      "title": "气球塔防6 官方中文 v35.1",
+      "link": "https://pan.quark.cn/s/2c558f5b8b5b",
+      "platform": "夸克"
+    },
+    {
+      "title": "纸境奇缘 官方中文 v1.4.1g",
+      "link": "https://pan.quark.cn/s/d9199b73b67c",
+      "platform": "夸克"
+    },
+    {
+      "title": "欧洲卡车模拟2 豪华中文 v1.47.2.6s",
+      "link": "https://pan.quark.cn/s/5dde99298202",
+      "platform": "夸克"
+    },
+    {
+      "title": "隐迹渐现 Pentiment 官方中文 v1.2.1711",
+      "link": "https://pan.quark.cn/s/e9c9e940dfea",
+      "platform": "夸克"
+    },
+    {
+      "title": "夜族崛起 V Rising 豪华中文 v0.6.1.57247",
+      "link": "https://pan.quark.cn/s/1381eeb46f49",
+      "platform": "夸克"
+    },
+    {
+      "title": "割草模拟器 豪华中文收藏版 v9294871",
+      "link": "https://pan.quark.cn/s/df3bac76bbda",
+      "platform": "夸克"
+    },
+    {
+      "title": "蔚蓝 Celeste 豪华中文收藏版 v1.4.0",
+      "link": "https://pan.quark.cn/s/aeaf66dbbb10",
+      "platform": "夸克"
+    },
+    {
+      "title": "超级炸弹人R2 官方中文 v1.2.0",
+      "link": "https://pan.quark.cn/s/b674836cb0a8",
+      "platform": "夸克"
+    },
+    {
+      "title": "沉没之地 官方中文 v0.1.34",
+      "link": "https://pan.quark.cn/s/ed861a99f06a",
+      "platform": "夸克"
+    },
+    {
+      "title": "长途旅行 The Long Drive 官方中文",
+      "link": "https://pan.quark.cn/s/5b53a43cb309",
+      "platform": "夸克"
+    },
+    {
+      "title": "哥布林弹球 Peglin 官方中文 v0.9.22",
+      "link": "https://pan.quark.cn/s/1053be32251d",
+      "platform": "夸克"
+    },
+    {
+      "title": "维多利亚3 Victoria 3 豪华中文 v1.3.1 (1)",
+      "link": "https://pan.quark.cn/s/0979cecd678b",
+      "platform": "夸克"
+    },
+    {
+      "title": "世界树的迷宫3星海的访客HD重制版",
+      "link": "https://pan.quark.cn/s/7c8a8cb05afc",
+      "platform": "夸克"
+    },
+    {
+      "title": "世界树的迷宫3星海的访客HD重制版 (备用)",
+      "link": "https://pan.quark.cn/s/3ef147518f47",
+      "platform": "夸克"
+    },
+    {
+      "title": "ONI 鬼族武者立志传 官方中文",
+      "link": "https://pan.quark.cn/s/49e71d49fb96",
+      "platform": "夸克"
+    },
+    {
+      "title": "火炬之光2 Torchlight II 收藏版 (1)",
+      "link": "https://pan.quark.cn/s/c440fbe38bee",
+      "platform": "夸克"
+    },
+    {
+      "title": "旧世界 官方中文 v1.0.65077",
+      "link": "https://pan.quark.cn/s/fd9ea05098c3",
+      "platform": "夸克"
+    },
+    {
+      "title": "动物园之星 豪华中文收藏版 v1.2.5.63260",
+      "link": "https://pan.quark.cn/s/510468d3cdcf",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑客义警 豪华中文收藏版 v1.0.6-595",
+      "link": "https://pan.quark.cn/s/385e105151a7",
+      "platform": "夸克"
+    },
+    {
+      "title": "盾墙 Shieldwall 官方中文 v1.0",
+      "link": "https://pan.quark.cn/s/4f6e434adeea",
+      "platform": "夸克"
+    },
+    {
+      "title": "最远的边陲 官方中文 v0.8.1P1",
+      "link": "https://pan.quark.cn/s/ef8e613aebb3",
+      "platform": "夸克"
+    },
+    {
+      "title": "要战便战 官方中文 v0.9.87r",
+      "link": "https://pan.quark.cn/s/c7d391b4d968",
+      "platform": "夸克"
+    },
+    {
+      "title": "要战便战 官方中文 v0.9.87r (备用)",
+      "link": "https://pan.quark.cn/s/8417498878c8",
+      "platform": "夸克"
+    },
+    {
+      "title": "英灵神殿 豪华中文 v0.217.12",
+      "link": "https://pan.quark.cn/s/cf50c36da3b1",
+      "platform": "夸克"
+    },
+    {
+      "title": "信使 豪华中文收藏版 v2.0.4",
+      "link": "https://pan.quark.cn/s/7f004c6c59aa",
+      "platform": "夸克"
+    },
+    {
+      "title": "边缘世界 环世界 豪华中文 v1.4.3704",
+      "link": "https://pan.quark.cn/s/3c3c17443095",
+      "platform": "夸克"
+    },
+    {
+      "title": "最后的咒语 先兆已至 官方中文 v1.0.2.8",
+      "link": "https://pan.quark.cn/s/fc1266a112ea",
+      "platform": "夸克"
+    },
+    {
+      "title": "渔帆暗涌 豪华中文 v1.0.3",
+      "link": "https://pan.quark.cn/s/3841d0510ef9",
+      "platform": "夸克"
+    },
+    {
+      "title": "绝地潜兵(地狱潜者) 豪华中文收藏版",
+      "link": "https://pan.quark.cn/s/d4a0ca08d2e0",
+      "platform": "夸克"
+    },
+    {
+      "title": "潜水员戴夫 豪华中文 v1.0.0.1055",
+      "link": "https://pan.quark.cn/s/ddede1fb9f71",
+      "platform": "夸克"
+    },
+    {
+      "title": "无垠之心 豪华中文收藏版 v1.0.31.0",
+      "link": "https://pan.quark.cn/s/a61a2c0abf52",
+      "platform": "夸克"
+    },
+    {
+      "title": "征服之歌 支持者版 官方中文 v0.81.0",
+      "link": "https://pan.quark.cn/s/7fbed6e5f00c",
+      "platform": "夸克"
+    },
+    {
+      "title": "泰坦工业 官方中文 v1.0.1 (1)",
+      "link": "https://pan.quark.cn/s/e43910e4aab2",
+      "platform": "夸克"
+    },
+    {
+      "title": "王国：两位君主 豪华中文收藏版 v1.1.18",
+      "link": "https://pan.quark.cn/s/f91a6e7454b1",
+      "platform": "夸克"
+    },
+    {
+      "title": "穹顶守护者 官方中文 v2.3HF3",
+      "link": "https://pan.quark.cn/s/91e98aad08dc",
+      "platform": "夸克"
+    },
+    {
+      "title": "GRIS 豪华中文收藏版 v1(1).03",
+      "link": "https://pan.quark.cn/s/bdd958d524a3",
+      "platform": "夸克"
+    },
+    {
+      "title": "狼奔豕突2：消失的信号 官方中文 v1.2.14",
+      "link": "https://pan.quark.cn/s/b8f27c81fcce",
+      "platform": "夸克"
+    },
+    {
+      "title": "波提：字节国度大冒险 官方中文",
+      "link": "https://pan.quark.cn/s/dd0d67bd5dd6",
+      "platform": "夸克"
+    },
+    {
+      "title": "这是我的战争完全版 收藏版 v11326037",
+      "link": "https://pan.quark.cn/s/7b5043d5f3bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "这是我的战争完全版 收藏版 v11326037 (1)",
+      "link": "https://pan.quark.cn/s/c1afad031780",
+      "platform": "夸克"
+    },
+    {
+      "title": "迷失 Stray 官方中文 v1.5.368",
+      "link": "https://pan.quark.cn/s/f9ae51f3b141",
+      "platform": "夸克"
+    },
+    {
+      "title": "地狱卡牌 Hellcard 官方中文 v0.5.230218",
+      "link": "https://pan.quark.cn/s/85cda0892bf9",
+      "platform": "夸克"
+    },
+    {
+      "title": "群星 豪华中文 v3.8.4.1",
+      "link": "https://pan.quark.cn/s/7074702130d2",
+      "platform": "夸克"
+    },
+    {
+      "title": "城堡破坏者 官方中文收藏版 v2.8",
+      "link": "https://pan.quark.cn/s/de2aa192b2ed",
+      "platform": "夸克"
+    },
+    {
+      "title": "灵魂变种 官方中文 v1.1.1",
+      "link": "https://pan.quark.cn/s/2240f0156f23",
+      "platform": "夸克"
+    },
+    {
+      "title": "女巫 Noita 豪华中文 v20230820",
+      "link": "https://pan.quark.cn/s/fade7f52b4ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "茶杯头 豪华中文收藏版 v1.3.4",
+      "link": "https://pan.quark.cn/s/a4cda383e97a",
+      "platform": "夸克"
+    },
+    {
+      "title": "部落幸存者 官方中文 v1.0.34.23",
+      "link": "https://pan.quark.cn/s/bc08b020a6d1",
+      "platform": "夸克"
+    },
+    {
+      "title": "像素黑暗史 官方中文 v1.50.7",
+      "link": "https://pan.quark.cn/s/9b895deda5dc",
+      "platform": "夸克"
+    },
+    {
+      "title": "亚托莉：我挚爱的时光 官方中文收藏版",
+      "link": "https://pan.quark.cn/s/61cbe13786cd",
+      "platform": "夸克"
+    },
+    {
+      "title": "横跨方尖碑 豪华中文 v1.2.01",
+      "link": "https://pan.quark.cn/s/0cd9eeab21bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "哥布林弹球 Peglin 官方中文 v0.9.25",
+      "link": "https://pan.quark.cn/s/4d997ac3657b",
+      "platform": "夸克"
+    },
+    {
+      "title": "苍翼：混沌效应 官方中文 v1.0.0.59498",
+      "link": "https://pan.quark.cn/s/7fb8f3d2aed0",
+      "platform": "夸克"
+    },
+    {
+      "title": "哆啦A梦 牧场物语 自然王国 官方中文",
+      "link": "https://pan.quark.cn/s/37e5eefc84dd",
+      "platform": "夸克"
+    },
+    {
+      "title": "超级食肉男孩：永无止境 豪华中文 v6480",
+      "link": "https://pan.quark.cn/s/12036c6e1dcc",
+      "platform": "夸克"
+    },
+    {
+      "title": "漫漫长夜 豪华中文 v2.10",
+      "link": "https://pan.quark.cn/s/fd3bd9c82b08",
+      "platform": "夸克"
+    },
+    {
+      "title": "像素哥3 McPixel 3 官方中文 v1.0.38",
+      "link": "https://pan.quark.cn/s/20a791c39633",
+      "platform": "夸克"
+    },
+    {
+      "title": "主播女孩重度依赖 官方中文 v1.2.0",
+      "link": "https://pan.quark.cn/s/34d43da1041b",
+      "platform": "夸克"
+    },
+    {
+      "title": "又一个僵尸幸存者 官方中文 v0.3.3",
+      "link": "https://pan.quark.cn/s/fc9c682c1144",
+      "platform": "夸克"
+    },
+    {
+      "title": "没人拯救世界 冰封熔炉 官方中文",
+      "link": "https://pan.quark.cn/s/606f554e005c",
+      "platform": "夸克"
+    },
+    {
+      "title": "战斗原始人 重制版 官方中文",
+      "link": "https://pan.quark.cn/s/203514e5a8fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "又一个僵尸幸存者 官方中文 v0.3.2",
+      "link": "https://pan.quark.cn/s/c336c48c2fb5",
+      "platform": "夸克"
+    },
+    {
+      "title": "哈迪斯杀出地狱 官方中文收藏版 v1.38290.3",
+      "link": "https://pan.quark.cn/s/880db9f45ae8",
+      "platform": "夸克"
+    },
+    {
+      "title": "矮人军团自走棋 官方中文 v1.1.2",
+      "link": "https://pan.quark.cn/s/cc1be0dedcaf",
+      "platform": "夸克"
+    },
+    {
+      "title": "渔帆暗涌 豪华中文 v1.2.0",
+      "link": "https://pan.quark.cn/s/1b67be07b178",
+      "platform": "夸克"
+    },
+    {
+      "title": "层叠世界(堆叠大陆) Stacklands 豪华中文",
+      "link": "https://pan.quark.cn/s/5ad9b5e093ef",
+      "platform": "夸克"
+    },
+    {
+      "title": "城市天际线 豪华中文 v1.16.1.F2",
+      "link": "https://pan.quark.cn/s/f2539d100a57",
+      "platform": "夸克"
+    },
+    {
+      "title": "城市天际线 豪华中文 v1.16.1.F2 (备用)",
+      "link": "https://pan.quark.cn/s/1022763c9ccb",
+      "platform": "夸克"
+    },
+    {
+      "title": "史诗战斗幻想5 官方中文 v2.1.1",
+      "link": "https://pan.quark.cn/s/ae3f6dd3ae7a",
+      "platform": "夸克"
+    },
+    {
+      "title": "雨世界 Rain World 豪华中文 v1.9.07b",
+      "link": "https://pan.quark.cn/s/e1d0d8fbe624",
+      "platform": "夸克"
+    },
+    {
+      "title": "神之亵渎2 渎神2 官方中文 v1.1.0",
+      "link": "https://pan.quark.cn/s/07718bf99541",
+      "platform": "夸克"
+    },
+    {
+      "title": "符文工厂3 豪华中文 v1.0.0",
+      "link": "https://pan.quark.cn/s/a8ce2ef60b6d",
+      "platform": "夸克"
+    },
+    {
+      "title": "艾迪芬奇的记忆 官方中文收藏版 v1.0",
+      "link": "https://pan.quark.cn/s/8558f8b92ddd",
+      "platform": "夸克"
+    },
+    {
+      "title": "脑叶公司怪物管理模拟 收藏版 v1.0.2.13f1",
+      "link": "https://pan.quark.cn/s/08102030e5c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "TFM：先民 官方中文 v0.5.14",
+      "link": "https://pan.quark.cn/s/978bbfdb811a",
+      "platform": "夸克"
+    },
+    {
+      "title": "重返深渊 官方中文 v20230108",
+      "link": "https://pan.quark.cn/s/3de9c785034c",
+      "platform": "夸克"
+    },
+    {
+      "title": "十字军之王3 豪华中文 v1.10.1",
+      "link": "https://pan.quark.cn/s/af8bae1d9f78",
+      "platform": "夸克"
+    },
+    {
+      "title": "神之亵渎 渎神 豪华中文收藏版 v4.0.67.50827",
+      "link": "https://pan.quark.cn/s/4b5ca4278f95",
+      "platform": "夸克"
+    },
+    {
+      "title": "又一个僵尸幸存者 官方中文 v0.2.1",
+      "link": "https://pan.quark.cn/s/39bcbce2ff8e",
+      "platform": "夸克"
+    },
+    {
+      "title": "只有向上！Only Up! 官方中文",
+      "link": "https://pan.quark.cn/s/ee6ee31083d8",
+      "platform": "夸克"
+    },
+    {
+      "title": "帕夏时代 Roots of Pacha 官方中文 v1.0.11.1HF",
+      "link": "https://pan.quark.cn/s/4caab1d55c19",
+      "platform": "夸克"
+    },
+    {
+      "title": "超时空方舟 Chrono Ark 官方中文 v2.0 Alpha",
+      "link": "https://pan.quark.cn/s/52eb40b1bcdd",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑暗之魂：重制版 官方中文收藏版 v1.04",
+      "link": "https://pan.quark.cn/s/e10424e6273d",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑暗之魂：重制版 官方中文收藏版 v1.04 (备用)",
+      "link": "https://pan.quark.cn/s/b41be910507f",
+      "platform": "夸克"
+    },
+    {
+      "title": "超级鸡马 官方中文 v1.10.06",
+      "link": "https://pan.quark.cn/s/b84ac81f9178",
+      "platform": "夸克"
+    },
+    {
+      "title": "磁带妖怪 豪华中文 v1.2.0",
+      "link": "https://pan.quark.cn/s/8b62b727caad",
+      "platform": "夸克"
+    },
+    {
+      "title": "风暴之城 官方中文 v0.42.3R",
+      "link": "https://pan.quark.cn/s/91244f81cc16",
+      "platform": "夸克"
+    },
+    {
+      "title": "暗黑地牢2 豪华中文 v1.01.53364",
+      "link": "https://pan.quark.cn/s/46e76279937b",
+      "platform": "夸克"
+    },
+    {
+      "title": "流浪汉模拟器 官方中文 v3.5.09a",
+      "link": "https://pan.quark.cn/s/02ad9b85c825",
+      "platform": "夸克"
+    },
+    {
+      "title": "狩夜人 Hunt the Night 官方中文",
+      "link": "https://pan.quark.cn/s/78a0faa477de",
+      "platform": "夸克"
+    },
+    {
+      "title": "战争传说 Wartales 正式版 官方中文 v1.0.25390",
+      "link": "https://pan.quark.cn/s/9f455bf63d72",
+      "platform": "夸克"
+    },
+    {
+      "title": "模拟农场22 豪华中文 v1.9.1.0",
+      "link": "https://pan.quark.cn/s/50c41e41ddef",
+      "platform": "夸克"
+    },
+    {
+      "title": "深海迷航：冰点之下 官方中文 v20230317",
+      "link": "https://pan.quark.cn/s/8f57f86e7ee8",
+      "platform": "夸克"
+    },
+    {
+      "title": "地下矿工(矿坑之下) UnderMine 官方中文收藏版 v1.2.1.14",
+      "link": "https://pan.quark.cn/s/944ff974e3f7",
+      "platform": "夸克"
+    },
+    {
+      "title": "魂降(降灵) Spiritfall 官方中文 v0.5.24",
+      "link": "https://pan.quark.cn/s/1b0c73cbc5e2",
+      "platform": "夸克"
+    },
+    {
+      "title": "云端掠影 豪华中文 v1.0.0 全DLC",
+      "link": "https://pan.quark.cn/s/fa85e79d4e62",
+      "platform": "夸克"
+    },
+    {
+      "title": "星之海 豪华中文 v1.0.46059",
+      "link": "https://pan.quark.cn/s/1ff88ae2604d",
+      "platform": "夸克"
+    },
+    {
+      "title": "闪避刺客 官方中文 v1.0.25 深渊天险",
+      "link": "https://pan.quark.cn/s/8a362f4d3a96",
+      "platform": "夸克"
+    },
+    {
+      "title": "卡牌生存：热带岛屿 v1.02m 中文版",
+      "link": "https://pan.quark.cn/s/14646e3ac5db",
+      "platform": "夸克"
+    },
+    {
+      "title": "传送门2 Portal 2 豪华中文 v20230314 全DLC",
+      "link": "https://pan.quark.cn/s/1f8ed2035d56",
+      "platform": "夸克"
+    },
+    {
+      "title": "布兰博：山丘之王 豪华中文 v11395309 全DLC",
+      "link": "https://pan.quark.cn/s/668e5ee0326a",
+      "platform": "夸克"
+    },
+    {
+      "title": "寓言之地 官方中文 v0.94",
+      "link": "https://pan.quark.cn/s/7688dd3a169c",
+      "platform": "夸克"
+    },
+    {
+      "title": "向左一点 A Little to the Left 豪华中文 v2.0.6 全DLC",
+      "link": "https://pan.quark.cn/s/ef7a76db9fbe",
+      "platform": "夸克"
+    },
+    {
+      "title": "僵尸毁灭工程 官方中文 v41.78(1).16",
+      "link": "https://pan.quark.cn/s/1c17e8a63693",
+      "platform": "夸克"
+    },
+    {
+      "title": "极速骑行4 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/f2862e939185",
+      "platform": "夸克"
+    },
+    {
+      "title": "王牌与冒险 官方中文 v1.012",
+      "link": "https://pan.quark.cn/s/2bd99b8810a0",
+      "platform": "夸克"
+    },
+    {
+      "title": "地铁：逃离 官方中文 免安装版",
+      "link": "https://pan.quark.cn/s/e64d901b4576",
+      "platform": "夸克"
+    },
+    {
+      "title": "幽灵线：东京 官方中文版",
+      "link": "https://pan.quark.cn/s/079b4512dc2d",
+      "platform": "夸克"
+    },
+    {
+      "title": "领地人生：林中村落 官方中文 v1.1.6814",
+      "link": "https://pan.quark.cn/s/61eed12e0d30",
+      "platform": "夸克"
+    },
+    {
+      "title": "钢铁雄心4 官方中文版",
+      "link": "https://pan.quark.cn/s/7b44163d5063",
+      "platform": "夸克"
+    },
+    {
+      "title": "装甲核心6：境界天火 官方中文版",
+      "link": "https://pan.quark.cn/s/b3ee34c5c990",
+      "platform": "夸克"
+    },
+    {
+      "title": "你好邻居2 豪华中文 v1.1.34.0 全DLC",
+      "link": "https://pan.quark.cn/s/b54ed4dfa8a7",
+      "platform": "夸克"
+    },
+    {
+      "title": "生化变种 中文免安装版",
+      "link": "https://pan.quark.cn/s/dc0598ba9092",
+      "platform": "夸克"
+    },
+    {
+      "title": "小偷模拟器 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/45222cceec79",
+      "platform": "夸克"
+    },
+    {
+      "title": "寂静岭4：闭室 简体中文汉化版",
+      "link": "https://pan.quark.cn/s/0bd81f8a1f11",
+      "platform": "夸克"
+    },
+    {
+      "title": "虐杀原形系列 1+2 汉化合集",
+      "link": "https://pan.quark.cn/s/73e4d0b709ef",
+      "platform": "夸克"
+    },
+    {
+      "title": "霸王2 中文免安装版",
+      "link": "https://pan.quark.cn/s/f36b888b6f9c",
+      "platform": "夸克"
+    },
+    {
+      "title": "帝国时代1~4 决定版全系列合集",
+      "link": "https://pan.quark.cn/s/2464559b1d5e",
+      "platform": "夸克"
+    },
+    {
+      "title": "空洞骑士 豪华中文收藏版 v1.5.78 全DLC",
+      "link": "https://pan.quark.cn/s/b0ccc8aa06e2",
+      "platform": "夸克"
+    },
+    {
+      "title": "北加尔(北境之地) 豪华中文 v3.1.5 全DLC",
+      "link": "https://pan.quark.cn/s/1ba33fc93326",
+      "platform": "夸克"
+    },
+    {
+      "title": "北加尔(北境之地) 豪华中文 v3.1.5 备用",
+      "link": "https://pan.quark.cn/s/b748537127ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "僵尸世界大战 官方中文版",
+      "link": "https://pan.quark.cn/s/659330828d2f",
+      "platform": "夸克"
+    },
+    {
+      "title": "十字军之王3 皇家版 中文版",
+      "link": "https://pan.quark.cn/s/446cb2c95b1d",
+      "platform": "夸克"
+    },
+    {
+      "title": "猎天使魔女 简体中文硬盘版",
+      "link": "https://pan.quark.cn/s/a91c1f9ef419",
+      "platform": "夸克"
+    },
+    {
+      "title": "咩咩启示录 豪华中文 v1.1.1.150 全DLC",
+      "link": "https://pan.quark.cn/s/8ec96782872a",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑暗之魂3 免安装中英文豪华版",
+      "link": "https://pan.quark.cn/s/c58f9b67c6b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "龙之矛 豪华中文 v1.014HF 全DLC",
+      "link": "https://pan.quark.cn/s/12d136019a71",
+      "platform": "夸克"
+    },
+    {
+      "title": "乐高积木传说 豪华中文 v1.6.r19417 全DLC",
+      "link": "https://pan.quark.cn/s/7199a8cd71e8",
+      "platform": "夸克"
+    },
+    {
+      "title": "三维弹球 经典Windows版",
+      "link": "https://pan.quark.cn/s/5a28c132451f",
+      "platform": "夸克"
+    },
+    {
+      "title": "十字军之王3 标准版",
+      "link": "https://pan.quark.cn/s/08298075ace1",
+      "platform": "夸克"
+    },
+    {
+      "title": "信长之野望：新生 威力加强版",
+      "link": "https://pan.quark.cn/s/43baf03db413",
+      "platform": "夸克"
+    },
+    {
+      "title": "国家崛起：之爱国战争 中文版",
+      "link": "https://pan.quark.cn/s/c96fc2452ccf",
+      "platform": "夸克"
+    },
+    {
+      "title": "暗黑破坏神1+2 经典版合集",
+      "link": "https://pan.quark.cn/s/d74dac1e17ed",
+      "platform": "夸克"
+    },
+    {
+      "title": "饥荒联机版 官方中文 v548021",
+      "link": "https://pan.quark.cn/s/d453c64620b8",
+      "platform": "夸克"
+    },
+    {
+      "title": "伊始之地 Terra Nil 豪华中文 v1.0.1",
+      "link": "https://pan.quark.cn/s/3b1ba09f434a",
+      "platform": "夸克"
+    },
+    {
+      "title": "雷电3 x MIKADO MANIAX 官方中文版",
+      "link": "https://pan.quark.cn/s/be41f234d472",
+      "platform": "夸克"
+    },
+    {
+      "title": "丧尸洞穴 Zombotron 官方中文收藏版 v1.2.1",
+      "link": "https://pan.quark.cn/s/d2de4c2ddb10",
+      "platform": "夸克"
+    },
+    {
+      "title": "仙剑奇侠传全系列 1-7合集",
+      "link": "https://pan.quark.cn/s/ed5878bef4f6",
+      "platform": "夸克"
+    },
+    {
+      "title": "重返神秘岛 汉化中文收藏版 v1.03",
+      "link": "https://pan.quark.cn/s/7e6614616592",
+      "platform": "夸克"
+    },
+    {
+      "title": "沙丘：香料战争 Dune: Spice Wars",
+      "link": "https://pan.quark.cn/s/dec8f2e8d541",
+      "platform": "夸克"
+    },
+    {
+      "title": "中世纪王朝 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/dd93a2a2f5e4",
+      "platform": "夸克"
+    },
+    {
+      "title": "真三国无双全系列 (1)",
+      "link": "https://pan.quark.cn/s/16d9c666299b",
+      "platform": "夸克"
+    },
+    {
+      "title": "苍翼：混沌效应 官方中文 v1.0.0.61791",
+      "link": "https://pan.quark.cn/s/0f0c3bb1cd08",
+      "platform": "夸克"
+    },
+    {
+      "title": "光环：无限 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/7f54eb130abb",
+      "platform": "夸克"
+    },
+    {
+      "title": "小小梦魇2 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/b6cb70941632",
+      "platform": "夸克"
+    },
+    {
+      "title": "层层恐惧3 (2023) 官方中文版",
+      "link": "https://pan.quark.cn/s/1e8e08b99795",
+      "platform": "夸克"
+    },
+    {
+      "title": "怪物猎人：崛起 官方中文版",
+      "link": "https://pan.quark.cn/s/d2c498a1e2fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "茶杯头 Cuphead 官方中文版",
+      "link": "https://pan.quark.cn/s/30a96b57b036",
+      "platform": "夸克"
+    },
+    {
+      "title": "明星三缺一系列 经典合集",
+      "link": "https://pan.quark.cn/s/1dafd243eb20",
+      "platform": "夸克"
+    },
+    {
+      "title": "怒之铁拳4 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/e9840905bbae",
+      "platform": "夸克"
+    },
+    {
+      "title": "红警全系列合集 (含各种MOD版本)",
+      "link": "https://pan.quark.cn/s/8c7a6c98f09c",
+      "platform": "夸克"
+    },
+    {
+      "title": "FPV无人机模拟器 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/fc0de592e808",
+      "platform": "夸克"
+    },
+    {
+      "title": "大航海时代1-3 经典汉化合集",
+      "link": "https://pan.quark.cn/s/67324f8cb744",
+      "platform": "夸克"
+    },
+    {
+      "title": "红色警戒2-重聚2023 兼容重制版",
+      "link": "https://pan.quark.cn/s/df34b08e0cfe",
+      "platform": "夸克"
+    },
+    {
+      "title": "信长之野望16：新生 威力加强版 备用",
+      "link": "https://pan.quark.cn/s/ce22a71dbce4",
+      "platform": "夸克"
+    },
+    {
+      "title": "钢铁雄心3 汉化完整版",
+      "link": "https://pan.quark.cn/s/2304ba1073ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "过山车之星 豪华中文版",
+      "link": "https://pan.quark.cn/s/375cd51cdaba",
+      "platform": "夸克"
+    },
+    {
+      "title": "铁路帝国2 官方中文版",
+      "link": "https://pan.quark.cn/s/8a6e079eb690",
+      "platform": "夸克"
+    },
+    {
+      "title": "古墓丽影全系列 1-11合集",
+      "link": "https://pan.quark.cn/s/62981164ba7b",
+      "platform": "夸克"
+    },
+    {
+      "title": "森林之子 Sons of the Forest 官方中文版",
+      "link": "https://pan.quark.cn/s/88aa9c50ed77",
+      "platform": "夸克"
+    },
+    {
+      "title": "街头霸王5：冠军版 官方中文版",
+      "link": "https://pan.quark.cn/s/d2373f81871f",
+      "platform": "夸克"
+    },
+    {
+      "title": "王国保卫战系列 (前四部合集)",
+      "link": "https://pan.quark.cn/s/febae3c1cedc",
+      "platform": "夸克"
+    },
+    {
+      "title": "旧世界 官方中文 v1.0.65077 全DLC",
+      "link": "https://pan.quark.cn/s/ac3175283a64",
+      "platform": "夸克"
+    },
+    {
+      "title": "文明6 豪华版全DLC 中文版",
+      "link": "https://pan.quark.cn/s/1d15f541ecca",
+      "platform": "夸克"
+    },
+    {
+      "title": "孢子 Spore 完整版 含全DLC",
+      "link": "https://pan.quark.cn/s/c28ff59d3a43",
+      "platform": "夸克"
+    },
+    {
+      "title": "命令与征服：重制版 官方中文版",
+      "link": "https://pan.quark.cn/s/e08ac322a5b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "命令与征服：重制版 备用链接",
+      "link": "https://pan.quark.cn/s/69ad2649eb3b",
+      "platform": "夸克"
+    },
+    {
+      "title": "海狸浮生记 豪华中文 v0.4.1.1 全DLC",
+      "link": "https://pan.quark.cn/s/13c515119e8e",
+      "platform": "夸克"
+    },
+    {
+      "title": "极速骑行5 RIDE 5 官方中文版",
+      "link": "https://pan.quark.cn/s/33af67bac9ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "阎罗：冬柏传 官方中文 Build.10174198",
+      "link": "https://pan.quark.cn/s/072f980864a5",
+      "platform": "夸克"
+    },
+    {
+      "title": "鬼泣全系列 1-5 汉化合集",
+      "link": "https://pan.quark.cn/s/58dedd6fe99e",
+      "platform": "夸克"
+    },
+    {
+      "title": "鬼泣全系列 备用链接",
+      "link": "https://pan.quark.cn/s/6bd0c7d89b6e",
+      "platform": "夸克"
+    },
+    {
+      "title": "地平线：零之曙光 完整版 官方中文",
+      "link": "https://pan.quark.cn/s/6063aa76e702",
+      "platform": "夸克"
+    },
+    {
+      "title": "汽车修理工模拟2021 官方中文版",
+      "link": "https://pan.quark.cn/s/322ca0c8130e",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国群英传系列 1-8合集",
+      "link": "https://pan.quark.cn/s/6398d5e10f52",
+      "platform": "夸克"
+    },
+    {
+      "title": "ELEX II 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/83453f45250b",
+      "platform": "夸克"
+    },
+    {
+      "title": "零：濡鸦之巫女 4K数字豪华版 全DLC",
+      "link": "https://pan.quark.cn/s/61db69b74a4a",
+      "platform": "夸克"
+    },
+    {
+      "title": "八方旅人/歧路旅人 官方中文版",
+      "link": "https://pan.quark.cn/s/36c7cedbdcda",
+      "platform": "夸克"
+    },
+    {
+      "title": "傲世三国系列 1+2合集",
+      "link": "https://pan.quark.cn/s/d336b3c85f2f",
+      "platform": "夸克"
+    },
+    {
+      "title": "废土帝国：人类复兴 官方中文版",
+      "link": "https://pan.quark.cn/s/f0ee95a1bffe",
+      "platform": "夸克"
+    },
+    {
+      "title": "烈火战车4 POSTAL 4: No Regerts",
+      "link": "https://pan.quark.cn/s/ff48c3c9b004",
+      "platform": "夸克"
+    },
+    {
+      "title": "巫师3：狂猎 完全版 官方中文版",
+      "link": "https://pan.quark.cn/s/a6561f06cc02",
+      "platform": "夸克"
+    },
+    {
+      "title": "深海迷航 (美丽水世界) 官方中文版",
+      "link": "https://pan.quark.cn/s/0dabf6f26219",
+      "platform": "夸克"
+    },
+    {
+      "title": "渔帆暗涌 豪华中文 v1.0.4 全DLC",
+      "link": "https://pan.quark.cn/s/f37d1836e69a",
+      "platform": "夸克"
+    },
+    {
+      "title": "卡车越野赛模拟器 Heavy Duty Challenge",
+      "link": "https://pan.quark.cn/s/ba3fc7a04760",
+      "platform": "夸克"
+    },
+    {
+      "title": "植物大战僵尸全系列 合集资源",
+      "link": "https://pan.quark.cn/s/e9956c08c239",
+      "platform": "夸克"
+    },
+    {
+      "title": "疯狂之源 官方中文 v1.1.3 全DLC",
+      "link": "https://pan.quark.cn/s/e63e78c60eb5",
+      "platform": "夸克"
+    },
+    {
+      "title": "侏罗纪世界：进化2 豪华中文 v1.3.1.36069",
+      "link": "https://pan.quark.cn/s/c9c586c93835",
+      "platform": "夸克"
+    },
+    {
+      "title": "信长之野望12：革新 威力加强版",
+      "link": "https://pan.quark.cn/s/ddf4a175a6dd",
+      "platform": "夸克"
+    },
+    {
+      "title": "刺客信条：大革命 汉化中文版",
+      "link": "https://pan.quark.cn/s/cca16d94b6f6",
+      "platform": "夸克"
+    },
+    {
+      "title": "恶霸鲁尼：奖学金版 汉化版",
+      "link": "https://pan.quark.cn/s/9e3bf1624404",
+      "platform": "夸克"
+    },
+    {
+      "title": "狙击精英5 官方中文版",
+      "link": "https://pan.quark.cn/s/2a9ace0559b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "冰汽时代 (寒霜朋克) 完整版",
+      "link": "https://pan.quark.cn/s/ccdbcc907dcf",
+      "platform": "夸克"
+    },
+    {
+      "title": "怪物圣所 豪华中文 v2.1.0.35 全DLC",
+      "link": "https://pan.quark.cn/s/89f7147ee9c9",
+      "platform": "夸克"
+    },
+    {
+      "title": "最终幻想10/10-2 HD重制版",
+      "link": "https://pan.quark.cn/s/5e1031e70d71",
+      "platform": "夸克"
+    },
+    {
+      "title": "尼尔：机械纪元 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/530bc953563f",
+      "platform": "夸克"
+    },
+    {
+      "title": "使命召唤全系列 1-14合集",
+      "link": "https://pan.quark.cn/s/adce079cb79a",
+      "platform": "夸克"
+    },
+    {
+      "title": "侠盗猎车手 GTA系列合集",
+      "link": "https://pan.quark.cn/s/0327565e36da",
+      "platform": "夸克"
+    },
+    {
+      "title": "电锯惊魂 SAW 汉化简中收藏版",
+      "link": "https://pan.quark.cn/s/cb50cf3917a8",
+      "platform": "夸克"
+    },
+    {
+      "title": "血战上海滩 经典单机版",
+      "link": "https://pan.quark.cn/s/397dfd5b6c76",
+      "platform": "夸克"
+    },
+    {
+      "title": "血战上海滩 备用链接",
+      "link": "https://pan.quark.cn/s/e4974758bfa8",
+      "platform": "夸克"
+    },
+    {
+      "title": "武装原型：永恒 豪华中文收藏版 v66638",
+      "link": "https://pan.quark.cn/s/917977efbd1e",
+      "platform": "夸克"
+    },
+    {
+      "title": "戈德 豪华中文 v1.2.0.38299 全DLC",
+      "link": "https://pan.quark.cn/s/c907df49e56d",
+      "platform": "夸克"
+    },
+    {
+      "title": "人狼村之谜 豪华汉化简中收藏版",
+      "link": "https://pan.quark.cn/s/c7adbbd521b0",
+      "platform": "夸克"
+    },
+    {
+      "title": "日薄西山 官方中文 v12191964",
+      "link": "https://pan.quark.cn/s/4bfd6a59c925",
+      "platform": "夸克"
+    },
+    {
+      "title": "无人深空 豪华中文 v4.44 全DLC",
+      "link": "https://pan.quark.cn/s/d53cc2dde6e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "口袋妖怪全系列 (GB/GBA/NDS/3DS合集)",
+      "link": "https://pan.quark.cn/s/e17f17a0aa7c",
+      "platform": "夸克"
+    },
+    {
+      "title": "笨拙英雄 正式版 官方中文 v1.0.2",
+      "link": "https://pan.quark.cn/s/3e369b0d96c8",
+      "platform": "夸克"
+    },
+    {
+      "title": "沉没之地 官方中文 v0.1.31 可联机版",
+      "link": "https://pan.quark.cn/s/41b515109309",
+      "platform": "夸克"
+    },
+    {
+      "title": "断电协议 Blackout Protocol 官方中文",
+      "link": "https://pan.quark.cn/s/e1a478a51d3e",
+      "platform": "夸克"
+    },
+    {
+      "title": "暴力摩托2002 经典中文版",
+      "link": "https://pan.quark.cn/s/047223cf1acb",
+      "platform": "夸克"
+    },
+    {
+      "title": "缉私警察 豪华中文 禁运追击部队DLC",
+      "link": "https://pan.quark.cn/s/df81bef27328",
+      "platform": "夸克"
+    },
+    {
+      "title": "不动就会死 Move or Die 官方中文版",
+      "link": "https://pan.quark.cn/s/a90ae6276df6",
+      "platform": "夸克"
+    },
+    {
+      "title": "分离的温度 中文免安装版",
+      "link": "https://pan.quark.cn/s/dd80ff5cefd0",
+      "platform": "夸克"
+    },
+    {
+      "title": "绝境北方 官方中文收藏版 v20230209",
+      "link": "https://pan.quark.cn/s/422065ace255",
+      "platform": "夸克"
+    },
+    {
+      "title": "超阈限空间 Superliminal 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/2af0ef25da95",
+      "platform": "夸克"
+    },
+    {
+      "title": "毁灭全人类：重制版 中文免安装版",
+      "link": "https://pan.quark.cn/s/eae287f611b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "最终幻想1-6 像素复刻合集 中文版",
+      "link": "https://pan.quark.cn/s/c0f6b213ce84",
+      "platform": "夸克"
+    },
+    {
+      "title": "世界盒子：上帝模拟器 官方中文 v0.22.7",
+      "link": "https://pan.quark.cn/s/74c9e8b57c79",
+      "platform": "夸克"
+    },
+    {
+      "title": "真三国无双全系列 经典合集",
+      "link": "https://pan.quark.cn/s/2b840186dd7b",
+      "platform": "夸克"
+    },
+    {
+      "title": "奥日与黑暗森林 终极收藏版 汉化版",
+      "link": "https://pan.quark.cn/s/67631c3f16b2",
+      "platform": "夸克"
+    },
+    {
+      "title": "战神4 God of War 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/fe0432d32423",
+      "platform": "夸克"
+    },
+    {
+      "title": "主题医院 经典中文版",
+      "link": "https://pan.quark.cn/s/5c48e20805d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "星露谷物语 官方中文版",
+      "link": "https://pan.quark.cn/s/32b43157e252",
+      "platform": "夸克"
+    },
+    {
+      "title": "苍翼：混沌效应 官方中文 v1.0.0.60494",
+      "link": "https://pan.quark.cn/s/ffea728a5a95",
+      "platform": "夸克"
+    },
+    {
+      "title": "CS:GO 单机离线完整版",
+      "link": "https://pan.quark.cn/s/1966b36f54d6",
+      "platform": "夸克"
+    },
+    {
+      "title": "完蛋！我被美女包围了！官方中文版",
+      "link": "https://pan.quark.cn/s/95addc277bfe",
+      "platform": "夸克"
+    },
+    {
+      "title": "武士零 Katana ZERO 官方中文 v1.0.5",
+      "link": "https://pan.quark.cn/s/33f90caaaecc",
+      "platform": "夸克"
+    },
+    {
+      "title": "堡垒 Bastion 官方中文 v1.50436",
+      "link": "https://pan.quark.cn/s/3da5ee67470f",
+      "platform": "夸克"
+    },
+    {
+      "title": "世界汽车拉力锦标赛10 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/650810ceabf3",
+      "platform": "夸克"
+    },
+    {
+      "title": "战地模拟器 汉化简中收藏版 EA26",
+      "link": "https://pan.quark.cn/s/b51c4c73462d",
+      "platform": "夸克"
+    },
+    {
+      "title": "侠盗飞车经典合集 (1)",
+      "link": "https://pan.quark.cn/s/b14761ad6987",
+      "platform": "夸克"
+    },
+    {
+      "title": "血战缅甸 经典单机版",
+      "link": "https://pan.quark.cn/s/75d3b2979e5e",
+      "platform": "夸克"
+    },
+    {
+      "title": "蜘蛛纸牌 Windows 10/11 移植版",
+      "link": "https://pan.quark.cn/s/a8cbb822316a",
+      "platform": "夸克"
+    },
+    {
+      "title": "守墓人 豪华中文收藏版 v1.405 全DLC",
+      "link": "https://pan.quark.cn/s/95133d41f94d",
+      "platform": "夸克"
+    },
+    {
+      "title": "守墓人 备用链接",
+      "link": "https://pan.quark.cn/s/7e5683444176",
+      "platform": "夸克"
+    },
+    {
+      "title": "极品飞车全系列合集",
+      "link": "https://pan.quark.cn/s/aaac841bba53",
+      "platform": "夸克"
+    },
+    {
+      "title": "2020东京奥运 官方授权游戏 简体中文版",
+      "link": "https://pan.quark.cn/s/b671eee6984c",
+      "platform": "夸克"
+    },
+    {
+      "title": "三角洲部队6：黑鹰坠落+军刀部队",
+      "link": "https://pan.quark.cn/s/4f5ffb29e923",
+      "platform": "夸克"
+    },
+    {
+      "title": "百战天虫：重装上阵 汉化版",
+      "link": "https://pan.quark.cn/s/508cb5dc1ac0",
+      "platform": "夸克"
+    },
+    {
+      "title": "石油大亨 Turmoil 官方中文版",
+      "link": "https://pan.quark.cn/s/d99dd4427107",
+      "platform": "夸克"
+    },
+    {
+      "title": "精灵鼠传说 Ghost of a Tale 官方中文 v8.33",
+      "link": "https://pan.quark.cn/s/d90de0982126",
+      "platform": "夸克"
+    },
+    {
+      "title": "我是小鱼儿 I am Fish 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/59258a5810b4",
+      "platform": "夸克"
+    },
+    {
+      "title": "我是小鱼儿 备用链接",
+      "link": "https://pan.quark.cn/s/44ee83e9feb9",
+      "platform": "夸克"
+    },
+    {
+      "title": "无双大蛇全系列合集",
+      "link": "https://pan.quark.cn/s/44f8cd82c7bb",
+      "platform": "夸克"
+    },
+    {
+      "title": "陷阵之志 Into the Breach 官方中文 v1.2.88",
+      "link": "https://pan.quark.cn/s/d0230b62d864",
+      "platform": "夸克"
+    },
+    {
+      "title": "轩辕剑7 官方中文版",
+      "link": "https://pan.quark.cn/s/12fee216aca4",
+      "platform": "夸克"
+    },
+    {
+      "title": "如龙：极 中文免安装版",
+      "link": "https://pan.quark.cn/s/52a8d1728333",
+      "platform": "夸克"
+    },
+    {
+      "title": "FIFA 18 中英文免安装版",
+      "link": "https://pan.quark.cn/s/10496f062c62",
+      "platform": "夸克"
+    },
+    {
+      "title": "秋叶原之旅2：导演剪辑版 豪华中文 v1.0",
+      "link": "https://pan.quark.cn/s/b4527bc8ca8b",
+      "platform": "夸克"
+    },
+    {
+      "title": "赏金奇兵3 正式版 中文免安装版",
+      "link": "https://pan.quark.cn/s/6305e005bc81",
+      "platform": "夸克"
+    },
+    {
+      "title": "赏金奇兵3 备用链接",
+      "link": "https://pan.quark.cn/s/ecb001eeb619",
+      "platform": "夸克"
+    },
+    {
+      "title": "赏金奇兵1~3 全系列合集",
+      "link": "https://pan.quark.cn/s/6f9e606e6fd1",
+      "platform": "夸克"
+    },
+    {
+      "title": "偶像经理人 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/47137de2348f",
+      "platform": "夸克"
+    },
+    {
+      "title": "七日杀 7 Days to Die 官方中文版",
+      "link": "https://pan.quark.cn/s/5524bf007cc4",
+      "platform": "夸克"
+    },
+    {
+      "title": "刺客信条：黑旗+自由呐喊 汉化版",
+      "link": "https://pan.quark.cn/s/821b2db14b95",
+      "platform": "夸克"
+    },
+    {
+      "title": "狂热运输2 完整中文版",
+      "link": "https://pan.quark.cn/s/721082bfab92",
+      "platform": "夸克"
+    },
+    {
+      "title": "逆转裁判123：成步堂精选集 豪华中文版",
+      "link": "https://pan.quark.cn/s/c20802404030",
+      "platform": "夸克"
+    },
+    {
+      "title": "奇迹时代4 Age of Wonders 4 官方中文版",
+      "link": "https://pan.quark.cn/s/18f799cb9eea",
+      "platform": "夸克"
+    },
+    {
+      "title": "战锤系列 经典游戏合集",
+      "link": "https://pan.quark.cn/s/22eaf8c1109a",
+      "platform": "夸克"
+    },
+    {
+      "title": "全面战争传奇：不列颠王座 官方中文 v1.2.3",
+      "link": "https://pan.quark.cn/s/69028284574a",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国志全系列 1-14合集",
+      "link": "https://pan.quark.cn/s/ce1430175464",
+      "platform": "夸克"
+    },
+    {
+      "title": "实况足球2020 eFootball PES 2020",
+      "link": "https://pan.quark.cn/s/a1a7648933a6",
+      "platform": "夸克"
+    },
+    {
+      "title": "英雄无敌3 死亡阴影+高清重制版",
+      "link": "https://pan.quark.cn/s/693ed040d806",
+      "platform": "夸克"
+    },
+    {
+      "title": "如龙0 中文免安装版",
+      "link": "https://pan.quark.cn/s/8eb498f32acc",
+      "platform": "夸克"
+    },
+    {
+      "title": "大逆转裁判：编年史 英文免安装版",
+      "link": "https://pan.quark.cn/s/605362d94961",
+      "platform": "夸克"
+    },
+    {
+      "title": "龙之信条：黑暗觉者 中文完整版",
+      "link": "https://pan.quark.cn/s/9e2b31d58305",
+      "platform": "夸克"
+    },
+    {
+      "title": "酒馆大师 Tavern Master 官方中文 v1.6",
+      "link": "https://pan.quark.cn/s/bdaac0d90a4e",
+      "platform": "夸克"
+    },
+    {
+      "title": "落叶城 官方中文版",
+      "link": "https://pan.quark.cn/s/ff25e32773fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "生化危机3：重制版 中文免安装版",
+      "link": "https://pan.quark.cn/s/4c54dbd8a688",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国志11 威力加强版 经典汉化版",
+      "link": "https://pan.quark.cn/s/5b1bf2cd83b6",
+      "platform": "夸克"
+    },
+    {
+      "title": "里弗希恩牧场 汉化简中 v1.0.0.4",
+      "link": "https://pan.quark.cn/s/9655b0c974df",
+      "platform": "夸克"
+    },
+    {
+      "title": "海绵宝宝：争霸比基尼海滩 官方中文 v1.0.4",
+      "link": "https://pan.quark.cn/s/fb2abcc3cd4c",
+      "platform": "夸克"
+    },
+    {
+      "title": "地牢围攻2 简体中文收藏版 v2.30",
+      "link": "https://pan.quark.cn/s/6490f814d55d",
+      "platform": "夸克"
+    },
+    {
+      "title": "医院计划 官方中文版 (1)",
+      "link": "https://pan.quark.cn/s/0b0fa7c93b2d",
+      "platform": "夸克"
+    },
+    {
+      "title": "模拟大鹅 Untitled Goose Game 官方中文",
+      "link": "https://pan.quark.cn/s/58ed925cf6b1",
+      "platform": "夸克"
+    },
+    {
+      "title": "跑跑卡丁车 单机版",
+      "link": "https://pan.quark.cn/s/7fdff2c4f914",
+      "platform": "夸克"
+    },
+    {
+      "title": "大富翁全集 1-11合集资源",
+      "link": "https://pan.quark.cn/s/cf27aaf05def",
+      "platform": "夸克"
+    },
+    {
+      "title": "龙之信条：黑暗觉者 硬盘中文版",
+      "link": "https://pan.quark.cn/s/e47f15826c93",
+      "platform": "夸克"
+    },
+    {
+      "title": "传说之下 Undertale 豪华汉化版 v1.0.8",
+      "link": "https://pan.quark.cn/s/df0dc7842f01",
+      "platform": "夸克"
+    },
+    {
+      "title": "腐烂国度2：主宰版 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/bcef265eaa7f",
+      "platform": "夸克"
+    },
+    {
+      "title": "奥伯拉丁的回归 官方中文收藏版 v1.2.122",
+      "link": "https://pan.quark.cn/s/874da7a0e49c",
+      "platform": "夸克"
+    },
+    {
+      "title": "消逝的光芒2 Dying Light 2 v1.12.1",
+      "link": "https://pan.quark.cn/s/59415f9272a0",
+      "platform": "夸克"
+    },
+    {
+      "title": "祖玛的复仇 经典中文版",
+      "link": "https://pan.quark.cn/s/4b573cb5c27a",
+      "platform": "夸克"
+    },
+    {
+      "title": "钢铁师团2：钢铁汉子 Steel Division 2",
+      "link": "https://pan.quark.cn/s/807df00fa2cd",
+      "platform": "夸克"
+    },
+    {
+      "title": "饥荒 巨人的统治+船难+联机版",
+      "link": "https://pan.quark.cn/s/971b6d90112c",
+      "platform": "夸克"
+    },
+    {
+      "title": "斯诺克19 Snooker 19 英文版",
+      "link": "https://pan.quark.cn/s/3c942c225a80",
+      "platform": "夸克"
+    },
+    {
+      "title": "城堡破坏者 Castle Crashers 官方中文",
+      "link": "https://pan.quark.cn/s/07edc20e3fed",
+      "platform": "夸克"
+    },
+    {
+      "title": "领地：种田与征战 官方中文 v20230113",
+      "link": "https://pan.quark.cn/s/e6d45100c36d",
+      "platform": "夸克"
+    },
+    {
+      "title": "国家的崛起：传奇延续 中文版",
+      "link": "https://pan.quark.cn/s/157a0d7d2416",
+      "platform": "夸克"
+    },
+    {
+      "title": "半条命：Alyx 简体中文版 (非VR补丁)",
+      "link": "https://pan.quark.cn/s/6df2d078993d",
+      "platform": "夸克"
+    },
+    {
+      "title": "绝对征服 Vanquish 中文版",
+      "link": "https://pan.quark.cn/s/5f390e2930cd",
+      "platform": "夸克"
+    },
+    {
+      "title": "生化危机5：黄金版 官方中文版",
+      "link": "https://pan.quark.cn/s/83143934e82c",
+      "platform": "夸克"
+    },
+    {
+      "title": "绿色地狱 Green Hell 官方中文 v2.5.1",
+      "link": "https://pan.quark.cn/s/5aa94c7c44a6",
+      "platform": "夸克"
+    },
+    {
+      "title": "先祖：人类奥德赛 中文免安装版",
+      "link": "https://pan.quark.cn/s/79500a6174d9",
+      "platform": "夸克"
+    },
+    {
+      "title": "传奇单机 1.76复古经典版",
+      "link": "https://pan.quark.cn/s/ece262dde769",
+      "platform": "夸克"
+    },
+    {
+      "title": "牧场物语：美丽人生 豪华中文 v1.0.0",
+      "link": "https://pan.quark.cn/s/7ce2e8f63a01",
+      "platform": "夸克"
+    },
+    {
+      "title": "监狱模拟器 Prison Simulator 官方中文 v1.2.2.2",
+      "link": "https://pan.quark.cn/s/9b7581ea15d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "洛克人X DiVE 官方中文 v1.0.0",
+      "link": "https://pan.quark.cn/s/ac0f57b536c2",
+      "platform": "夸克"
+    },
+    {
+      "title": "扫雷 经典Windows移植版",
+      "link": "https://pan.quark.cn/s/547ae41224d7",
+      "platform": "夸克"
+    },
+    {
+      "title": "要塞传奇 官方中文版",
+      "link": "https://pan.quark.cn/s/71c7dadc55aa",
+      "platform": "夸克"
+    },
+    {
+      "title": "城市天际线 包含全DLC汉化版",
+      "link": "https://pan.quark.cn/s/32ccdfcfd038",
+      "platform": "夸克"
+    },
+    {
+      "title": "求生之路2 完整汉化版",
+      "link": "https://pan.quark.cn/s/1982324478da",
+      "platform": "夸克"
+    },
+    {
+      "title": "盟军敢死队3：高清复刻版 官方中文",
+      "link": "https://pan.quark.cn/s/71ff8fc8644a",
+      "platform": "夸克"
+    },
+    {
+      "title": "救赎死神 Redemption Reapers 官方中文 v1.4.1",
+      "link": "https://pan.quark.cn/s/3a98bb37709f",
+      "platform": "夸克"
+    },
+    {
+      "title": "死亡空间1 经典汉化版",
+      "link": "https://pan.quark.cn/s/5e7fc0d13e44",
+      "platform": "夸克"
+    },
+    {
+      "title": "里弗希恩牧场 汉化简中 v1.0.0 (1)",
+      "link": "https://pan.quark.cn/s/9b7c01196953",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔兽争霸3：重制版 官方中文版",
+      "link": "https://pan.quark.cn/s/841d2fe3761b",
+      "platform": "夸克"
+    },
+    {
+      "title": "领地人生：林中村落 备用链接",
+      "link": "https://pan.quark.cn/s/246d7507f3bf",
+      "platform": "夸克"
+    },
+    {
+      "title": "狂野西部时代 官方中文 v0.1.8251",
+      "link": "https://pan.quark.cn/s/4e2f2224b451",
+      "platform": "夸克"
+    },
+    {
+      "title": "剑士 Kenshi 官方中文版",
+      "link": "https://pan.quark.cn/s/a5f3013d9864",
+      "platform": "夸克"
+    },
+    {
+      "title": "镜之边缘 汉化简中收藏版 v1.0.1",
+      "link": "https://pan.quark.cn/s/4ff24411e9fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "只狼：影逝二度 官方中文版",
+      "link": "https://pan.quark.cn/s/3300622be89b",
+      "platform": "夸克"
+    },
+    {
+      "title": "迷瘴纪事 Miasma Chronicles 官方中文",
+      "link": "https://pan.quark.cn/s/8f871eeda127",
+      "platform": "夸克"
+    },
+    {
+      "title": "信长之野望11：天下创世 威力加强版",
+      "link": "https://pan.quark.cn/s/db73a7d01582",
+      "platform": "夸克"
+    },
+    {
+      "title": "恐龙快打 街机经典版",
+      "link": "https://pan.quark.cn/s/ee1a548082a0",
+      "platform": "夸克"
+    },
+    {
+      "title": "太阁立志传Ⅴ 经典汉化版",
+      "link": "https://pan.quark.cn/s/e4ab1c09dacf",
+      "platform": "夸克"
+    },
+    {
+      "title": "晶体管 Transistor 豪华中文收藏版 v1.50473",
+      "link": "https://pan.quark.cn/s/af2569f5076e",
+      "platform": "夸克"
+    },
+    {
+      "title": "漫威蜘蛛侠：重制版 官方中文 v2.217.1.0",
+      "link": "https://pan.quark.cn/s/512430c88717",
+      "platform": "夸克"
+    },
+    {
+      "title": "失忆症：地堡 The Bunker 官方中文版",
+      "link": "https://pan.quark.cn/s/8a950d302936",
+      "platform": "夸克"
+    },
+    {
+      "title": "闪客快打 1-7经典全集",
+      "link": "https://pan.quark.cn/s/1ffb04822497",
+      "platform": "夸克"
+    },
+    {
+      "title": "卡牌生存：热带岛屿 官方中文 v1.05o",
+      "link": "https://pan.quark.cn/s/24c1ceb45e74",
+      "platform": "夸克"
+    },
+    {
+      "title": "火影忍者：究极风暴4 官方中文版",
+      "link": "https://pan.quark.cn/s/b5f418c3cf0f",
+      "platform": "夸克"
+    },
+    {
+      "title": "土地掠夺者 Landgrabbers 汉化版",
+      "link": "https://pan.quark.cn/s/26a5e4baac58",
+      "platform": "夸克"
+    },
+    {
+      "title": "宠物连连看 经典合集",
+      "link": "https://pan.quark.cn/s/536f73331500",
+      "platform": "夸克"
+    },
+    {
+      "title": "真三国无双5 完整中文版",
+      "link": "https://pan.quark.cn/s/b4f172a7c9c5",
+      "platform": "夸克"
+    },
+    {
+      "title": "怪物猎人：世界 官方中文版",
+      "link": "https://pan.quark.cn/s/445095e4bfe2",
+      "platform": "夸克"
+    },
+    {
+      "title": "孤胆枪手2：重装上阵 汉化版",
+      "link": "https://pan.quark.cn/s/867dc0fbd832",
+      "platform": "夸克"
+    },
+    {
+      "title": "信长之野望14：创造 威力加强版",
+      "link": "https://pan.quark.cn/s/e0dfbf28f6b8",
+      "platform": "夸克"
+    },
+    {
+      "title": "恐鬼症 Phasmophobia 官方中文 v0.8.1.7",
+      "link": "https://pan.quark.cn/s/b32082b26329",
+      "platform": "夸克"
+    },
+    {
+      "title": "异形：坠入黑暗 Aliens: Dark Descent",
+      "link": "https://pan.quark.cn/s/b180aeb03117",
+      "platform": "夸克"
+    },
+    {
+      "title": "实况足球8 国际经典版",
+      "link": "https://pan.quark.cn/s/9df1a8e1c547",
+      "platform": "夸克"
+    },
+    {
+      "title": "求生之路1 完整汉化版",
+      "link": "https://pan.quark.cn/s/26a42d0d6b61",
+      "platform": "夸克"
+    },
+    {
+      "title": "超级炸弹人 R 2 官方中文版",
+      "link": "https://pan.quark.cn/s/d465aeba12da",
+      "platform": "夸克"
+    },
+    {
+      "title": "看门狗1 完整汉化版",
+      "link": "https://pan.quark.cn/s/0a140b3ea1de",
+      "platform": "夸克"
+    },
+    {
+      "title": "苍翼：混沌效应 标准版",
+      "link": "https://pan.quark.cn/s/015aa45f203c",
+      "platform": "夸克"
+    },
+    {
+      "title": "极品飞车18：宿敌 官方中文版",
+      "link": "https://pan.quark.cn/s/0f4742f2157a",
+      "platform": "夸克"
+    },
+    {
+      "title": "荣耀军营 One Military Camp 官方中文版",
+      "link": "https://pan.quark.cn/s/f2460778d223",
+      "platform": "夸克"
+    },
+    {
+      "title": "维多利亚2：黑暗之心 汉化完整版",
+      "link": "https://pan.quark.cn/s/528696a56fd6",
+      "platform": "夸克"
+    },
+    {
+      "title": "哆啦A梦大富翁 经典中文版",
+      "link": "https://pan.quark.cn/s/e820dc4e043e",
+      "platform": "夸克"
+    },
+    {
+      "title": "柯娜：精神之桥 官方中文版",
+      "link": "https://pan.quark.cn/s/df518039e660",
+      "platform": "夸克"
+    },
+    {
+      "title": "节奏医生 官方中文收藏版 v0.13.0",
+      "link": "https://pan.quark.cn/s/967641a62d05",
+      "platform": "夸克"
+    },
+    {
+      "title": "监狱模拟器 官方中文 v1.2.2 (1)",
+      "link": "https://pan.quark.cn/s/31d7b16286eb",
+      "platform": "夸克"
+    },
+    {
+      "title": "地平线追逐2 Horizon Chase 2",
+      "link": "https://pan.quark.cn/s/25125923fb2f",
+      "platform": "夸克"
+    },
+    {
+      "title": "红色警戒经典合集 (1)",
+      "link": "https://pan.quark.cn/s/f9aa209eec81",
+      "platform": "夸克"
+    },
+    {
+      "title": "红色警戒经典合集 (2)",
+      "link": "https://pan.quark.cn/s/cd9553f1367f",
+      "platform": "夸克"
+    },
+    {
+      "title": "红色警戒经典合集 (3)",
+      "link": "https://pan.quark.cn/s/85fe724915b3",
+      "platform": "夸克"
+    },
+    {
+      "title": "红色警戒经典合集 (4)",
+      "link": "https://pan.quark.cn/s/9e675689e97c",
+      "platform": "夸克"
+    },
+    {
+      "title": "以撒的结合：忏悔 官方中文版",
+      "link": "https://pan.quark.cn/s/7dd319cea7de",
+      "platform": "夸克"
+    },
+    {
+      "title": "缉私警察 豪华中文 备用链接",
+      "link": "https://pan.quark.cn/s/55c33662f2e2",
+      "platform": "夸克"
+    },
+    {
+      "title": "植物大战僵尸 3D版",
+      "link": "https://pan.quark.cn/s/39b93092a234",
+      "platform": "夸克"
+    },
+    {
+      "title": "铁血联盟3 Jagged Alliance 3 官方中文",
+      "link": "https://pan.quark.cn/s/2f693dd173ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "杀手2：沉默刺客 经典汉化版",
+      "link": "https://pan.quark.cn/s/153f9becfe50",
+      "platform": "夸克"
+    },
+    {
+      "title": "上古卷轴5：天际 周年纪念版 官方中文",
+      "link": "https://pan.quark.cn/s/1ea0e892a10c",
+      "platform": "夸克"
+    },
+    {
+      "title": "机甲战士5：雇佣兵 豪华汉化版 v1.1.338",
+      "link": "https://pan.quark.cn/s/cca1e0739b11",
+      "platform": "夸克"
+    },
+    {
+      "title": "看门狗2 官方中文版",
+      "link": "https://pan.quark.cn/s/77fc70b6a98e",
+      "platform": "夸克"
+    },
+    {
+      "title": "恐怖黎明：终极版 豪华中文 v1.1.9.8",
+      "link": "https://pan.quark.cn/s/75898baa8d84",
+      "platform": "夸克"
+    },
+    {
+      "title": "行尸走肉 Telltale 终极版 官方中文",
+      "link": "https://pan.quark.cn/s/504912d15c88",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔兽争霸3 冰封王座 经典1.24/1.27",
+      "link": "https://pan.quark.cn/s/d44a1a79ead5",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔兽争霸3 备用链接",
+      "link": "https://pan.quark.cn/s/35e05a77534f",
+      "platform": "夸克"
+    },
+    {
+      "title": "热血三国志：全员集合 官方中文版",
+      "link": "https://pan.quark.cn/s/515076aa5f1e",
+      "platform": "夸克"
+    },
+    {
+      "title": "猎天使魔女 官方中文版",
+      "link": "https://pan.quark.cn/s/7a68aa0c7b54",
+      "platform": "夸克"
+    },
+    {
+      "title": "地下城决斗 DNF Duel 官方中文版",
+      "link": "https://pan.quark.cn/s/7a05ba15471f",
+      "platform": "夸克"
+    },
+    {
+      "title": "钢铁战队 官方中文版",
+      "link": "https://pan.quark.cn/s/8a373237bdc8",
+      "platform": "夸克"
+    },
+    {
+      "title": "FIFA 12 经典汉化版",
+      "link": "https://pan.quark.cn/s/69a4efdff3c9",
+      "platform": "夸克"
+    },
+    {
+      "title": "传说之下 中文普通版",
+      "link": "https://pan.quark.cn/s/88da20624c80",
+      "platform": "夸克"
+    },
+    {
+      "title": "是男人就下100层 经典合集",
+      "link": "https://pan.quark.cn/s/26e0c5bc637f",
+      "platform": "夸克"
+    },
+    {
+      "title": "蜡笔小新：风起云涌! 官方中文 v1.0.0",
+      "link": "https://pan.quark.cn/s/f8680d1638c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "愤怒的小鸟 经典PC版合集",
+      "link": "https://pan.quark.cn/s/b3e30f228813",
+      "platform": "夸克"
+    },
+    {
+      "title": "龙珠Z：卡卡罗特 官方中文版",
+      "link": "https://pan.quark.cn/s/b82d5f8f5adf",
+      "platform": "夸克"
+    },
+    {
+      "title": "流星蝴蝶剑 9.07 经典完整版",
+      "link": "https://pan.quark.cn/s/403552f7ad80",
+      "platform": "夸克"
+    },
+    {
+      "title": "天外世界：太空人之选版",
+      "link": "https://pan.quark.cn/s/bf5689878ea3",
+      "platform": "夸克"
+    },
+    {
+      "title": "灵魂变种 官方中文 v1.1(1).1",
+      "link": "https://pan.quark.cn/s/f034d08f9f40",
+      "platform": "夸克"
+    },
+    {
+      "title": "VR特警 1-2 死亡之屋合集",
+      "link": "https://pan.quark.cn/s/a87104194558",
+      "platform": "夸克"
+    },
+    {
+      "title": "秘密潜入 1-2 经典汉化合集",
+      "link": "https://pan.quark.cn/s/a215adbe0c2f",
+      "platform": "夸克"
+    },
+    {
+      "title": "植物大战僵尸 年度版",
+      "link": "https://pan.quark.cn/s/2f2aa5b400b6",
+      "platform": "夸克"
+    },
+    {
+      "title": "僵尸枪手2：重装上阵 汉化版",
+      "link": "https://pan.quark.cn/s/63b14d73d37a",
+      "platform": "夸克"
+    },
+    {
+      "title": "FC游戏合集 6000合一",
+      "link": "https://pan.quark.cn/s/88c39af275a8",
+      "platform": "夸克"
+    },
+    {
+      "title": "末日求生 官方中文标准版",
+      "link": "https://pan.quark.cn/s/b64eeef674a9",
+      "platform": "夸克"
+    },
+    {
+      "title": "绿巨人2003 中文版",
+      "link": "https://pan.quark.cn/s/eb272a67f708",
+      "platform": "夸克"
+    },
+    {
+      "title": "大航海时代 1-4 经典全合集",
+      "link": "https://pan.quark.cn/s/cdb3a583aaaf",
+      "platform": "夸克"
+    },
+    {
+      "title": "杀戮尖塔 官方中文最终版",
+      "link": "https://pan.quark.cn/s/4fec0eec91e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "像素世界杯足球赛：终极版",
+      "link": "https://pan.quark.cn/s/d56177ceb639",
+      "platform": "夸克"
+    },
+    {
+      "title": "死亡细胞 官方中文基础版",
+      "link": "https://pan.quark.cn/s/bf281e5c8a9b",
+      "platform": "夸克"
+    },
+    {
+      "title": "战地1 完整汉化版",
+      "link": "https://pan.quark.cn/s/148b3f6fe30e",
+      "platform": "夸克"
+    },
+    {
+      "title": "整蛊邻居 1 经典中文版",
+      "link": "https://pan.quark.cn/s/7b3f91e1a9e1",
+      "platform": "夸克"
+    },
+    {
+      "title": "整蛊邻居 2 经典中文版",
+      "link": "https://pan.quark.cn/s/e458c173f231",
+      "platform": "夸克"
+    },
+    {
+      "title": "塞尔达传说：荒野之息 Cemu模拟版",
+      "link": "https://pan.quark.cn/s/24f254286c8c",
+      "platform": "夸克"
+    },
+    {
+      "title": "火炬之光 合体版 MOD整合版",
+      "link": "https://pan.quark.cn/s/d82eb586fed9",
+      "platform": "夸克"
+    },
+    {
+      "title": "炼狱神罚 官方中文版",
+      "link": "https://pan.quark.cn/s/7207c7d6e073",
+      "platform": "夸克"
+    },
+    {
+      "title": "黄金矿工 经典PC单机合集",
+      "link": "https://pan.quark.cn/s/acfa9f6e599b",
+      "platform": "夸克"
+    },
+    {
+      "title": "剑侠情缘2 白金珍藏版",
+      "link": "https://pan.quark.cn/s/6d1f24e88038",
+      "platform": "夸克"
+    },
+    {
+      "title": "街机合集：合金弹头/拳皇/三国等",
+      "link": "https://pan.quark.cn/s/176e524c11fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "国家崛起 扩展版 官方中文",
+      "link": "https://pan.quark.cn/s/de14182d17f9",
+      "platform": "夸克"
+    },
+    {
+      "title": "空中王国 官方中文 v1.10(1).3",
+      "link": "https://pan.quark.cn/s/987f59756fe7",
+      "platform": "夸克"
+    },
+    {
+      "title": "热血无赖 终极版 汉化版",
+      "link": "https://pan.quark.cn/s/58d3f14eee0f",
+      "platform": "夸克"
+    },
+    {
+      "title": "仁王：完全版 官方中文版",
+      "link": "https://pan.quark.cn/s/5b33469160ae",
+      "platform": "夸克"
+    },
+    {
+      "title": "星际争霸2：虫群之心 绿色版",
+      "link": "https://pan.quark.cn/s/001e5ccc1f38",
+      "platform": "夸克"
+    },
+    {
+      "title": "鬼泣5 豪华中文全DLC版",
+      "link": "https://pan.quark.cn/s/657d1d171a4f",
+      "platform": "夸克"
+    },
+    {
+      "title": "牧场物语：美丽人生 标准中文版",
+      "link": "https://pan.quark.cn/s/6779ea4b75bf",
+      "platform": "夸克"
+    },
+    {
+      "title": "海贼无双3 官方中文版",
+      "link": "https://pan.quark.cn/s/0affb23d0efc",
+      "platform": "夸克"
+    },
+    {
+      "title": "水果忍者 HD 电脑版",
+      "link": "https://pan.quark.cn/s/837a928740e7",
+      "platform": "夸克"
+    },
+    {
+      "title": "火山的女儿 官方中文最终版",
+      "link": "https://pan.quark.cn/s/e3dd6cdb5b70",
+      "platform": "夸克"
+    },
+    {
+      "title": "街机合集：拳皇系列/三国战纪等",
+      "link": "https://pan.quark.cn/s/29ff14f330cf",
+      "platform": "夸克"
+    },
+    {
+      "title": "拳皇15 KOF XV 官方中文版",
+      "link": "https://pan.quark.cn/s/a855d2afbcda",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔法门：英雄交锋 决定版 官方版",
+      "link": "https://pan.quark.cn/s/6375df5bc1fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "狼奔豕突2：消失的信号 v1.2.14",
+      "link": "https://pan.quark.cn/s/81062ea1801c",
+      "platform": "夸克"
+    },
+    {
+      "title": "欧洲卡车模拟2 标准汉化版",
+      "link": "https://pan.quark.cn/s/1388254c7a7f",
+      "platform": "夸克"
+    },
+    {
+      "title": "地狱之门：东线 官方中文版",
+      "link": "https://pan.quark.cn/s/d4d23a86a676",
+      "platform": "夸克"
+    },
+    {
+      "title": "死亡之屋：重制版 官方中文",
+      "link": "https://pan.quark.cn/s/0877de03d93b",
+      "platform": "夸克"
+    },
+    {
+      "title": "DOS游戏皇帝/皇后 整合版",
+      "link": "https://pan.quark.cn/s/2ec2695ba997",
+      "platform": "夸克"
+    },
+    {
+      "title": "大航海时代4 HD威力加强版套装",
+      "link": "https://pan.quark.cn/s/f45d2f13fe0a",
+      "platform": "夸克"
+    },
+    {
+      "title": "骑马与砍杀2：霸主 v1.1.6",
+      "link": "https://pan.quark.cn/s/f6c151dac60e",
+      "platform": "夸克"
+    },
+    {
+      "title": "FC小霸王游戏 500合一精选",
+      "link": "https://pan.quark.cn/s/44859623b05c",
+      "platform": "夸克"
+    },
+    {
+      "title": "末代君主 汉化中文版",
+      "link": "https://pan.quark.cn/s/d9492d855c6b",
+      "platform": "夸克"
+    },
+    {
+      "title": "NBA 2K14 经典中文版",
+      "link": "https://pan.quark.cn/s/cf2925dfdf8a",
+      "platform": "夸克"
+    },
+    {
+      "title": "金庸群侠传5 最终正式版",
+      "link": "https://pan.quark.cn/s/a26dce0ce844",
+      "platform": "夸克"
+    },
+    {
+      "title": "星际争霸1：重制版 官方中文",
+      "link": "https://pan.quark.cn/s/988e8bcb939c",
+      "platform": "夸克"
+    },
+    {
+      "title": "星之海洋：神圣力量 数字豪华版",
+      "link": "https://pan.quark.cn/s/a62f6c8cb334",
+      "platform": "夸克"
+    },
+    {
+      "title": "完蛋！我被美女包围了！(备用)",
+      "link": "https://pan.quark.cn/s/cf8c7ec7ffaf",
+      "platform": "夸克"
+    },
+    {
+      "title": "中世纪王朝 官方中文免安装版",
+      "link": "https://pan.quark.cn/s/71d1eb80488d",
+      "platform": "夸克"
+    },
+    {
+      "title": "暗黑地牢2 豪华中文 v1.01.53364",
+      "link": "https://pan.quark.cn/s/20a4a70ff2d0",
+      "platform": "夸克"
+    },
+    {
+      "title": "矮人军团自走棋 官方中文 v1.1.2",
+      "link": "https://pan.quark.cn/s/815fee30d561",
+      "platform": "夸克"
+    },
+    {
+      "title": "十字军之王3 豪华中文 v1.10.2 全DLC",
+      "link": "https://pan.quark.cn/s/99f8a411db46",
+      "platform": "夸克"
+    },
+    {
+      "title": "奥伯拉丁的回归 官方中文收藏版 v1.2.122",
+      "link": "https://pan.quark.cn/s/71aca45c7002",
+      "platform": "夸克"
+    },
+    {
+      "title": "一次机会 OneShot 豪华中文收藏版",
+      "link": "https://pan.quark.cn/s/8d09f83c608d",
+      "platform": "夸克"
+    },
+    {
+      "title": "八方旅人/歧路旅人 豪华收藏版",
+      "link": "https://pan.quark.cn/s/552dc8446fd6",
+      "platform": "夸克"
+    },
+    {
+      "title": "碧蓝幻想 豪华中文 v2.85 全DLC",
+      "link": "https://pan.quark.cn/s/73cb442fd1d7",
+      "platform": "夸克"
+    },
+    {
+      "title": "三角战略 豪华中文 Build.9842040",
+      "link": "https://pan.quark.cn/s/158e28c82e06",
+      "platform": "夸克"
+    },
+    {
+      "title": "奥日与黑暗森林 终极版 (1)",
+      "link": "https://pan.quark.cn/s/ee5d338c2056",
+      "platform": "夸克"
+    },
+    {
+      "title": "尘埃异变 GRIME 官方中文 v1.11.11HF2",
+      "link": "https://pan.quark.cn/s/b635796129b5",
+      "platform": "夸克"
+    },
+    {
+      "title": "傲世三国系列",
+      "link": "https://pan.quark.cn/s/6bc2f2c65e73",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国志系列",
+      "link": "https://pan.quark.cn/s/ebe0160b52ac",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国群英传系列",
+      "link": "https://pan.quark.cn/s/b6bde07076a3",
+      "platform": "夸克"
+    },
+    {
+      "title": "战神 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/71a5b43331f4",
+      "platform": "夸克"
+    },
+    {
+      "title": "暗黑破坏神",
+      "link": "https://pan.quark.cn/s/faeaf4dc5ba6",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑暗之魂3 免安装中英文豪华版",
+      "link": "https://pan.quark.cn/s/4a4732b634e4",
+      "platform": "夸克"
+    },
+    {
+      "title": "怪物猎人：崛起 官方中文",
+      "link": "https://pan.quark.cn/s/4fecc9cf5a0d",
+      "platform": "夸克"
+    },
+    {
+      "title": "生化危机3：重制版 中文免安装版",
+      "link": "https://pan.quark.cn/s/1b636273723f",
+      "platform": "夸克"
+    },
+    {
+      "title": "尼尔：机械纪元 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/595c136fbf2b",
+      "platform": "夸克"
+    },
+    {
+      "title": "地铁：逃离 官方中文 免安装版",
+      "link": "https://pan.quark.cn/s/763a07abedff",
+      "platform": "夸克"
+    },
+    {
+      "title": "光环：无限 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/790cc070a7a2",
+      "platform": "夸克"
+    },
+    {
+      "title": "如龙0 中文免安装版",
+      "link": "https://pan.quark.cn/s/9f7ea7b8e380",
+      "platform": "夸克"
+    },
+    {
+      "title": "如龙极 中文免安装版",
+      "link": "https://pan.quark.cn/s/4e9d66265470",
+      "platform": "夸克"
+    },
+    {
+      "title": "最终幻想10",
+      "link": "https://pan.quark.cn/s/979b9e0b30a9",
+      "platform": "夸克"
+    },
+    {
+      "title": "半条命：Alyx 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/1ad8c6ef7756",
+      "platform": "夸克"
+    },
+    {
+      "title": "狙击精英5 官方中文",
+      "link": "https://pan.quark.cn/s/e966e0bb55b7",
+      "platform": "夸克"
+    },
+    {
+      "title": "侠盗猎车手：罪恶都市重制版 免安装绿色中文版",
+      "link": "https://pan.quark.cn/s/17eadf92f94c",
+      "platform": "夸克"
+    },
+    {
+      "title": "八方旅人中文版",
+      "link": "https://pan.quark.cn/s/35e081c0242a",
+      "platform": "夸克"
+    },
+    {
+      "title": "茶杯头",
+      "link": "https://pan.quark.cn/s/a450c12acdb7",
+      "platform": "夸克"
+    },
+    {
+      "title": "寒霜朋克",
+      "link": "https://pan.quark.cn/s/cc013eacc7cf",
+      "platform": "夸克"
+    },
+    {
+      "title": "七日杀",
+      "link": "https://pan.quark.cn/s/6d8a5ef8410d",
+      "platform": "夸克"
+    },
+    {
+      "title": "北加尔 北境之地 豪华中文 v3.1.5.32554",
+      "link": "https://pan.quark.cn/s/00728fe628ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "堡垒 Bastion 官方中文 v1.50436",
+      "link": "https://pan.quark.cn/s/acb815dac98e",
+      "platform": "夸克"
+    },
+    {
+      "title": "超阈限空间 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/27b25fc15ffd",
+      "platform": "夸克"
+    },
+    {
+      "title": "不动就会死",
+      "link": "https://pan.quark.cn/s/6b7e7333d69e",
+      "platform": "夸克"
+    },
+    {
+      "title": "层层恐惧3",
+      "link": "https://pan.quark.cn/s/980592948dec",
+      "platform": "夸克"
+    },
+    {
+      "title": "植物大战僵尸杂交版本v2.3.7",
+      "link": "https://pan.quark.cn/s/eaa9755b0660",
+      "platform": "夸克"
+    },
+    {
+      "title": "三维弹球",
+      "link": "https://pan.quark.cn/s/da246d4c6136",
+      "platform": "夸克"
+    },
+    {
+      "title": "十字军之王3皇家版中文版",
+      "link": "https://pan.quark.cn/s/b66546cf498e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Car.Mechanic.Simulator.2021.China-RUNE",
+      "link": "https://pan.quark.cn/s/5f68f50e7285",
+      "platform": "夸克"
+    },
+    {
+      "title": "小偷模拟器 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/dc05ffe6774e",
+      "platform": "夸克"
+    },
+    {
+      "title": "三国志11威力加强版",
+      "link": "https://pan.quark.cn/s/91fad9e0a64b",
+      "platform": "夸克"
+    },
+    {
+      "title": "偶像经理人 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/913bd760e12d",
+      "platform": "夸克"
+    },
+    {
+      "title": "实况足球2020 正式版 Steam正版分流",
+      "link": "https://pan.quark.cn/s/0ae69a446db9",
+      "platform": "夸克"
+    },
+    {
+      "title": "FIFA 18 STEAMPUNKS 中英文免安装版",
+      "link": "https://pan.quark.cn/s/d8340d2e3c70",
+      "platform": "夸克"
+    },
+    {
+      "title": "世界汽车拉力锦标赛10 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/3dc79f974e6e",
+      "platform": "夸克"
+    },
+    {
+      "title": "斯诺克19 英文免安装版",
+      "link": "https://pan.quark.cn/s/41558d886746",
+      "platform": "夸克"
+    },
+    {
+      "title": "FPV无人机模拟器 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/978b4f6c9a3d",
+      "platform": "夸克"
+    },
+    {
+      "title": "极速骑行4 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/f71aacfbf033",
+      "platform": "夸克"
+    },
+    {
+      "title": "2020东京奥运 官方授权游戏 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/225afe42f5bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "零濡鸦之巫女 数字豪华版",
+      "link": "https://pan.quark.cn/s/e5a3a7e8d4e6",
+      "platform": "夸克"
+    },
+    {
+      "title": "小小梦魇2 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/72dafb24b993",
+      "platform": "夸克"
+    },
+    {
+      "title": "布兰博：山丘之王 豪华中文 v11395309",
+      "link": "https://pan.quark.cn/s/41229d047d88",
+      "platform": "夸克"
+    },
+    {
+      "title": "猎天使魔女 简体中文硬盘版",
+      "link": "https://pan.quark.cn/s/d3b46ee99bd3",
+      "platform": "夸克"
+    },
+    {
+      "title": "龙之信条：黑暗觉者 简体中文硬盘版",
+      "link": "https://pan.quark.cn/s/32d537c54384",
+      "platform": "夸克"
+    },
+    {
+      "title": "先祖：人类奥德赛 中文免安装版",
+      "link": "https://pan.quark.cn/s/f823cc9f2942",
+      "platform": "夸克"
+    },
+    {
+      "title": "轩辕剑7 官方中文",
+      "link": "https://pan.quark.cn/s/1fc4cbaad963",
+      "platform": "夸克"
+    },
+    {
+      "title": "怒之铁拳4 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/808aa19760e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "三角洲部队6黑鹰坠落 军刀部队",
+      "link": "https://pan.quark.cn/s/4e614e38658a",
+      "platform": "夸克"
+    },
+    {
+      "title": "腐烂国度2：主宰版 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/8704720e7c7c",
+      "platform": "夸克"
+    },
+    {
+      "title": "赏金奇兵3 正式版 中文免安装版",
+      "link": "https://pan.quark.cn/s/b0d0ce419da0",
+      "platform": "夸克"
+    },
+    {
+      "title": "毁灭全人类：重制版 中文免安装版",
+      "link": "https://pan.quark.cn/s/c31dce696148",
+      "platform": "夸克"
+    },
+    {
+      "title": "寂静岭4：闭室 简体中文汉化版",
+      "link": "https://pan.quark.cn/s/fad7d6eda869",
+      "platform": "夸克"
+    },
+    {
+      "title": "生化变种 中文免安装版",
+      "link": "https://pan.quark.cn/s/12293f97d5ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "城堡破坏者 官方中文收藏版",
+      "link": "https://pan.quark.cn/s/785d21eadb98",
+      "platform": "夸克"
+    },
+    {
+      "title": "大逆转裁判：编年史 英文免安装版",
+      "link": "https://pan.quark.cn/s/2067178547ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "巴尔多 猫头鹰守卫者 官方中文 Build.10469116",
+      "link": "https://pan.quark.cn/s/4dfefa57983a",
+      "platform": "夸克"
+    },
+    {
+      "title": "我是小鱼儿 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/58d099898517",
+      "platform": "夸克"
+    },
+    {
+      "title": "笨拙英雄 正式版 官方中文 v1.0.2",
+      "link": "https://pan.quark.cn/s/15fe3bef27fc",
+      "platform": "夸克"
+    },
+    {
+      "title": "分离的温度 中文免安装版",
+      "link": "https://pan.quark.cn/s/f651f2919b91",
+      "platform": "夸克"
+    },
+    {
+      "title": "ELEX II 简体中文免安装版",
+      "link": "https://pan.quark.cn/s/e52c6c57c8b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "百战天虫重装上阵",
+      "link": "https://pan.quark.cn/s/a4ed72ef0a3f",
+      "platform": "夸克"
+    }
+  ],
+  "music": [
+    {
+      "title": "U盘无损音质车载音乐",
+      "link": "https://pan.xunlei.com/s/VOoZ03IITF6camJibe4KodYYA1?pwd=4jqu",
+      "platform": "迅雷"
+    },
+    {
+      "title": "网易云黑胶VIP歌曲",
+      "link": "https://pan.xunlei.com/s/VOoZ08nRI8XO1LJ7bAIuGTTtA1?pwd=ug5h",
+      "platform": "迅雷"
+    },
+    {
+      "title": "10万首音乐歌曲全类目合集",
+      "link": "https://pan.xunlei.com/s/VOoZ6lXUAjV1C-Oax7dP9l6KA1?pwd=smtw",
+      "platform": "迅雷"
+    },
+    {
+      "title": "最新精整无损音乐专题【896GB】",
+      "link": "https://pan.xunlei.com/s/VOoZ6qVtkzdKuMYT5hKyl4ynA1?pwd=danp",
+      "platform": "迅雷"
+    },
+    {
+      "title": "华语经典流行老歌1900首合集",
+      "link": "https://pan.xunlei.com/s/VOoZ6vHKZy8T7jdl4Lm5WfnQA1?pwd=8jrv",
+      "platform": "迅雷"
+    },
+    {
+      "title": "华语乐坛5000首无损歌曲大合集",
+      "link": "https://pan.xunlei.com/s/VOoZ6zktS48pj1UpE5UlYS61A1?pwd=q9vy",
+      "platform": "迅雷"
+    },
+    {
+      "title": "串烧舞曲大合集(单首1小时左右)",
+      "link": "https://pan.xunlei.com/s/VOoZ7Jr5QNWyE8hqC3Ephor9A1?pwd=6xus",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音热歌排行榜620首",
+      "link": "https://pan.xunlei.com/s/VOoZ7Rj9pT6x1PCNGbLk-q1lA1?pwd=8d8f",
+      "platform": "迅雷"
+    },
+    {
+      "title": "刀郎全部无损单曲合集",
+      "link": "https://pan.xunlei.com/s/VOoZ0dSYAjV1C-Oax7dP5BjoA1?pwd=gt2g",
+      "platform": "迅雷"
+    },
+    {
+      "title": "凤凰传奇无损单曲合集",
+      "link": "https://pan.xunlei.com/s/VOoZ0tQmhQVfWfBKdyaD-OXaA1?pwd=7m42",
+      "platform": "迅雷"
+    },
+    {
+      "title": "周杰伦无损专辑+单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ1fLaUQ--SjetWw7Eln2AA1?pwd=aqs9",
+      "platform": "迅雷"
+    }
+  ],
+  "software": [
+    {
+      "title": "吾爱破解精品软件合集（2026年整理）",
+      "link": "https://pan.quark.cn/s/84aa4d5d58a6",
+      "platform": "夸克"
+    },
+    {
+      "title": "笔趣阁黑色版",
+      "link": "https://pan.quark.cn/s/de6891198891",
+      "platform": "夸克"
+    },
+    {
+      "title": "哔哩哔哩大会员版 (去广告·解锁大会员·4K)",
+      "link": "https://pan.quark.cn/s/4127a2c3e74e",
+      "platform": "夸克"
+    },
+    {
+      "title": "TikTok安卓版 (全球版&亚洲版)",
+      "link": "https://pan.quark.cn/s/c69fca05a0ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "喜马拉雅 (解锁VIP会员)",
+      "link": "https://pan.quark.cn/s/1c121752964b",
+      "platform": "夸克"
+    },
+    {
+      "title": "百度网盘 (纯净版·解锁会员)",
+      "link": "https://pan.quark.cn/s/2c0197c6cc7a",
+      "platform": "夸克"
+    },
+    {
+      "title": "剪映全平台解锁版 (Win/Mac/安卓/iOS)",
+      "link": "https://pan.quark.cn/s/7dc6f371fa22",
+      "platform": "夸克"
+    },
+    {
+      "title": "windows系统下载工具",
+      "link": "https://pan.quark.cn/s/ecba859d914f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2025 全家桶 (含教程/激活)",
+      "link": "https://pan.quark.cn/s/53a40ab26c61",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPS Office 永久激活版 (含AI插件)",
+      "link": "https://pan.quark.cn/s/ec1847c17776",
+      "platform": "夸克"
+    },
+    {
+      "title": "办公软件集合",
+      "link": "https://wendeng.pages.dev/bangong",
+      "platform": "文档"
+    },
+    {
+      "title": "剪映全平台解锁(安卓v15.7、ios v7.6.3、win v6.3、mac v7.4.0)",
+      "link": "https://pan.quark.cn/s/7dc6f371fa22",
+      "platform": "夸克"
+    },
+    {
+      "title": "最全Adobe2025全家桶软件合集(中文破解版+安装教程v26.0)",
+      "link": "https://pan.quark.cn/s/53a40ab26c61",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPS Office永久激活版+OfficeAI助手插件+WPS PDF编辑无限制",
+      "link": "https://pan.quark.cn/s/ec1847c17776",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe全家桶激活文件",
+      "link": "https://pan.quark.cn/s/e55a4a833fa8",
+      "platform": "夸克"
+    },
+    {
+      "title": "Acrobat DC2021",
+      "link": "https://pan.quark.cn/s/7eb3c90c7346",
+      "platform": "夸克"
+    },
+    {
+      "title": "Acrobat Pro DC 2024一键安装解锁版",
+      "link": "https://pan.quark.cn/s/c847f55051dd",
+      "platform": "夸克"
+    },
+    {
+      "title": "Acrobat Pro DC2022（64bit）",
+      "link": "https://pan.quark.cn/s/40c69789cfb0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Acrobat2023(64bit)",
+      "link": "https://pan.quark.cn/s/d7657a53bdc8",
+      "platform": "夸克"
+    },
+    {
+      "title": "Acrobat_DC_2020",
+      "link": "https://pan.quark.cn/s/80d3da156d0b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2018",
+      "link": "https://pan.quark.cn/s/49f69b346ff8",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2020",
+      "link": "https://pan.quark.cn/s/1725f2bda576",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2021",
+      "link": "https://pan.quark.cn/s/46085f55aee0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2022",
+      "link": "https://pan.quark.cn/s/b574cff72edb",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe 2024 全家桶大师版_Creative Cloud V9.0.0",
+      "link": "https://pan.quark.cn/s/0032ccd8d459",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Acrobat 2024",
+      "link": "https://pan.quark.cn/s/92d21d6f389f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InCopy 2021",
+      "link": "https://pan.quark.cn/s/31d98a6cf20e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InCopy 2022",
+      "link": "https://pan.quark.cn/s/a61a312a6296",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InCopy 2023",
+      "link": "https://pan.quark.cn/s/f0959d10a12d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InDesign 2020",
+      "link": "https://pan.quark.cn/s/d7ea7cf51919",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InDesign 2021",
+      "link": "https://pan.quark.cn/s/e4ab8d60a604",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InDesign 2022",
+      "link": "https://pan.quark.cn/s/e75db7f4371f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InDesign 2023",
+      "link": "https://pan.quark.cn/s/3498e640982d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe InDesign 2024",
+      "link": "https://pan.quark.cn/s/31bde60ff6a3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Lightroom Classic 13.4.0.1 x64",
+      "link": "https://pan.quark.cn/s/0e8d3bdfb05d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Media Encoder 2024",
+      "link": "https://pan.quark.cn/s/e794cd13f013",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Substance 3D 2021",
+      "link": "https://pan.quark.cn/s/0a8635af0651",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Substance 3D 2022",
+      "link": "https://pan.quark.cn/s/15d76a10e76c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Substance 3D 2023",
+      "link": "https://pan.quark.cn/s/f57d6174f539",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe Substance 3D 2024",
+      "link": "https://pan.quark.cn/s/165f49ebd6c5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe-Photoshop-2024-25.11.0.706",
+      "link": "https://pan.quark.cn/s/18c770ae90f2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe全家桶一键安装（大师版）",
+      "link": "https://pan.quark.cn/s/691ee9e03d1c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe正版弹窗提示解决方法",
+      "link": "https://pan.quark.cn/s/50008c19a897",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2017",
+      "link": "https://pan.quark.cn/s/f567799125ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2018",
+      "link": "https://pan.quark.cn/s/68789fad727f",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2020",
+      "link": "https://pan.quark.cn/s/7c7d670f123c",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2021",
+      "link": "https://pan.quark.cn/s/563b83a91db0",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2022",
+      "link": "https://pan.quark.cn/s/12fbbf3fa125",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE 2023",
+      "link": "https://pan.quark.cn/s/1e2112f80664",
+      "platform": "夸克"
+    },
+    {
+      "title": "Ae 教程",
+      "link": "https://pan.quark.cn/s/406012f90c59",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE+Pr高能秘籍课",
+      "link": "https://pan.quark.cn/s/900443247f59",
+      "platform": "夸克"
+    },
+    {
+      "title": "AE2024",
+      "link": "https://pan.quark.cn/s/a0d503766be7",
+      "platform": "夸克"
+    },
+    {
+      "title": "ai软件",
+      "link": "https://pan.quark.cn/s/dfa124f761e8",
+      "platform": "夸克"
+    },
+    {
+      "title": "AI 教程",
+      "link": "https://pan.quark.cn/s/1db81d339852",
+      "platform": "夸克"
+    },
+    {
+      "title": "Animate",
+      "link": "https://pan.quark.cn/s/32543d31bf76",
+      "platform": "夸克"
+    },
+    {
+      "title": "Animate 2019",
+      "link": "https://pan.quark.cn/s/f372f645f966",
+      "platform": "夸克"
+    },
+    {
+      "title": "Animate 2021",
+      "link": "https://pan.quark.cn/s/8d3b96e0b9c5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Animate 2022",
+      "link": "https://pan.quark.cn/s/a859dc262f33",
+      "platform": "夸克"
+    },
+    {
+      "title": "Animate 2023",
+      "link": "https://pan.quark.cn/s/6027ff78b8da",
+      "platform": "夸克"
+    },
+    {
+      "title": "au软件",
+      "link": "https://pan.quark.cn/s/ed8d84ec559f",
+      "platform": "夸克"
+    },
+    {
+      "title": "AU 教程",
+      "link": "https://pan.quark.cn/s/dfbb152e6b49",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition 2021",
+      "link": "https://pan.quark.cn/s/4a8a9731ebd4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition 2023",
+      "link": "https://pan.quark.cn/s/2b0e0831a29f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition 2024",
+      "link": "https://pan.quark.cn/s/01dac0d7ca55",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition2017",
+      "link": "https://pan.quark.cn/s/f3171f6e473f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition2018",
+      "link": "https://pan.quark.cn/s/ae8e071b095c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition2019",
+      "link": "https://pan.quark.cn/s/ad45f65eb6d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition2020",
+      "link": "https://pan.quark.cn/s/47723a37cf33",
+      "platform": "夸克"
+    },
+    {
+      "title": "Audition2022",
+      "link": "https://pan.quark.cn/s/60d8f467e3c2",
+      "platform": "夸克"
+    },
+    {
+      "title": "保姆级PR剪辑指南入行课程",
+      "link": "https://pan.quark.cn/s/931187329996",
+      "platform": "夸克"
+    },
+    {
+      "title": "Bridge 2021",
+      "link": "https://pan.quark.cn/s/a3d6e865d847",
+      "platform": "夸克"
+    },
+    {
+      "title": "Bridge 2022",
+      "link": "https://pan.quark.cn/s/a6eaa4f9972a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Bridge 2023",
+      "link": "https://pan.quark.cn/s/987142b6974a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Bridge 2024",
+      "link": "https://pan.quark.cn/s/0a062fdf9460",
+      "platform": "夸克"
+    },
+    {
+      "title": "Ch2019(64bit)",
+      "link": "https://pan.quark.cn/s/9fe174287754",
+      "platform": "夸克"
+    },
+    {
+      "title": "Ch2021(64bit)",
+      "link": "https://pan.quark.cn/s/fb4d64818e0c",
+      "platform": "夸克"
+    },
+    {
+      "title": "CH2023(64bit)",
+      "link": "https://pan.quark.cn/s/9152884ce291",
+      "platform": "夸克"
+    },
+    {
+      "title": "CH2024",
+      "link": "https://pan.quark.cn/s/9ebe8345e6ec",
+      "platform": "夸克"
+    },
+    {
+      "title": "Dimension 2020",
+      "link": "https://pan.quark.cn/s/e339ee7ceb12",
+      "platform": "夸克"
+    },
+    {
+      "title": "Dimension 2022(64bit)",
+      "link": "https://pan.quark.cn/s/42915a104106",
+      "platform": "夸克"
+    },
+    {
+      "title": "Dimension 2022(64bit)(1)",
+      "link": "https://pan.quark.cn/s/16ba43e42b54",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 2017",
+      "link": "https://pan.quark.cn/s/d50c8780592a",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 2018",
+      "link": "https://pan.quark.cn/s/46bffda7addd",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 2019",
+      "link": "https://pan.quark.cn/s/f14ffdc6dbef",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 2020",
+      "link": "https://pan.quark.cn/s/dbb94c7419ef",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 2021",
+      "link": "https://pan.quark.cn/s/7785b5a1141a",
+      "platform": "夸克"
+    },
+    {
+      "title": "DW 教程",
+      "link": "https://pan.quark.cn/s/f914a2d14319",
+      "platform": "夸克"
+    },
+    {
+      "title": "Experience Design2019(64Bbit)",
+      "link": "https://pan.quark.cn/s/376f265ed985",
+      "platform": "夸克"
+    },
+    {
+      "title": "ID 教程",
+      "link": "https://pan.quark.cn/s/47b2e77cb8ff",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator CS5",
+      "link": "https://pan.quark.cn/s/e4ded2791524",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator CS6",
+      "link": "https://pan.quark.cn/s/b5151eb1152e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2015",
+      "link": "https://pan.quark.cn/s/4a9bcea81edf",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2017",
+      "link": "https://pan.quark.cn/s/b687226379d2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2018",
+      "link": "https://pan.quark.cn/s/9c831cf8c90a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2019",
+      "link": "https://pan.quark.cn/s/55d50f5210e9",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2020",
+      "link": "https://pan.quark.cn/s/bc5b36e8d0ba",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2021",
+      "link": "https://pan.quark.cn/s/cb988b54cf81",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2022",
+      "link": "https://pan.quark.cn/s/895e4ba7cea6",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2023",
+      "link": "https://pan.quark.cn/s/05067f9c9762",
+      "platform": "夸克"
+    },
+    {
+      "title": "Illustrator 2024",
+      "link": "https://pan.quark.cn/s/948fac167c7c",
+      "platform": "夸克"
+    },
+    {
+      "title": "InCopy 2024",
+      "link": "https://pan.quark.cn/s/4a77517eb545",
+      "platform": "夸克"
+    },
+    {
+      "title": "InDesign 2024",
+      "link": "https://pan.quark.cn/s/1d1255fb29f1",
+      "platform": "夸克"
+    },
+    {
+      "title": "lrc(MAC版本)",
+      "link": "https://pan.quark.cn/s/2e216804e7a6",
+      "platform": "夸克"
+    },
+    {
+      "title": "LRC教程",
+      "link": "https://pan.quark.cn/s/d975b994a5e1",
+      "platform": "夸克"
+    },
+    {
+      "title": "lrc手机版",
+      "link": "https://pan.quark.cn/s/f218d5aad042",
+      "platform": "夸克"
+    },
+    {
+      "title": "免安装版 Photoshop (Beta) 25.6.0",
+      "link": "https://pan.quark.cn/s/404198eae93f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Me2021(64bit)",
+      "link": "https://pan.quark.cn/s/64aeaafef1c5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Me2022(64bit)",
+      "link": "https://pan.quark.cn/s/196ad1d18d0c",
+      "platform": "夸克"
+    },
+    {
+      "title": "ME2023(64bit)",
+      "link": "https://pan.quark.cn/s/bb2664503397",
+      "platform": "夸克"
+    },
+    {
+      "title": "ME2024",
+      "link": "https://pan.quark.cn/s/508c9737eff2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Photoshop 2024 (Beta) v 25.6 WIN",
+      "link": "https://pan.quark.cn/s/8b2488fa56cd",
+      "platform": "夸克"
+    },
+    {
+      "title": "Photoshop CS6",
+      "link": "https://pan.quark.cn/s/b4857a65d86a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Photoshop Elements2021",
+      "link": "https://pan.quark.cn/s/ea58fd65016e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Photoshop Elements2023",
+      "link": "https://pan.quark.cn/s/23c7196d0d12",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr软件",
+      "link": "https://pan.quark.cn/s/77f4dae50f2c",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2017",
+      "link": "https://pan.quark.cn/s/cbec9c949492",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2018",
+      "link": "https://pan.quark.cn/s/92a70a09f7c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2019",
+      "link": "https://pan.quark.cn/s/fbd6a8a59a4e",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2020",
+      "link": "https://pan.quark.cn/s/02def74b973a",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2021",
+      "link": "https://pan.quark.cn/s/f627d9dfcc43",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2022",
+      "link": "https://pan.quark.cn/s/c355c537a9be",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2023",
+      "link": "https://pan.quark.cn/s/c19855338449",
+      "platform": "夸克"
+    },
+    {
+      "title": "pr 2024",
+      "link": "https://pan.quark.cn/s/3f16452af01b",
+      "platform": "夸克"
+    },
+    {
+      "title": "PR从零基础入门到视频剪辑大神教程",
+      "link": "https://pan.quark.cn/s/de3150c5d1c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "Prelude 2022",
+      "link": "https://pan.quark.cn/s/c24561b3bf73",
+      "platform": "夸克"
+    },
+    {
+      "title": "Prelude 2020",
+      "link": "https://pan.quark.cn/s/187ef20d1bac",
+      "platform": "夸克"
+    },
+    {
+      "title": "Premiere Elements 2024",
+      "link": "https://pan.quark.cn/s/0d63c53972c0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Premiere Pro 2024 24.4.1",
+      "link": "https://pan.quark.cn/s/15d12e4a81b9",
+      "platform": "夸克"
+    },
+    {
+      "title": "PR教程",
+      "link": "https://pan.quark.cn/s/63fd1765ee31",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps软件",
+      "link": "https://pan.quark.cn/s/d4f58c721e8f",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps 2017",
+      "link": "https://pan.quark.cn/s/be3ccb6402f6",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps 2018",
+      "link": "https://pan.quark.cn/s/6675f9f74f2b",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps 2019",
+      "link": "https://pan.quark.cn/s/905727b8a425",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps 2020",
+      "link": "https://pan.quark.cn/s/59b946c445a6",
+      "platform": "夸克"
+    },
+    {
+      "title": "PS Elements 2022",
+      "link": "https://pan.quark.cn/s/785ca0019929",
+      "platform": "夸克"
+    },
+    {
+      "title": "PS Elements 2024",
+      "link": "https://pan.quark.cn/s/1103aeb0b220",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps25.9集成sd(支持中文AI和神经滤镜)带教程(1)",
+      "link": "https://pan.quark.cn/s/a75f95c5eb9c",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps25.9集成sd(支持中文AI和神经滤镜)带教程",
+      "link": "https://pan.quark.cn/s/6fbc87613649",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps2021",
+      "link": "https://pan.quark.cn/s/7a18eb825241",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps2022",
+      "link": "https://pan.quark.cn/s/7798d68ed6c6",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps2023",
+      "link": "https://pan.quark.cn/s/ea26758a33c3",
+      "platform": "夸克"
+    },
+    {
+      "title": "ps插件集合",
+      "link": "https://pan.quark.cn/s/43de8e2cf894",
+      "platform": "夸克"
+    },
+    {
+      "title": "PS教程",
+      "link": "https://pan.quark.cn/s/179fb55aadbc",
+      "platform": "夸克"
+    },
+    {
+      "title": "XD45.0(64bit)",
+      "link": "https://pan.quark.cn/s/2216aeff9c3a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Adobe XD 55.1(64bit)1",
+      "link": "https://pan.quark.cn/s/50493e2a3222",
+      "platform": "夸克"
+    },
+    {
+      "title": "3Dmax 2025",
+      "link": "https://pan.quark.cn/s/94b05115fe0d",
+      "platform": "夸克"
+    },
+    {
+      "title": "3dmax2022 64位",
+      "link": "https://pan.quark.cn/s/2da186f173e1",
+      "platform": "夸克"
+    },
+    {
+      "title": "3dmax2023 64位",
+      "link": "https://pan.quark.cn/s/2409efa9a4d5",
+      "platform": "夸克"
+    },
+    {
+      "title": "3dmax2024 64位",
+      "link": "https://pan.quark.cn/s/f3f7948e3cee",
+      "platform": "夸克"
+    },
+    {
+      "title": "blender3.3(64bit)",
+      "link": "https://pan.quark.cn/s/11b08aeb49e7",
+      "platform": "夸克"
+    },
+    {
+      "title": "Blender3.5(64bit)",
+      "link": "https://pan.quark.cn/s/8829024e7021",
+      "platform": "夸克"
+    },
+    {
+      "title": "Blender4.0.1(64bit)",
+      "link": "https://pan.quark.cn/s/17b432123768",
+      "platform": "夸克"
+    },
+    {
+      "title": "C4D 2023（64bit）",
+      "link": "https://pan.quark.cn/s/ccbe3aeab849",
+      "platform": "夸克"
+    },
+    {
+      "title": "C4D S26(64bit)",
+      "link": "https://pan.quark.cn/s/a2cd3fa79322",
+      "platform": "夸克"
+    },
+    {
+      "title": "C4D2024",
+      "link": "https://pan.quark.cn/s/e0b43182ee06",
+      "platform": "夸克"
+    },
+    {
+      "title": "C4D2024.5.0x64",
+      "link": "https://pan.quark.cn/s/014f62c8bdc9",
+      "platform": "夸克"
+    },
+    {
+      "title": "CATIA Composer2024(64bit)",
+      "link": "https://pan.quark.cn/s/6364351e76ec",
+      "platform": "夸克"
+    },
+    {
+      "title": "Catia P3 V5-6R2020",
+      "link": "https://pan.quark.cn/s/70ff940d64d7",
+      "platform": "夸克"
+    },
+    {
+      "title": "CIMCO Edit 2022",
+      "link": "https://pan.quark.cn/s/beb854e14be4",
+      "platform": "夸克"
+    },
+    {
+      "title": "CIMCO Edit 2023",
+      "link": "https://pan.quark.cn/s/f5665c181b08",
+      "platform": "夸克"
+    },
+    {
+      "title": "CIMCO Edit 2024",
+      "link": "https://pan.quark.cn/s/a20a1cb433e1",
+      "platform": "夸克"
+    },
+    {
+      "title": "Cinema 4D R25(64bit)",
+      "link": "https://pan.quark.cn/s/466aaded600f",
+      "platform": "夸克"
+    },
+    {
+      "title": "CINEMA 4D S24(64bit)",
+      "link": "https://pan.quark.cn/s/c2d546f75365",
+      "platform": "夸克"
+    },
+    {
+      "title": "CorelCAD2021",
+      "link": "https://pan.quark.cn/s/faa5ef246705",
+      "platform": "夸克"
+    },
+    {
+      "title": "CorelCAD2023",
+      "link": "https://pan.quark.cn/s/750fd1763421",
+      "platform": "夸克"
+    },
+    {
+      "title": "Creo9.0",
+      "link": "https://pan.quark.cn/s/c03a5fbd0352",
+      "platform": "夸克"
+    },
+    {
+      "title": "Creo10.0(64bit)",
+      "link": "https://pan.quark.cn/s/c9003d404443",
+      "platform": "夸克"
+    },
+    {
+      "title": "Creo11.0",
+      "link": "https://pan.quark.cn/s/4c4b34a46d2f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mastercam2022(64bit)",
+      "link": "https://pan.quark.cn/s/b9fb79fc605f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mastercam2023(64bit)",
+      "link": "https://pan.quark.cn/s/3a498f87bfff",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mastercam2024(64bit)",
+      "link": "https://pan.quark.cn/s/27a4e095d943",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mastercam2025",
+      "link": "https://pan.quark.cn/s/2a1692a58cc4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rhino 8.6",
+      "link": "https://pan.quark.cn/s/56f175c33f62",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rhino 8.9",
+      "link": "https://pan.quark.cn/s/d13343979edc",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rhino8.1(64bit)",
+      "link": "https://pan.quark.cn/s/0ea14410c04b",
+      "platform": "夸克"
+    },
+    {
+      "title": "SolidWorks 2023(64bit)",
+      "link": "https://pan.quark.cn/s/e58265efebbf",
+      "platform": "夸克"
+    },
+    {
+      "title": "SolidWorks2020(64bit)",
+      "link": "https://pan.quark.cn/s/32041f1ac856",
+      "platform": "夸克"
+    },
+    {
+      "title": "SolidWorks2021(64bit)",
+      "link": "https://pan.quark.cn/s/0367a72df853",
+      "platform": "夸克"
+    },
+    {
+      "title": "SolidWorks2022(64bit)",
+      "link": "https://pan.quark.cn/s/ca29b3a82429",
+      "platform": "夸克"
+    },
+    {
+      "title": "UG NX2312(64bit)",
+      "link": "https://pan.quark.cn/s/6bf5db88164e",
+      "platform": "夸克"
+    },
+    {
+      "title": "UG2406免安装版",
+      "link": "https://pan.quark.cn/s/c922ddf010d2",
+      "platform": "夸克"
+    },
+    {
+      "title": "UGNX2406",
+      "link": "https://pan.quark.cn/s/6e638ff15fdf",
+      "platform": "夸克"
+    },
+    {
+      "title": "visi2021",
+      "link": "https://pan.quark.cn/s/1da11040a32a",
+      "platform": "夸克"
+    },
+    {
+      "title": "visi2023",
+      "link": "https://pan.quark.cn/s/f20309322bb3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rope-Ruby-2023.12.28-k",
+      "link": "https://pan.quark.cn/s/ce28fcc8ce57",
+      "platform": "夸克"
+    },
+    {
+      "title": "Stable Diffusion",
+      "link": "https://pan.quark.cn/s/1ca239377758",
+      "platform": "夸克"
+    },
+    {
+      "title": "Autodesk全家桶一键激活",
+      "link": "https://pan.quark.cn/s/4522a23f3223",
+      "platform": "夸克"
+    },
+    {
+      "title": "AutoCAD2021建筑版64位",
+      "link": "https://pan.quark.cn/s/977abe995814",
+      "platform": "夸克"
+    },
+    {
+      "title": "AutoCAD_2024_建筑版",
+      "link": "https://pan.quark.cn/s/f2c1ae66de72",
+      "platform": "夸克"
+    },
+    {
+      "title": "AutoCAD_2025",
+      "link": "https://pan.quark.cn/s/dc1b3424ba48",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 2,021",
+      "link": "https://pan.quark.cn/s/85f6f9688baf",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 教程",
+      "link": "https://pan.quark.cn/s/8a5e702cdc12",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 2,020",
+      "link": "https://pan.quark.cn/s/8a8984b5b0f9",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 2,022",
+      "link": "https://pan.quark.cn/s/702ac4e729fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 2,023",
+      "link": "https://pan.quark.cn/s/89eba6d44f32",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD 2,024",
+      "link": "https://pan.quark.cn/s/58b7b5e83e56",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD2024精简版",
+      "link": "https://pan.quark.cn/s/39ec308d5070",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD2025精简版",
+      "link": "https://pan.quark.cn/s/c2953f6f66f2",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD_建筑版_2025",
+      "link": "https://pan.quark.cn/s/c1a9a6b40325",
+      "platform": "夸克"
+    },
+    {
+      "title": "CAD快速看图破解版（可用会员功能）",
+      "link": "https://pan.quark.cn/s/244979b42fe9",
+      "platform": "夸克"
+    },
+    {
+      "title": "Civil 3D2024(64bit)",
+      "link": "https://pan.quark.cn/s/31b647a32ae8",
+      "platform": "夸克"
+    },
+    {
+      "title": "Civil3D2023(64bit)",
+      "link": "https://pan.quark.cn/s/705a41a6d2ad",
+      "platform": "夸克"
+    },
+    {
+      "title": "Civil3d_2025",
+      "link": "https://pan.quark.cn/s/a84aaacf92f6",
+      "platform": "夸克"
+    },
+    {
+      "title": "浩辰CAD2023",
+      "link": "https://pan.quark.cn/s/70a9855aac39",
+      "platform": "夸克"
+    },
+    {
+      "title": "浩辰CAD2024",
+      "link": "https://pan.quark.cn/s/b20a058ef0ff",
+      "platform": "夸克"
+    },
+    {
+      "title": "浩辰CAD专业版 2025",
+      "link": "https://pan.quark.cn/s/8668c2810242",
+      "platform": "夸克"
+    },
+    {
+      "title": "Inventor2023(64bit)",
+      "link": "https://pan.quark.cn/s/5018f79c8ab0",
+      "platform": "夸克"
+    },
+    {
+      "title": "maya2023",
+      "link": "https://pan.quark.cn/s/4260583c01ca",
+      "platform": "夸克"
+    },
+    {
+      "title": "maya2024",
+      "link": "https://pan.quark.cn/s/85f149a03ed0",
+      "platform": "夸克"
+    },
+    {
+      "title": "天正T20 V9.0（适合CAD2012-2023）",
+      "link": "https://pan.quark.cn/s/4a4952fff024",
+      "platform": "夸克"
+    },
+    {
+      "title": "天正T20V10.0",
+      "link": "https://pan.quark.cn/s/0b965de7469f",
+      "platform": "夸克"
+    },
+    {
+      "title": "中望CAD 2025 64bit",
+      "link": "https://pan.quark.cn/s/a4b4d896d045",
+      "platform": "夸克"
+    },
+    {
+      "title": "中望CAD 建筑版 2024",
+      "link": "https://pan.quark.cn/s/e86574102ea4",
+      "platform": "夸克"
+    },
+    {
+      "title": "ZWCAD2024",
+      "link": "https://pan.quark.cn/s/68005763de1c",
+      "platform": "夸克"
+    },
+    {
+      "title": "中望CAD机械版2024",
+      "link": "https://pan.quark.cn/s/ea7811f702bb",
+      "platform": "夸克"
+    },
+    {
+      "title": "EdrawMax 12.0",
+      "link": "https://pan.quark.cn/s/2c2fa36cc538",
+      "platform": "夸克"
+    },
+    {
+      "title": "EdrawMax 13.0",
+      "link": "https://pan.quark.cn/s/cad53cc6b346",
+      "platform": "夸克"
+    },
+    {
+      "title": "Maple 2022",
+      "link": "https://pan.quark.cn/s/1e96eb76fe1c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Maple 2023",
+      "link": "https://pan.quark.cn/s/2e4951392616",
+      "platform": "夸克"
+    },
+    {
+      "title": "MathType 7.7.0.237",
+      "link": "https://pan.quark.cn/s/106bf58056b4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Matlab R2022a",
+      "link": "https://pan.quark.cn/s/5d733076531b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Matlab R2022b",
+      "link": "https://pan.quark.cn/s/5af58bbc260d",
+      "platform": "夸克"
+    },
+    {
+      "title": "MATLAB R2023a",
+      "link": "https://pan.quark.cn/s/7fd12328cd76",
+      "platform": "夸克"
+    },
+    {
+      "title": "MATLAB R2024a",
+      "link": "https://pan.quark.cn/s/c0faaf7e4afb",
+      "platform": "夸克"
+    },
+    {
+      "title": "Matlab_2023B",
+      "link": "https://pan.quark.cn/s/59625b718d6c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Microsoft 365",
+      "link": "https://pan.quark.cn/s/cf50294b90ef",
+      "platform": "夸克"
+    },
+    {
+      "title": "Minitab 21(64bit)",
+      "link": "https://pan.quark.cn/s/9514f2252c57",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mplus 8.3",
+      "link": "https://pan.quark.cn/s/36290b455d34",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mplus 8.7",
+      "link": "https://pan.quark.cn/s/a17845b26642",
+      "platform": "夸克"
+    },
+    {
+      "title": "office 教程",
+      "link": "https://pan.quark.cn/s/c3bd3c854520",
+      "platform": "夸克"
+    },
+    {
+      "title": "Office2019",
+      "link": "https://pan.quark.cn/s/099aa30d269e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Office2021",
+      "link": "https://pan.quark.cn/s/aae6cb505176",
+      "platform": "夸克"
+    },
+    {
+      "title": "office2024",
+      "link": "https://pan.quark.cn/s/bcde6fc48c78",
+      "platform": "夸克"
+    },
+    {
+      "title": "Office批量打印精灵",
+      "link": "https://pan.quark.cn/s/f7bf7f239f66",
+      "platform": "夸克"
+    },
+    {
+      "title": "Origin 2022(64bit)",
+      "link": "https://pan.quark.cn/s/059adb6c5371",
+      "platform": "夸克"
+    },
+    {
+      "title": "OriginPro 2024",
+      "link": "https://pan.quark.cn/s/ebc8c9b617dd",
+      "platform": "夸克"
+    },
+    {
+      "title": "pdfcandy",
+      "link": "https://pan.quark.cn/s/5a111c96c54e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Print Conductor 批量打印神器",
+      "link": "https://pan.quark.cn/s/885b57232605",
+      "platform": "夸克"
+    },
+    {
+      "title": "Project2019",
+      "link": "https://pan.quark.cn/s/a2fe0e47d159",
+      "platform": "夸克"
+    },
+    {
+      "title": "Project2021",
+      "link": "https://pan.quark.cn/s/b8ba084a9c9a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Project教程",
+      "link": "https://pan.quark.cn/s/bb22413569e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Stata18(64bit)",
+      "link": "https://pan.quark.cn/s/d4e6cf48e15a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visio2019",
+      "link": "https://pan.quark.cn/s/8d46a53368be",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visio2021",
+      "link": "https://pan.quark.cn/s/35d389b56cd2",
+      "platform": "夸克"
+    },
+    {
+      "title": "visio视频教程",
+      "link": "https://pan.quark.cn/s/b0eb21d646c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPS 2022（附激活码）",
+      "link": "https://pan.quark.cn/s/4f0995a93907",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPS 2023（附激活码）",
+      "link": "https://pan.quark.cn/s/6b1e3427831f",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPS Office Pro安卓版",
+      "link": "https://pan.quark.cn/s/f769797f9e1d",
+      "platform": "夸克"
+    },
+    {
+      "title": "XMind2023(64bit)",
+      "link": "https://pan.quark.cn/s/022cf401ea23",
+      "platform": "夸克"
+    },
+    {
+      "title": "Xmind2024",
+      "link": "https://pan.quark.cn/s/3389b1e3a9d0",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion",
+      "link": "https://pan.quark.cn/s/e8383f85cd7b",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion Pro 2019",
+      "link": "https://pan.quark.cn/s/0ce4ca7b0a96",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion Pro 2020",
+      "link": "https://pan.quark.cn/s/e83078440b5a",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion Pro 2021",
+      "link": "https://pan.quark.cn/s/df0dac231ab4",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion Pro 2022",
+      "link": "https://pan.quark.cn/s/8e1f0d6b5b80",
+      "platform": "夸克"
+    },
+    {
+      "title": "CLion-2023.3.2",
+      "link": "https://pan.quark.cn/s/348beea8c541",
+      "platform": "夸克"
+    },
+    {
+      "title": "DataGrip",
+      "link": "https://pan.quark.cn/s/d9104a79933c",
+      "platform": "夸克"
+    },
+    {
+      "title": "datagrip-2023.3.2",
+      "link": "https://pan.quark.cn/s/2b75fc968eb6",
+      "platform": "夸克"
+    },
+    {
+      "title": "GoLand",
+      "link": "https://pan.quark.cn/s/ae749e1ffeab",
+      "platform": "夸克"
+    },
+    {
+      "title": "GoLand 2020",
+      "link": "https://pan.quark.cn/s/79d1f79eb974",
+      "platform": "夸克"
+    },
+    {
+      "title": "GoLand 2021",
+      "link": "https://pan.quark.cn/s/92f2a943b7a4",
+      "platform": "夸克"
+    },
+    {
+      "title": "GoLand 2022",
+      "link": "https://pan.quark.cn/s/a58a517818b8",
+      "platform": "夸克"
+    },
+    {
+      "title": "goland-2023.3.2",
+      "link": "https://pan.quark.cn/s/c96b7f638782",
+      "platform": "夸克"
+    },
+    {
+      "title": "idea",
+      "link": "https://pan.quark.cn/s/d8945925c1f3",
+      "platform": "夸克"
+    },
+    {
+      "title": "IDEA Pro 2018",
+      "link": "https://pan.quark.cn/s/631ef87d1bc5",
+      "platform": "夸克"
+    },
+    {
+      "title": "IDEA Pro 2019",
+      "link": "https://pan.quark.cn/s/54f6efb61eef",
+      "platform": "夸克"
+    },
+    {
+      "title": "IDEA Pro 2020",
+      "link": "https://pan.quark.cn/s/10869a91e2fa",
+      "platform": "夸克"
+    },
+    {
+      "title": "IDEA Pro 2021",
+      "link": "https://pan.quark.cn/s/b269a0ffa1c1",
+      "platform": "夸克"
+    },
+    {
+      "title": "IDEA Pro 2022",
+      "link": "https://pan.quark.cn/s/3cd514764e15",
+      "platform": "夸克"
+    },
+    {
+      "title": "idea2023",
+      "link": "https://pan.quark.cn/s/bbb081916e6a",
+      "platform": "夸克"
+    },
+    {
+      "title": "JetBrains 系列通用破解工具",
+      "link": "https://pan.quark.cn/s/3b7af5ab222d",
+      "platform": "夸克"
+    },
+    {
+      "title": "JetBrains系列产品 插件 永久激活版",
+      "link": "https://pan.quark.cn/s/d5e0c06de155",
+      "platform": "夸克"
+    },
+    {
+      "title": "phpStorm",
+      "link": "https://pan.quark.cn/s/89e6f40a9714",
+      "platform": "夸克"
+    },
+    {
+      "title": "phpStorm 2023",
+      "link": "https://pan.quark.cn/s/605912ef9e7f",
+      "platform": "夸克"
+    },
+    {
+      "title": "PhpStorm Pro 2019",
+      "link": "https://pan.quark.cn/s/88a3bbbe123e",
+      "platform": "夸克"
+    },
+    {
+      "title": "PhpStorm Pro 2020",
+      "link": "https://pan.quark.cn/s/74606009f6b7",
+      "platform": "夸克"
+    },
+    {
+      "title": "PhpStorm Pro 2021",
+      "link": "https://pan.quark.cn/s/e68d31aec1c4",
+      "platform": "夸克"
+    },
+    {
+      "title": "PhpStorm Pro 2022",
+      "link": "https://pan.quark.cn/s/58f795871115",
+      "platform": "夸克"
+    },
+    {
+      "title": "pyCharm",
+      "link": "https://pan.quark.cn/s/34b8e0355f23",
+      "platform": "夸克"
+    },
+    {
+      "title": "pycharm 2023.2",
+      "link": "https://pan.quark.cn/s/d64d25595246",
+      "platform": "夸克"
+    },
+    {
+      "title": "ReSharper",
+      "link": "https://pan.quark.cn/s/5c14dd907645",
+      "platform": "夸克"
+    },
+    {
+      "title": "ReSharper C ++",
+      "link": "https://pan.quark.cn/s/3f0f102b376c",
+      "platform": "夸克"
+    },
+    {
+      "title": "ReSharper.2023.3.2",
+      "link": "https://pan.quark.cn/s/2310a7691770",
+      "platform": "夸克"
+    },
+    {
+      "title": "ReSharperCpp.2023.3.2",
+      "link": "https://pan.quark.cn/s/8792a2a4a0ec",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rider",
+      "link": "https://pan.quark.cn/s/0f6c93d8d60c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rider-2023.3.2",
+      "link": "https://pan.quark.cn/s/daee0abcb11c",
+      "platform": "夸克"
+    },
+    {
+      "title": "webStorm",
+      "link": "https://pan.quark.cn/s/17db3adc4ea7",
+      "platform": "夸克"
+    },
+    {
+      "title": "webStorm 2023",
+      "link": "https://pan.quark.cn/s/57fa549a3e90",
+      "platform": "夸克"
+    },
+    {
+      "title": "WebStorm Pro 2019",
+      "link": "https://pan.quark.cn/s/b98b55adc8d7",
+      "platform": "夸克"
+    },
+    {
+      "title": "WebStorm Pro 2020",
+      "link": "https://pan.quark.cn/s/04e27b6b52a4",
+      "platform": "夸克"
+    },
+    {
+      "title": "WebStorm Pro 2022",
+      "link": "https://pan.quark.cn/s/6c724b2d7bab",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2016",
+      "link": "https://pan.quark.cn/s/e3362d413d04",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2020",
+      "link": "https://pan.quark.cn/s/df6688a7d1ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2021",
+      "link": "https://pan.quark.cn/s/8f6cb8c43d77",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2022",
+      "link": "https://pan.quark.cn/s/222e4337f73a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2023",
+      "link": "https://pan.quark.cn/s/ce31f9688e49",
+      "platform": "夸克"
+    },
+    {
+      "title": "Abaqus2024",
+      "link": "https://pan.quark.cn/s/5025218c391a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Admas2020(64bit)",
+      "link": "https://pan.quark.cn/s/3da9a5ace535",
+      "platform": "夸克"
+    },
+    {
+      "title": "Midas Civil2019",
+      "link": "https://pan.quark.cn/s/bbcdde3528e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Midas Civil2022",
+      "link": "https://pan.quark.cn/s/ee425ae6138b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Lingo12",
+      "link": "https://pan.quark.cn/s/a456df11619f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Lingo17",
+      "link": "https://pan.quark.cn/s/6223263aacc0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Lingo18",
+      "link": "https://pan.quark.cn/s/0af868dbd09b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mathematica12.0",
+      "link": "https://pan.quark.cn/s/404d689dbf9f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Tableau2021",
+      "link": "https://pan.quark.cn/s/c74d51ce5155",
+      "platform": "夸克"
+    },
+    {
+      "title": "Tableau2023",
+      "link": "https://pan.quark.cn/s/5e00851ed4ca",
+      "platform": "夸克"
+    },
+    {
+      "title": "Capture One 21(64bit)",
+      "link": "https://pan.quark.cn/s/356311abeb42",
+      "platform": "夸克"
+    },
+    {
+      "title": "Capture One 23",
+      "link": "https://pan.quark.cn/s/67b1dd7f2bb6",
+      "platform": "夸克"
+    },
+    {
+      "title": "Capture one22(64bit)",
+      "link": "https://pan.quark.cn/s/f5035dc92b7f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Luminar Neo（mac版本）",
+      "link": "https://pan.quark.cn/s/0b39df0d3653",
+      "platform": "夸克"
+    },
+    {
+      "title": "Luminar Neo 1.19.0",
+      "link": "https://pan.quark.cn/s/af4a1fa9e775",
+      "platform": "夸克"
+    },
+    {
+      "title": "Luminar Neo1.20.13512x64",
+      "link": "https://pan.quark.cn/s/ced7f7ae1dc8",
+      "platform": "夸克"
+    },
+    {
+      "title": "sai2-2024",
+      "link": "https://pan.quark.cn/s/c4c6f8c66e10",
+      "platform": "夸克"
+    },
+    {
+      "title": "SAI2023",
+      "link": "https://pan.quark.cn/s/509ec8c249b2",
+      "platform": "夸克"
+    },
+    {
+      "title": "SecureCRT8安装包&激活文件",
+      "link": "https://pan.quark.cn/s/5dd56fcfbc2e",
+      "platform": "夸克"
+    },
+    {
+      "title": "6天掌握Mysql基础视频【完整资料】",
+      "link": "https://pan.quark.cn/s/a6df69924f35",
+      "platform": "夸克"
+    },
+    {
+      "title": "Anaconda3-2018",
+      "link": "https://pan.quark.cn/s/ca64db531dd4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Anaconda3-2020",
+      "link": "https://pan.quark.cn/s/50b2c03d1c57",
+      "platform": "夸克"
+    },
+    {
+      "title": "Anaconda3-2021",
+      "link": "https://pan.quark.cn/s/fa919bcc31d6",
+      "platform": "夸克"
+    },
+    {
+      "title": "Anaconda3-2022",
+      "link": "https://pan.quark.cn/s/62701841888f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Anaconda3py2023(64bit)",
+      "link": "https://pan.quark.cn/s/fabe12b4fad4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Axure RP Pro9.0",
+      "link": "https://pan.quark.cn/s/ca25e81645fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "Keil uvision5 C51v957(64bit)",
+      "link": "https://pan.quark.cn/s/91edb077b950",
+      "platform": "夸克"
+    },
+    {
+      "title": "Keil uvision5 C51v959(64bit)",
+      "link": "https://pan.quark.cn/s/4eb60bcdaef3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Keil uvision5 MDKv518(64bit)",
+      "link": "https://pan.quark.cn/s/123c10c2967a",
+      "platform": "夸克"
+    },
+    {
+      "title": "keil软件 stm32库",
+      "link": "https://pan.quark.cn/s/4cc02b93d64e",
+      "platform": "夸克"
+    },
+    {
+      "title": "LabVIEW 2021",
+      "link": "https://pan.quark.cn/s/50b654e138a1",
+      "platform": "夸克"
+    },
+    {
+      "title": "LabVIEW 2022",
+      "link": "https://pan.quark.cn/s/f94766aa388c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Labview2018",
+      "link": "https://pan.quark.cn/s/72b81489fe3b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Labview2019",
+      "link": "https://pan.quark.cn/s/5c7773bb4067",
+      "platform": "夸克"
+    },
+    {
+      "title": "LabVIEW2023",
+      "link": "https://pan.quark.cn/s/6e9cfa93a38c",
+      "platform": "夸克"
+    },
+    {
+      "title": "LabVIEW2024(64bit)",
+      "link": "https://pan.quark.cn/s/a36e88d65e0a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Navicat（mac版）",
+      "link": "https://pan.quark.cn/s/e970da178229",
+      "platform": "夸克"
+    },
+    {
+      "title": "Navicat 16",
+      "link": "https://pan.quark.cn/s/280b98f9d25a",
+      "platform": "夸克"
+    },
+    {
+      "title": "navicat17",
+      "link": "https://pan.quark.cn/s/27b29c68badc",
+      "platform": "夸克"
+    },
+    {
+      "title": "Oracle数据库工程师入门培训实战",
+      "link": "https://pan.quark.cn/s/a75d93033929",
+      "platform": "夸克"
+    },
+    {
+      "title": "Typora 1.5.6",
+      "link": "https://pan.quark.cn/s/1b1e6c34580b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Typora 1.6.5",
+      "link": "https://pan.quark.cn/s/c5ae85e7b91a",
+      "platform": "夸克"
+    },
+    {
+      "title": "typora 1.7.6",
+      "link": "https://pan.quark.cn/s/2ab366430e2a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Typora 1.9.3",
+      "link": "https://pan.quark.cn/s/8988f3798323",
+      "platform": "夸克"
+    },
+    {
+      "title": "Typora 1.9.4",
+      "link": "https://pan.quark.cn/s/332dde9ed6cc",
+      "platform": "夸克"
+    },
+    {
+      "title": "Typora1.8.5",
+      "link": "https://pan.quark.cn/s/a5af6b8bafd3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio Code2023",
+      "link": "https://pan.quark.cn/s/d56aa4e3feee",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio2013(64bit)",
+      "link": "https://pan.quark.cn/s/11acbd2fce6e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio2015(64bit)",
+      "link": "https://pan.quark.cn/s/5bc87a9c7043",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio2017(64bit)",
+      "link": "https://pan.quark.cn/s/ca0edbe5ce1b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio2019(64bit)",
+      "link": "https://pan.quark.cn/s/efccb74fb748",
+      "platform": "夸克"
+    },
+    {
+      "title": "Visual Studio2022(64bit)",
+      "link": "https://pan.quark.cn/s/09abffb4eee0",
+      "platform": "夸克"
+    },
+    {
+      "title": "小白一周学会Linux",
+      "link": "https://pan.quark.cn/s/41c2ad66832b",
+      "platform": "夸克"
+    },
+    {
+      "title": "GitHub Desktop 电脑客户端中文版",
+      "link": "https://pan.quark.cn/s/6b7be411a6a4",
+      "platform": "夸克"
+    },
+    {
+      "title": "V-Ray 3ds Max",
+      "link": "https://pan.quark.cn/s/07eccde40e81",
+      "platform": "夸克"
+    },
+    {
+      "title": "V-Ray Rhino",
+      "link": "https://pan.quark.cn/s/54d737a44a64",
+      "platform": "夸克"
+    },
+    {
+      "title": "V-Ray SketchUp",
+      "link": "https://pan.quark.cn/s/28529bae77a7",
+      "platform": "夸克"
+    },
+    {
+      "title": "全能DDL修复工具",
+      "link": "https://pan.quark.cn/s/5637027955be",
+      "platform": "夸克"
+    }
+  ],
+  "study": [
+    {
+      "title": "ChinaTextbook 电子教材合集",
+      "link": "https://pan.quark.cn/s/4bef0d13d8d0",
+      "platform": "夸克"
+    },
+    {
+      "title": "AI大模型应用+行业报告合集",
+      "link": "https://pan.quark.cn/s/a12bc7ad017e",
+      "platform": "夸克"
+    },
+    {
+      "title": "B站高质量付费课合集 (全)",
+      "link": "https://pan.quark.cn/s/631e479acd90",
+      "platform": "夸克"
+    },
+    {
+      "title": "抖音付费视频课合集",
+      "link": "https://pan.quark.cn/s/735cc683215c",
+      "platform": "夸克"
+    },
+    {
+      "title": "keep运动健身教程合集",
+      "link": "https://pan.quark.cn/s/0eb3a159acf6",
+      "platform": "夸克"
+    },
+    {
+      "title": "股票投资/理财教程精选",
+      "link": "https://pan.quark.cn/s/9027d01cdccb",
+      "platform": "夸克"
+    },
+    {
+      "title": "37门小语种全套自学精品资料",
+      "link": "https://pan.quark.cn/s/8c5a78763c5f",
+      "platform": "夸克"
+    },
+    {
+      "title": "编程开发付费课程合集大全",
+      "link": "https://pan.quark.cn/s/3d1e853a5702",
+      "platform": "夸克"
+    }
+  ],
+  "quickLinks": [
+    {
+      "name": "奈飞|GPT账号合租",
+      "link": "https://yhlx.pages.dev/",
+      "icon": "fa-user-plus",
+      "color": "#F59E0B"
+    },
+    {
+      "name": "Z站·影视动漫画客户端",
+      "link": "https://khdapp.pages.dev/",
+      "icon": "fa-fire",
+      "color": "#EF4444"
+    },
+    {
+      "name": "夸克网盘1T容量&不限速教程",
+      "link": "https://pan.quark.cn/s/da22959df726",
+      "icon": "fa-bolt",
+      "color": "#165DFF"
+    },
+    {
+      "name": "百度网盘扩容1000G教程",
+      "link": "https://pan.baidu.com/s/1H9vWboLZ8A8JpdXh2PPHvw?pwd=i26t",
+      "icon": "fa-shield-halved",
+      "color": "#F59E0B"
+    },
+    {
+      "name": "总资源库",
+      "link": "https://wendeng.pages.dev/",
+      "icon": "fa-database",
+      "color": "#165DFF"
+    }
+  ],
+  "biancheng": [
+    {
+      "title": "超全编程开发付费课程合集【700GB】",
+      "link": "https://pan.quark.cn/s/89e337f01203",
+      "platform": "夸克"
+    },
+    {
+      "title": "10万字总结java面试题和答案",
+      "link": "https://pan.quark.cn/s/6ee9ba531d32",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java核心知识点整理",
+      "link": "https://pan.quark.cn/s/e5bd444ca2a2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java架构师面试手册",
+      "link": "https://pan.quark.cn/s/8405844e46e0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java 基础核心总结",
+      "link": "https://pan.quark.cn/s/adb282f16373",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java编程思想第四版完整中文高清版",
+      "link": "https://pan.quark.cn/s/6899db0472ad",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java开发手册(嵩山版)",
+      "link": "https://pan.quark.cn/s/a5652e83937c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java架构进阶 Nginx企业级",
+      "link": "https://pan.quark.cn/s/1f1ec66d6f56",
+      "platform": "夸克"
+    },
+    {
+      "title": "JavaWEB就业编程实战教程",
+      "link": "https://pan.quark.cn/s/9796fa9369b7",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java秒杀系统方案优化-高性能高并发实战",
+      "link": "https://pan.quark.cn/s/9e58fc1d8c49",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java深入微服务原理改造房产销售平台",
+      "link": "https://pan.quark.cn/s/67fa0b92ec6b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java技术面试课程",
+      "link": "https://pan.quark.cn/s/e5078a9ef3c0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java架构全套视频教程",
+      "link": "https://pan.quark.cn/s/edc20b0584d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "java并发【6.62GB】",
+      "link": "https://pan.quark.cn/s/331804331bc2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java.开发详解视频教程从入门到精通",
+      "link": "https://pan.quark.cn/s/eb1f404cd2b4",
+      "platform": "夸克"
+    },
+    {
+      "title": "马士兵JAVA教程",
+      "link": "https://pan.quark.cn/s/d187a898854d",
+      "platform": "夸克"
+    },
+    {
+      "title": "数据结构与算法基础 Java版",
+      "link": "https://pan.quark.cn/s/5a322c38aacd",
+      "platform": "夸克"
+    },
+    {
+      "title": "上海交大Java初级编程基础",
+      "link": "https://pan.quark.cn/s/ddb4f18bb0b2",
+      "platform": "夸克"
+    },
+    {
+      "title": "JAVA高级工程师-课程实录-SP",
+      "link": "https://pan.quark.cn/s/73ab1e409b3b",
+      "platform": "夸克"
+    },
+    {
+      "title": "java课程java学习编程",
+      "link": "https://pan.quark.cn/s/dca5158cd38d",
+      "platform": "夸克"
+    },
+    {
+      "title": "java编程",
+      "link": "https://pan.quark.cn/s/da2aa3941e96",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java网站代码源文件",
+      "link": "https://pan.quark.cn/s/db099bbd1191",
+      "platform": "夸克"
+    },
+    {
+      "title": "java基础视频",
+      "link": "https://pan.quark.cn/s/00acb7e23bd9",
+      "platform": "夸克"
+    },
+    {
+      "title": "BATJ大厂Java工程师面试突击训练",
+      "link": "https://pan.quark.cn/s/709648706a06",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java零基础特训班",
+      "link": "https://pan.quark.cn/s/49e737656103",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java，C++算法与数据结构",
+      "link": "https://pan.quark.cn/s/7540d6f740d9",
+      "platform": "夸克"
+    },
+    {
+      "title": "全网最强电商项目教程对标阿里",
+      "link": "https://pan.quark.cn/s/bfd09f46212f",
+      "platform": "夸克"
+    },
+    {
+      "title": "零基础学Java",
+      "link": "https://pan.quark.cn/s/f93c114b0771",
+      "platform": "夸克"
+    },
+    {
+      "title": "尚硅谷全套JAVA教程--基础必备",
+      "link": "https://pan.quark.cn/s/4eda970e26bd",
+      "platform": "夸克"
+    },
+    {
+      "title": "尚硅谷全套JAVA教程--微服务核心",
+      "link": "https://pan.quark.cn/s/004e9289b1da",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑马JAVA.V11【116.13GB】",
+      "link": "https://pan.quark.cn/s/3bbc0f5e1f44",
+      "platform": "夸克"
+    },
+    {
+      "title": "尚硅谷SQL学习",
+      "link": "https://pan.quark.cn/s/1383bb30d305",
+      "platform": "夸克"
+    },
+    {
+      "title": "轻松掌握最新版JAVA开发秘诀",
+      "link": "https://pan.quark.cn/s/3b1a0fb50971",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java基础进阶 Docker入门+实战",
+      "link": "https://pan.quark.cn/s/893370311a5f",
+      "platform": "夸克"
+    },
+    {
+      "title": "尚硅谷全套JAVA教程--选学技术丰富",
+      "link": "https://pan.quark.cn/s/e177c96fa333",
+      "platform": "夸克"
+    },
+    {
+      "title": "韩顺平Java教程",
+      "link": "https://pan.quark.cn/s/892057cecbb7",
+      "platform": "夸克"
+    },
+    {
+      "title": "尚硅谷全套JAVA教程--微服务生态",
+      "link": "https://pan.quark.cn/s/40fa38309481",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java工程师2020",
+      "link": "https://pan.quark.cn/s/7fb046a11dbe",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java零基础入门",
+      "link": "https://pan.quark.cn/s/380207c10f34",
+      "platform": "夸克"
+    },
+    {
+      "title": "暮课4399元java工程师课程",
+      "link": "https://pan.quark.cn/s/cb0deead0793",
+      "platform": "夸克"
+    },
+    {
+      "title": "300集JAVASE高级精英实战盛宴",
+      "link": "https://pan.quark.cn/s/43e6bb29a79b",
+      "platform": "夸克"
+    },
+    {
+      "title": "用Python自动办公，做职场高手",
+      "link": "https://pan.quark.cn/s/1448f3ad139e",
+      "platform": "夸克"
+    },
+    {
+      "title": "玩转Python3入门到精通视频教程",
+      "link": "https://pan.quark.cn/s/fc2917b01915",
+      "platform": "夸克"
+    },
+    {
+      "title": "数据分析资料包",
+      "link": "https://pan.quark.cn/s/10e66ffa7935",
+      "platform": "夸克"
+    },
+    {
+      "title": "全民一起玩Python",
+      "link": "https://pan.quark.cn/s/7e34a49a21ee",
+      "platform": "夸克"
+    },
+    {
+      "title": "千锋教育Python700集零基础入门到精通",
+      "link": "https://pan.quark.cn/s/34fbe7a682bb",
+      "platform": "夸克"
+    },
+    {
+      "title": "慕课网实战课-畅销3年的Python分布式爬虫",
+      "link": "https://pan.quark.cn/s/798e2c4ab78a",
+      "platform": "夸克"
+    },
+    {
+      "title": "猎豹网校快速掌握Python学习手册",
+      "link": "https://pan.quark.cn/s/9e90002a67f8",
+      "platform": "夸克"
+    },
+    {
+      "title": "猎豹网校快速掌握Python基础课程",
+      "link": "https://pan.quark.cn/s/718e75e6274d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python全栈开发从入门到精通",
+      "link": "https://pan.quark.cn/s/4838268404cd",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑马程序员Python从入门到精通教程",
+      "link": "https://pan.quark.cn/s/ebc61773bad4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python之基础篇",
+      "link": "https://pan.quark.cn/s/6423a64f6068",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python语言程序设计 - 北京理工大学",
+      "link": "https://pan.quark.cn/s/935473b84f77",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python小白也能听懂的入门课",
+      "link": "https://pan.quark.cn/s/5dd0f0195d9d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python数据分析与可视化模块",
+      "link": "https://pan.quark.cn/s/e2a703f84d4a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python实战：四周实现爬虫系统",
+      "link": "https://pan.quark.cn/s/786ea4e6a829",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python数据分析入门PPT",
+      "link": "https://pan.quark.cn/s/6a4a5903457b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python入门到精通",
+      "link": "https://pan.quark.cn/s/1b338f22df73",
+      "platform": "夸克"
+    },
+    {
+      "title": "python入门",
+      "link": "https://pan.quark.cn/s/3c0172fb261b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python爬虫模块",
+      "link": "https://pan.quark.cn/s/545117804c5f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python爬虫 数据采集课程",
+      "link": "https://pan.quark.cn/s/4a00d30ef5e4",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python零基础数据库可视化教程",
+      "link": "https://pan.quark.cn/s/a8fd621faad1",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python零基础入门到爬虫实战",
+      "link": "https://pan.quark.cn/s/b33e6058d9c5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python零基础10天进阶视频",
+      "link": "https://pan.quark.cn/s/dd44f34bf8b5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python教程全套 全栈开发教程",
+      "link": "https://pan.quark.cn/s/c850857a3494",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python教程",
+      "link": "https://pan.quark.cn/s/d605fe22a73b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python技能拓展之人工智能",
+      "link": "https://pan.quark.cn/s/26341c24378a",
+      "platform": "夸克"
+    },
+    {
+      "title": "python基础教程电子版",
+      "link": "https://pan.quark.cn/s/8126a26189d6",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python打造停车场车位智能识别",
+      "link": "https://pan.quark.cn/s/e92602ea43c7",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python编程模块",
+      "link": "https://pan.quark.cn/s/c5551614317e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python21天：零基础进阶高级爬虫工程师",
+      "link": "https://pan.quark.cn/s/8ac5af054ffb",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python3玩转机器学习",
+      "link": "https://pan.quark.cn/s/4b17a08838bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python3入门机器学习 轻松入行人工智能",
+      "link": "https://pan.quark.cn/s/ab10df4f148d",
+      "platform": "夸克"
+    },
+    {
+      "title": "python3大厂之路",
+      "link": "https://pan.quark.cn/s/e7ec79893b9d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python 小甲鱼零基础入门学习",
+      "link": "https://pan.quark.cn/s/b2a849135bd1",
+      "platform": "夸克"
+    },
+    {
+      "title": "2021数据技术分析实战课程",
+      "link": "https://pan.quark.cn/s/2cf6e8852ae9",
+      "platform": "夸克"
+    },
+    {
+      "title": "B站-Python小白入门课",
+      "link": "https://pan.quark.cn/s/b9aa57b1a810",
+      "platform": "夸克"
+    },
+    {
+      "title": "11周精通python计划",
+      "link": "https://pan.quark.cn/s/0a78241223f7",
+      "platform": "夸克"
+    },
+    {
+      "title": "微专业 - 数据挖掘分析之Python篇",
+      "link": "https://pan.quark.cn/s/fcfdf51ac450",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go开发工程师.2020.慕课网",
+      "link": "https://pan.quark.cn/s/5c32f89e61d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "2020新版Go开发工程师完结",
+      "link": "https://pan.quark.cn/s/49c92b6782a0",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go阶段进阶实战课",
+      "link": "https://pan.quark.cn/s/c9242ca4cbbd",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go语言GUI编程",
+      "link": "https://pan.quark.cn/s/c0a5569b5a92",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go进阶训练营",
+      "link": "https://pan.quark.cn/s/afd967c5a568",
+      "platform": "夸克"
+    },
+    {
+      "title": "go进阶训练营4期",
+      "link": "https://pan.quark.cn/s/e0c6069b0d59",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go运维开发架构班.马哥",
+      "link": "https://pan.quark.cn/s/8f2a4b42d372",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go开发实战",
+      "link": "https://pan.quark.cn/s/4f3f2e025c5c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Google资深工程师深度讲解Go语言",
+      "link": "https://pan.quark.cn/s/28f67057a73c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go语言核心36讲",
+      "link": "https://pan.quark.cn/s/75818654db3e",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go语言从入门到实战",
+      "link": "https://pan.quark.cn/s/68f87f076a50",
+      "platform": "夸克"
+    },
+    {
+      "title": "GO语言从入门到实战.极客时间",
+      "link": "https://pan.quark.cn/s/3709c7ea03ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "Go 并发编程实战课",
+      "link": "https://pan.quark.cn/s/acbf51541744",
+      "platform": "夸克"
+    },
+    {
+      "title": "22讲通关Go语言.拉钩",
+      "link": "https://pan.quark.cn/s/ec7371d435ff",
+      "platform": "夸克"
+    },
+    {
+      "title": "黑马程序员linux入门到精通",
+      "link": "https://pan.quark.cn/s/77e324cbaf8d",
+      "platform": "夸克"
+    },
+    {
+      "title": "零基础玩转Linux+Ubuntu实战视频",
+      "link": "https://pan.quark.cn/s/aa56b891e009",
+      "platform": "夸克"
+    },
+    {
+      "title": "零基础学习Linux操作系统",
+      "link": "https://pan.quark.cn/s/9b8a06070040",
+      "platform": "夸克"
+    },
+    {
+      "title": "Linux操作系统零基础入门学习",
+      "link": "https://pan.quark.cn/s/d7313d3a922a",
+      "platform": "夸克"
+    },
+    {
+      "title": "高并发 高性能 高可用 MySQL 实战",
+      "link": "https://pan.quark.cn/s/73b810efae5e",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL实战45讲",
+      "link": "https://pan.quark.cn/s/2125b1c6ed5d",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL全套教程",
+      "link": "https://pan.quark.cn/s/fad35bfbee42",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL入门",
+      "link": "https://pan.quark.cn/s/4a84e8225199",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL.特级课视频教程",
+      "link": "https://pan.quark.cn/s/8e4499b3e6bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL数据库运维",
+      "link": "https://pan.quark.cn/s/38be97c303aa",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL.尚硅谷.MySQL核心技术",
+      "link": "https://pan.quark.cn/s/a117a1bacc17",
+      "platform": "夸克"
+    },
+    {
+      "title": "从0开始带你成为MySQL实战优化高手",
+      "link": "https://pan.quark.cn/s/46a8b5c42dee",
+      "platform": "夸克"
+    },
+    {
+      "title": "MySQL.8.0.26版课程-轻松入门",
+      "link": "https://pan.quark.cn/s/b4f3a06f4321",
+      "platform": "夸克"
+    },
+    {
+      "title": "Redis实战资料",
+      "link": "https://pan.quark.cn/s/58305b7dc35b",
+      "platform": "夸克"
+    },
+    {
+      "title": "魔乐科技JAVA+Oracle数据库视频课程",
+      "link": "https://pan.quark.cn/s/281a2acd3d00",
+      "platform": "夸克"
+    },
+    {
+      "title": "韩顺平.oracle视频教程",
+      "link": "https://pan.quark.cn/s/20c8318f7716",
+      "platform": "夸克"
+    },
+    {
+      "title": "剑破冰山Oracle开发艺术",
+      "link": "https://pan.quark.cn/s/84580bec07c2",
+      "platform": "夸克"
+    },
+    {
+      "title": "Oracle12c OCP",
+      "link": "https://pan.quark.cn/s/9c79ad88db0a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Oracle高可用",
+      "link": "https://pan.quark.cn/s/1c3919028dad",
+      "platform": "夸克"
+    },
+    {
+      "title": "价值1.67万的Oracle视频课程",
+      "link": "https://pan.quark.cn/s/93900788ec79",
+      "platform": "夸克"
+    },
+    {
+      "title": "ORACLE视频教学",
+      "link": "https://pan.quark.cn/s/833badc5d183",
+      "platform": "夸克"
+    },
+    {
+      "title": "Oracle.10G.数据库视频教程",
+      "link": "https://pan.quark.cn/s/db566f3c15d4",
+      "platform": "夸克"
+    },
+    {
+      "title": "阿里专家级并发编程",
+      "link": "https://pan.quark.cn/s/4410f21dcf84",
+      "platform": "夸克"
+    },
+    {
+      "title": "大流量高并发解决方案课程",
+      "link": "https://pan.quark.cn/s/95f334671900",
+      "platform": "夸克"
+    },
+    {
+      "title": "高并发系统设计40问",
+      "link": "https://pan.quark.cn/s/3707d957b30f",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java并发编程实战",
+      "link": "https://pan.quark.cn/s/dc2233a5bbb1",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java性能调优实战",
+      "link": "https://pan.quark.cn/s/31d67c280986",
+      "platform": "夸克"
+    },
+    {
+      "title": "大数据技术原理与应用",
+      "link": "https://pan.quark.cn/s/d99d82707240",
+      "platform": "夸克"
+    },
+    {
+      "title": "大数据处理技术Spark",
+      "link": "https://pan.quark.cn/s/b42a2fe738e2",
+      "platform": "夸克"
+    },
+    {
+      "title": "7周成为数据分析师",
+      "link": "https://pan.quark.cn/s/646ca54a2de1",
+      "platform": "夸克"
+    },
+    {
+      "title": "从零开始进阶数据分析师",
+      "link": "https://pan.quark.cn/s/c371a7f240c3",
+      "platform": "夸克"
+    },
+    {
+      "title": "从零学可视化数据分析师教程",
+      "link": "https://pan.quark.cn/s/03deb6d0cc6a",
+      "platform": "夸克"
+    },
+    {
+      "title": "ClickHouse 火热的数据分析引擎",
+      "link": "https://pan.quark.cn/s/31ca12fbf227",
+      "platform": "夸克"
+    },
+    {
+      "title": "大数据项目之尚品汇电商数仓",
+      "link": "https://pan.quark.cn/s/f46782f823e6",
+      "platform": "夸克"
+    },
+    {
+      "title": "GEO数据分析系列视频课程",
+      "link": "https://pan.quark.cn/s/7dc07d7da0ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "数据分析",
+      "link": "https://pan.quark.cn/s/7e71765244fe",
+      "platform": "夸克"
+    },
+    {
+      "title": "云计算与大数据零基础特训班",
+      "link": "https://pan.quark.cn/s/490583f1e09f",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧数据产品经理完整版",
+      "link": "https://pan.quark.cn/s/4bc505700b25",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧廖雪峰大数据分析",
+      "link": "https://pan.quark.cn/s/db25e27c1142",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧web全栈架构师",
+      "link": "https://pan.quark.cn/s/a476ccbabdc0",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧数据分析全栈工程师",
+      "link": "https://pan.quark.cn/s/6301a74be8be",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧“门徒计划”Web前端方向",
+      "link": "https://pan.quark.cn/s/0b343439a5ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧Web全栈项目实战2021",
+      "link": "https://pan.quark.cn/s/4e24780ea23c",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧JavaEE架构师第七期",
+      "link": "https://pan.quark.cn/s/bdb0aa631c80",
+      "platform": "夸克"
+    },
+    {
+      "title": "开课吧C语言程序设计",
+      "link": "https://pan.quark.cn/s/3d1e2b5ea6ee",
+      "platform": "夸克"
+    },
+    {
+      "title": "Spring从入门到精通全套教程",
+      "link": "https://pan.quark.cn/s/3af2cc90171b",
+      "platform": "夸克"
+    },
+    {
+      "title": "2021全新SpringMVC框架教程",
+      "link": "https://pan.quark.cn/s/2addaec9eca5",
+      "platform": "夸克"
+    },
+    {
+      "title": "SpringCloud微服务2021实战教程",
+      "link": "https://pan.quark.cn/s/0c46c4233ca8",
+      "platform": "夸克"
+    },
+    {
+      "title": "软件测试-南京大学-陈振宇",
+      "link": "https://pan.quark.cn/s/ba22e7e4f1d9",
+      "platform": "夸克"
+    },
+    {
+      "title": "软件测试入门到项目实战",
+      "link": "https://pan.quark.cn/s/bbbbbaee21ab",
+      "platform": "夸克"
+    },
+    {
+      "title": "移动端自动化测试实战",
+      "link": "https://pan.quark.cn/s/f5de507987f6",
+      "platform": "夸克"
+    },
+    {
+      "title": "说透性能测试",
+      "link": "https://pan.quark.cn/s/4c1987b8d4c4",
+      "platform": "夸克"
+    },
+    {
+      "title": "测试开发入门与实战",
+      "link": "https://pan.quark.cn/s/e481a71e5798",
+      "platform": "夸克"
+    },
+    {
+      "title": "高效敏捷测试 49 讲",
+      "link": "https://pan.quark.cn/s/00dcc4136b6d",
+      "platform": "夸克"
+    },
+    {
+      "title": "运维高手的36项修炼",
+      "link": "https://pan.quark.cn/s/de093a867990",
+      "platform": "夸克"
+    },
+    {
+      "title": "微服务质量保障 20 讲",
+      "link": "https://pan.quark.cn/s/9865c4ca5d81",
+      "platform": "夸克"
+    },
+    {
+      "title": "软件测试52讲",
+      "link": "https://pan.quark.cn/s/c37658bd7d8e",
+      "platform": "夸克"
+    },
+    {
+      "title": "测试开发核心技术 46 讲",
+      "link": "https://pan.quark.cn/s/89b1f1620096",
+      "platform": "夸克"
+    },
+    {
+      "title": "新手从零基础建站初级网站建设",
+      "link": "https://pan.quark.cn/s/4372049af02e",
+      "platform": "夸克"
+    },
+    {
+      "title": "HTTP协议原理+实践Web开发",
+      "link": "https://pan.quark.cn/s/eabc0fc299fc",
+      "platform": "夸克"
+    },
+    {
+      "title": "零基础1小时建站教程",
+      "link": "https://pan.quark.cn/s/0e022849f60d",
+      "platform": "夸克"
+    },
+    {
+      "title": "_net【187.94MB】",
+      "link": "https://pan.quark.cn/s/facf9e9e8e33",
+      "platform": "夸克"
+    },
+    {
+      "title": "Ajax【170.73MB】",
+      "link": "https://pan.quark.cn/s/3c818dbd4470",
+      "platform": "夸克"
+    },
+    {
+      "title": "Android【3.34GB】",
+      "link": "https://pan.quark.cn/s/6b9b03c6e402",
+      "platform": "夸克"
+    },
+    {
+      "title": "AngularJS【106.98MB】",
+      "link": "https://pan.quark.cn/s/8dcb2070e218",
+      "platform": "夸克"
+    },
+    {
+      "title": "ASP【327.66MB】",
+      "link": "https://pan.quark.cn/s/bf0f0f8f2e2c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Bootstrap【280.97MB】",
+      "link": "https://pan.quark.cn/s/6d9e1b0deb7b",
+      "platform": "夸克"
+    },
+    {
+      "title": "C【4.97GB】",
+      "link": "https://pan.quark.cn/s/87db57b9bab2",
+      "platform": "夸克"
+    },
+    {
+      "title": "C#【1.40GB】",
+      "link": "https://pan.quark.cn/s/9f9e7499f29f",
+      "platform": "夸克"
+    },
+    {
+      "title": "C++【1.32GB】",
+      "link": "https://pan.quark.cn/s/6c448a759bdb",
+      "platform": "夸克"
+    },
+    {
+      "title": "CSS【1.16GB】",
+      "link": "https://pan.quark.cn/s/fdaec3e407a3",
+      "platform": "夸克"
+    },
+    {
+      "title": "程序员141个文档【4.98GB】",
+      "link": "https://pan.quark.cn/s/c11b02db07bb",
+      "platform": "夸克"
+    },
+    {
+      "title": "Django【245.54MB】",
+      "link": "https://pan.quark.cn/s/44908e4408bc",
+      "platform": "夸克"
+    },
+    {
+      "title": "DOS【143.45MB】",
+      "link": "https://pan.quark.cn/s/87ba3dd55025",
+      "platform": "夸克"
+    },
+    {
+      "title": "Erlang【91.33MB】",
+      "link": "https://pan.quark.cn/s/d54908320521",
+      "platform": "夸克"
+    },
+    {
+      "title": "GO【788.04MB】",
+      "link": "https://pan.quark.cn/s/82f53481e965",
+      "platform": "夸克"
+    },
+    {
+      "title": "汇编语言【241.23MB】",
+      "link": "https://pan.quark.cn/s/8c39566dbc14",
+      "platform": "夸克"
+    },
+    {
+      "title": "HTML【440.66MB】",
+      "link": "https://pan.quark.cn/s/fb5d048c65be",
+      "platform": "夸克"
+    },
+    {
+      "title": "HTML5【989.05MB】",
+      "link": "https://pan.quark.cn/s/f35496e66d05",
+      "platform": "夸克"
+    },
+    {
+      "title": "IOS【504.16MB】",
+      "link": "https://pan.quark.cn/s/6f7354086645",
+      "platform": "夸克"
+    },
+    {
+      "title": "Java【7.13GB】",
+      "link": "https://pan.quark.cn/s/8a14c8fe4395",
+      "platform": "夸克"
+    },
+    {
+      "title": "JavaScript【2.01GB】",
+      "link": "https://pan.quark.cn/s/d9c42fd0642b",
+      "platform": "夸克"
+    },
+    {
+      "title": "Jquery【234.66MB】",
+      "link": "https://pan.quark.cn/s/4758d360c9db",
+      "platform": "夸克"
+    },
+    {
+      "title": "Kotlin【552.42MB】",
+      "link": "https://pan.quark.cn/s/5da1236de329",
+      "platform": "夸克"
+    },
+    {
+      "title": "Labview【376.02MB】",
+      "link": "https://pan.quark.cn/s/a8242873e2d6",
+      "platform": "夸克"
+    },
+    {
+      "title": "Lua【610.58MB】",
+      "link": "https://pan.quark.cn/s/e70b28b4615a",
+      "platform": "夸克"
+    },
+    {
+      "title": "Matlab【1.95GB】",
+      "link": "https://pan.quark.cn/s/525845efa604",
+      "platform": "夸克"
+    },
+    {
+      "title": "Minecraft【41.21MB】",
+      "link": "https://pan.quark.cn/s/8aa0db85b42b",
+      "platform": "夸克"
+    },
+    {
+      "title": "MongoDB【300.30MB】",
+      "link": "https://pan.quark.cn/s/54dc94a4151d",
+      "platform": "夸克"
+    },
+    {
+      "title": "Mybatis【378.78MB】",
+      "link": "https://pan.quark.cn/s/80cfa076e715",
+      "platform": "夸克"
+    },
+    {
+      "title": "Nodejs【172.40MB】",
+      "link": "https://pan.quark.cn/s/6c0f115a56c7",
+      "platform": "夸克"
+    },
+    {
+      "title": "OCaml【42.94MB】",
+      "link": "https://pan.quark.cn/s/63418b114207",
+      "platform": "夸克"
+    },
+    {
+      "title": "Pascal【24.53MB】",
+      "link": "https://pan.quark.cn/s/5d8c2aa861f9",
+      "platform": "夸克"
+    },
+    {
+      "title": "Perl【28.78MB】",
+      "link": "https://pan.quark.cn/s/58060b77c3af",
+      "platform": "夸克"
+    },
+    {
+      "title": "PHP【2.46GB】",
+      "link": "https://pan.quark.cn/s/0891c338f641",
+      "platform": "夸克"
+    },
+    {
+      "title": "Python【6.28GB】",
+      "link": "https://pan.quark.cn/s/4b8cc73ec055",
+      "platform": "夸克"
+    },
+    {
+      "title": "R【202.33MB】",
+      "link": "https://pan.quark.cn/s/07cc3a8a9f94",
+      "platform": "夸克"
+    },
+    {
+      "title": "react【140.49MB】",
+      "link": "https://pan.quark.cn/s/6677c5a2039c",
+      "platform": "夸克"
+    },
+    {
+      "title": "Redis【194.26MB】",
+      "link": "https://pan.quark.cn/s/646172579613",
+      "platform": "夸克"
+    },
+    {
+      "title": "Rust【208.78MB】",
+      "link": "https://pan.quark.cn/s/4099e5ad4e99",
+      "platform": "夸克"
+    },
+    {
+      "title": "scala【94.38MB】",
+      "link": "https://pan.quark.cn/s/51e8ca9fbba5",
+      "platform": "夸克"
+    },
+    {
+      "title": "Scala【326.26MB】",
+      "link": "https://pan.quark.cn/s/ab434cacfacc",
+      "platform": "夸克"
+    },
+    {
+      "title": "Scratch【142.71MB】",
+      "link": "https://pan.quark.cn/s/382438c20da1",
+      "platform": "夸克"
+    },
+    {
+      "title": "Servlet【68.75MB】",
+      "link": "https://pan.quark.cn/s/d3563b3c0f1d",
+      "platform": "夸克"
+    },
+    {
+      "title": "数据库【1.22GB】",
+      "link": "https://pan.quark.cn/s/d1bc496e35e3",
+      "platform": "夸克"
+    },
+    {
+      "title": "Spring【3.06GB】",
+      "link": "https://pan.quark.cn/s/af3cf03a974f",
+      "platform": "夸克"
+    },
+    {
+      "title": "SQL【285.59MB】",
+      "link": "https://pan.quark.cn/s/82abc753089c",
+      "platform": "夸克"
+    },
+    {
+      "title": "SQL-MySQL【945.00MB】",
+      "link": "https://pan.quark.cn/s/5198edf60666",
+      "platform": "夸克"
+    },
+    {
+      "title": "SQL-NoSQL【522.34MB】",
+      "link": "https://pan.quark.cn/s/6138eb8def1c",
+      "platform": "夸克"
+    },
+    {
+      "title": "SQL-PostgreSQL【125.29MB】",
+      "link": "https://pan.quark.cn/s/9983104a1099",
+      "platform": "夸克"
+    },
+    {
+      "title": "SQL-SQL Server【150.01MB】",
+      "link": "https://pan.quark.cn/s/ad0abff1b833",
+      "platform": "夸克"
+    },
+    {
+      "title": "Swifi【7.55MB】",
+      "link": "https://pan.quark.cn/s/4df6d9cc1351",
+      "platform": "夸克"
+    },
+    {
+      "title": "图形数据库【126.94MB】",
+      "link": "https://pan.quark.cn/s/99d04508a952",
+      "platform": "夸克"
+    },
+    {
+      "title": "VBA【461.20MB】",
+      "link": "https://pan.quark.cn/s/0eab5b41fd22",
+      "platform": "夸克"
+    },
+    {
+      "title": "Vue【748.66MB】",
+      "link": "https://pan.quark.cn/s/d03c379b1aa8",
+      "platform": "夸克"
+    },
+    {
+      "title": "WEB【1.35GB】",
+      "link": "https://pan.quark.cn/s/af8c1bb372d1",
+      "platform": "夸克"
+    },
+    {
+      "title": "WeChat【553.94MB】",
+      "link": "https://pan.quark.cn/s/1967078ef83d",
+      "platform": "夸克"
+    },
+    {
+      "title": "WPF【36.76MB】",
+      "link": "https://pan.quark.cn/s/aecd757b3ebc",
+      "platform": "夸克"
+    },
+    {
+      "title": "XML【31.80MB】",
+      "link": "https://pan.quark.cn/s/6825bd77c2fb",
+      "platform": "夸克"
+    },
+    {
+      "title": "Zookeeper【2.70MB】",
+      "link": "https://pan.quark.cn/s/8012103dee37",
+      "platform": "夸克"
+    },
+    {
+      "title": "自然语言【426.72MB】",
+      "link": "https://pan.quark.cn/s/af0dcfe621ac",
+      "platform": "夸克"
+    },
+    {
+      "title": "正则表达式【254.42MB】",
+      "link": "https://pan.quark.cn/s/0e22b790b2ad",
+      "platform": "夸克"
+    }
+  ],
+  "fuye": [
+    {
+      "title": "【股票教程】【投资理财学习】各类机构培训课大合集",
+      "link": "https://pan.quark.cn/s/f81d02cb8620",
+      "platform": "夸克"
+    },
+    {
+      "title": "视频号分成计划实操指南，零基础手机操作",
+      "link": "https://pan.quark.cn/s/ff821fc44a15",
+      "platform": "夸克"
+    },
+    {
+      "title": "AI创变营，从0到1学AI落地赚钱全场景实战课",
+      "link": "https://pan.quark.cn/s/2d2073a71804",
+      "platform": "夸克"
+    },
+    {
+      "title": "短视频女装带货训练营，突破高收益实操指南",
+      "link": "https://pan.quark.cn/s/e7c67b054b80",
+      "platform": "夸克"
+    },
+    {
+      "title": "抖音+小红书饰品卖货全流程变现路",
+      "link": "https://pan.quark.cn/s/ad0d5a410149",
+      "platform": "夸克"
+    },
+    {
+      "title": "拼多多虚拟品类运营指南，机器人自动发货",
+      "link": "https://pan.quark.cn/s/516deb9257f8",
+      "platform": "夸克"
+    },
+    {
+      "title": "TikTok全链路变现实操课程",
+      "link": "https://pan.quark.cn/s/8869fd6d95b7",
+      "platform": "夸克"
+    },
+    {
+      "title": "2024网赚神器【各种路子、各种副业】",
+      "link": "https://pan.quark.cn/s/ce34f73f050a",
+      "platform": "夸克"
+    },
+    {
+      "title": "TikTok新手到精进训练营",
+      "link": "https://pan.quark.cn/s/34c7b791e414",
+      "platform": "夸克"
+    },
+    {
+      "title": "生财有术【第8期及往期各种资料】",
+      "link": "https://pan.quark.cn/s/848ebd011a61",
+      "platform": "夸克"
+    },
+    {
+      "title": "AI课程大全+行业报告专区【付费购买 134GB】",
+      "link": "https://pan.quark.cn/s/b06ec7e7c425",
+      "platform": "夸克"
+    },
+    {
+      "title": "餐饮小吃行业培训课程合集",
+      "link": "https://pan.xunlei.com/s/VOcjBAFyE8pDCpgYf-WGxkpWA1?pwd=h8md",
+      "platform": "夸克"
+    },
+    {
+      "title": "自媒体IP·超级训练营2025年干货课程",
+      "link": "https://pan.xunlei.com/s/VOcjBOKrD2lll3aBp80qFRm0A1?pwd=7ea8",
+      "platform": "夸克"
+    },
+    {
+      "title": "抖音小店有货源零基础实操课程",
+      "link": "https://pan.xunlei.com/s/VOcjBWNL1u24vf1XVjG14qDnA1?pwd=z2qa",
+      "platform": "夸克"
+    },
+    {
+      "title": "影视剪辑号实操0基础带货变现",
+      "link": "https://pan.xunlei.com/s/VOcjBekrmel012zpQMBjOA0VA1?pwd=2zhq",
+      "platform": "夸克"
+    },
+    {
+      "title": "小红书电商运营课程从零开始",
+      "link": "https://pan.xunlei.com/s/VOcjBmewMYRZWB8k3du0AiypA1?pwd=djkk",
+      "platform": "夸克"
+    },
+    {
+      "title": "21天写作训练营，一站式解决提笔难题",
+      "link": "https://pan.xunlei.com/s/VOcjBvtzRj34fHEv9j5fK3egA1?pwd=fhbb",
+      "platform": "夸克"
+    },
+    {
+      "title": "99套小吃配方+创业落地指南",
+      "link": "https://pan.xunlei.com/s/VOcjC9T5lWSubj1cl0uBQAbLA1?pwd=s9gg",
+      "platform": "夸克"
+    }
+  ],
+  "xunlei": [
+    {
+      "title": "🔥天涯神贴1000篇精华帖",
+      "link": "https://pan.xunlei.com/s/VOoZ23e7Vs7hrnOwT2cXQ5_2A1?pwd=byd3",
+      "platform": "迅雷"
+    },
+    {
+      "title": "红警_帝国_植物单机游戏",
+      "link": "https://pan.xunlei.com/s/VOoZ29aAeZeZVX395CSEX0VUA1?pwd=9ybe",
+      "platform": "迅雷"
+    },
+    {
+      "title": "世界名牌大学公开课",
+      "link": "https://pan.xunlei.com/s/VOoZ2O_9hRUazS3X_LRhuH7wA1?pwd=5t28",
+      "platform": "迅雷"
+    },
+    {
+      "title": "ChinaTextbook(小初高大学PDF教材)",
+      "link": "https://pan.xunlei.com/s/VOoZ2ESGlY8VOfGyM0nlZPy7A1?pwd=mrtj",
+      "platform": "迅雷"
+    },
+    {
+      "title": "全国各地地方志4000+本【101G】",
+      "link": "https://pan.xunlei.com/s/VOoZ2JDkVs7hrnOwT2cXQGY7A1?pwd=dtak",
+      "platform": "迅雷"
+    },
+    {
+      "title": "韩国综艺合集(未成年勿进)",
+      "link": "https://pan.xunlei.com/s/VOoZHl81Vs7hrnOwT2cXbZyIA1?pwd=9qhr",
+      "platform": "迅雷"
+    },
+    {
+      "title": "男女组队荒野求生系列",
+      "link": "https://pan.xunlei.com/s/VOoZHutCQNWyE8hqC3EppcA4A1?pwd=dhgg",
+      "platform": "迅雷"
+    },
+    {
+      "title": "好看的日韩小短剧1000+部",
+      "link": "https://pan.xunlei.com/s/VOoZHzumTF6camJibe4L0thWA1?pwd=5cve",
+      "platform": "迅雷"
+    },
+    {
+      "title": "最强抖音收费短剧合集361部",
+      "link": "https://pan.xunlei.com/s/VOoZ-qVdUQ--SjetWw7EkXpiA1?pwd=t7df",
+      "platform": "迅雷"
+    },
+    {
+      "title": "广场舞视频教学500首-高清版",
+      "link": "https://pan.xunlei.com/s/VOoZCSlAfCn-b4jB5J613YmVA1?pwd=y4z3",
+      "platform": "迅雷"
+    },
+    {
+      "title": "U盘无损音质车载音乐",
+      "link": "https://pan.xunlei.com/s/VOoZ03IITF6camJibe4KodYYA1?pwd=4jqu",
+      "platform": "迅雷"
+    },
+    {
+      "title": "网易云黑胶VIP歌曲",
+      "link": "https://pan.xunlei.com/s/VOoZ08nRI8XO1LJ7bAIuGTTtA1?pwd=ug5h",
+      "platform": "迅雷"
+    },
+    {
+      "title": "超全音乐合集(压缩包)",
+      "link": "https://pan.xunlei.com/s/VOoZ0EeTpT6x1PCNGbLjuzWAA1?pwd=eznp",
+      "platform": "迅雷"
+    },
+    {
+      "title": "车载高清MV【持续更新】",
+      "link": "https://pan.xunlei.com/s/VOoZ0J_XKFt-jiuvPCHWVfSvA1?pwd=r8by",
+      "platform": "迅雷"
+    },
+    {
+      "title": "10万首音乐歌曲全类目合集",
+      "link": "https://pan.xunlei.com/s/VOoZ6lXUAjV1C-Oax7dP9l6KA1?pwd=smtw",
+      "platform": "迅雷"
+    },
+    {
+      "title": "最新精整无损音乐专题【896GB】",
+      "link": "https://pan.xunlei.com/s/VOoZ6qVtkzdKuMYT5hKyl4ynA1?pwd=danp",
+      "platform": "迅雷"
+    },
+    {
+      "title": "华语经典-流行-老歌合集_1900首",
+      "link": "https://pan.xunlei.com/s/VOoZ6vHKZy8T7jdl4Lm5WfnQA1?pwd=8jrv",
+      "platform": "迅雷"
+    },
+    {
+      "title": "华语乐坛5000多首精选无损歌曲大合集",
+      "link": "https://pan.xunlei.com/s/VOoZ6zktS48pj1UpE5UlYS61A1?pwd=q9vy",
+      "platform": "迅雷"
+    },
+    {
+      "title": "3000首华语经典歌曲FLAC无损收藏系列",
+      "link": "https://pan.xunlei.com/s/VOoZ77uXOb3U0PY_lRZCoLDsA1?pwd=vm88",
+      "platform": "迅雷"
+    },
+    {
+      "title": "串烧舞曲大合集(单首1小时左右)",
+      "link": "https://pan.xunlei.com/s/VOoZ7Jr5QNWyE8hqC3Ephor9A1?pwd=6xus",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音热歌排行榜620首高品质MP3",
+      "link": "https://pan.xunlei.com/s/VOoZ7Rj9pT6x1PCNGbLk-q1lA1?pwd=8d8f",
+      "platform": "迅雷"
+    },
+    {
+      "title": "Beyond无损音乐合集",
+      "link": "https://pan.xunlei.com/s/VOoZ0RCghQVfWfBKdyaD-0I5A1?pwd=8e9n",
+      "platform": "迅雷"
+    },
+    {
+      "title": "陈奕迅无损音乐专题",
+      "link": "https://pan.xunlei.com/s/VOoZ0VkTAjV1C-Oax7dP51y8A1?pwd=ye3y",
+      "platform": "迅雷"
+    },
+    {
+      "title": "刀郎全部无损单曲合集",
+      "link": "https://pan.xunlei.com/s/VOoZ0dSYAjV1C-Oax7dP5BjoA1?pwd=gt2g",
+      "platform": "迅雷"
+    },
+    {
+      "title": "邓紫棋无损单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ0n9Ozr77sWIVkAbtpMFJA1?pwd=kref",
+      "platform": "迅雷"
+    },
+    {
+      "title": "凤凰传奇 无损单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ0tQmhQVfWfBKdyaD-OXaA1?pwd=7m42",
+      "platform": "迅雷"
+    },
+    {
+      "title": "海来阿木无损单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ0yfBhRUazS3X_LRhtHz5A1?pwd=a6ew",
+      "platform": "迅雷"
+    },
+    {
+      "title": "林俊杰无损单曲合集",
+      "link": "https://pan.xunlei.com/s/VOoZ12SR951lMoP1kyoe3LhWA1?pwd=496c",
+      "platform": "迅雷"
+    },
+    {
+      "title": "田馥甄 无损单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ17MXhbT46ZgZY0XlmOF4A1?pwd=kqg7",
+      "platform": "迅雷"
+    },
+    {
+      "title": "王菲 无损单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ1Cfj039mhdcerK3ORYIvA1?pwd=djzp",
+      "platform": "迅雷"
+    },
+    {
+      "title": "五月天 无损专辑",
+      "link": "https://pan.xunlei.com/s/VOoZ1I4ZTF6camJibe4KpYPMA1?pwd=582a",
+      "platform": "迅雷"
+    },
+    {
+      "title": "伍佰无损音乐合集",
+      "link": "https://pan.xunlei.com/s/VOoZ1NKTTF6camJibe4KpaHmA1?pwd=jar6",
+      "platform": "迅雷"
+    },
+    {
+      "title": "张学友1985-2013音乐作品全集 212CD",
+      "link": "https://pan.xunlei.com/s/VOoZ1U21louzc2AEXbZ6SYkqA1?pwd=tcj6",
+      "platform": "迅雷"
+    },
+    {
+      "title": "莫文蔚无损音乐合集",
+      "link": "https://pan.xunlei.com/s/VOoZ1_HOhAHTWfzXRjHgFlPaA1?pwd=gifu",
+      "platform": "迅雷"
+    },
+    {
+      "title": "周杰伦无损专辑+单曲",
+      "link": "https://pan.xunlei.com/s/VOoZ1fLaUQ--SjetWw7Eln2AA1?pwd=aqs9",
+      "platform": "迅雷"
+    },
+    {
+      "title": "摇滚四大才子精选合集",
+      "link": "https://pan.xunlei.com/s/VOoZ1kU3eZeZVX395CSEWk63A1?pwd=xcew",
+      "platform": "迅雷"
+    },
+    {
+      "title": "费玉清150首精选歌曲合集打包",
+      "link": "https://pan.xunlei.com/s/VOoZ1pSflouzc2AEXbZ6So4kA1?pwd=wwjf",
+      "platform": "迅雷"
+    },
+    {
+      "title": "周深 无损音乐集",
+      "link": "https://pan.xunlei.com/s/VOoZ1uVjBWyjiOXaRmYhnO2mA1?pwd=hhuk",
+      "platform": "迅雷"
+    },
+    {
+      "title": "2026车载试音碟HiFi音质金曲合集",
+      "link": "https://pan.xunlei.com/s/VOoZ8m9YBWyjiOXaRmYhspn_A1?pwd=hx89",
+      "platform": "迅雷"
+    },
+    {
+      "title": "2026高燃运动歌曲无损合集",
+      "link": "https://pan.xunlei.com/s/VOoZ8wR7kzdKuMYT5hKymf5BA1?pwd=uu9c",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音2025年度热歌榜",
+      "link": "https://pan.xunlei.com/s/VOoZDOZpdPS58iJUfZ1zTWxIA1?pwd=mtku",
+      "platform": "迅雷"
+    },
+    {
+      "title": "动漫番剧软件",
+      "link": "https://pan.xunlei.com/s/VOoZ-DSnlY8VOfGyM0nlWvJ7A1?pwd=ehaf",
+      "platform": "迅雷"
+    },
+    {
+      "title": "漫画软件合集",
+      "link": "https://pan.xunlei.com/s/VOoZ-MPOlY8VOfGyM0nlX-H-A1?pwd=h65s",
+      "platform": "迅雷"
+    },
+    {
+      "title": "动漫番剧软件合集",
+      "link": "https://pan.xunlei.com/s/VOoZ-WKTwzIW097aF5zUsmONA1?pwd=brj4",
+      "platform": "迅雷"
+    },
+    {
+      "title": "番漫追剧类软件合集",
+      "link": "https://pan.xunlei.com/s/VOoZ-fQse6KP8OdW2LiHG9aHA1?pwd=68f7",
+      "platform": "迅雷"
+    },
+    {
+      "title": "漫画+动漫+短剧+追剧综合App",
+      "link": "https://pan.xunlei.com/s/VOoZ2upZUQ--SjetWw7EmdqcA1?pwd=w8k6",
+      "platform": "迅雷"
+    },
+    {
+      "title": "模拟器合集(Switch游戏必须使用)",
+      "link": "https://pan.xunlei.com/s/VOoZ8feLeZeZVX395CSEawB7A1?pwd=aazf",
+      "platform": "迅雷"
+    },
+    {
+      "title": "OpenClaw龙虾实用指南(安装包+教程)",
+      "link": "https://pan.xunlei.com/s/VOoZ8r7ihQVfWfBKdyaD5fpYA1?pwd=5mbi",
+      "platform": "迅雷"
+    },
+    {
+      "title": "零基础学习教程(PS/AE/PR/Python等)",
+      "link": "https://pan.xunlei.com/s/VOoZ7vADo8yZulLcGvo96jqfA1?pwd=zmvg",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音剪辑课/剪映视频教程",
+      "link": "https://pan.xunlei.com/s/VOoZA43BggtBP6tjlJw2YbRZA1?pwd=nxcr",
+      "platform": "迅雷"
+    },
+    {
+      "title": "TikTok洗稿剪辑全流程课",
+      "link": "https://pan.xunlei.com/s/VOoZAeJ9RCFH6775MzXNK6WdA1?pwd=dm4j",
+      "platform": "迅雷"
+    },
+    {
+      "title": "即梦AI全系列教学(0基础新手到大神)",
+      "link": "https://pan.xunlei.com/s/VOoZAjBW3UVZEh5CzS-y1Ft_A1?pwd=ejgd",
+      "platform": "迅雷"
+    },
+    {
+      "title": "自媒生路·小红书基础课",
+      "link": "https://pan.xunlei.com/s/VOoZAoMRlY8VOfGyM0nlfGS7A1?pwd=7ccq",
+      "platform": "迅雷"
+    },
+    {
+      "title": "闲鱼零基础入门精细化运营实战教学",
+      "link": "https://pan.xunlei.com/s/VOoZAtBneZeZVX395CSEcVzqA1?pwd=yarz",
+      "platform": "迅雷"
+    },
+    {
+      "title": "剪映高级课程-核心技能精通",
+      "link": "https://pan.xunlei.com/s/VOoZAyuoZy8T7jdl4Lm5_ApNA1?pwd=pygc",
+      "platform": "迅雷"
+    },
+    {
+      "title": "小红书爆文底层逻辑",
+      "link": "https://pan.xunlei.com/s/VOoZB8-zdPS58iJUfZ1zS0sNA1?pwd=z6v5",
+      "platform": "迅雷"
+    },
+    {
+      "title": "闲鱼实操课：从起号到爆单指南",
+      "link": "https://pan.xunlei.com/s/VOoZC-ewS48pj1UpE5UlbH-FA1?pwd=pbap",
+      "platform": "迅雷"
+    },
+    {
+      "title": "小红书陪跑训练营-副业变现",
+      "link": "https://pan.xunlei.com/s/VOoZC4XgRCFH6775MzXNLKlXA1?pwd=828x",
+      "platform": "迅雷"
+    },
+    {
+      "title": "AI自媒体起号课程-小白两周学会",
+      "link": "https://pan.xunlei.com/s/VOoZC8wMlouzc2AEXbZ6_eLXA1?pwd=t5g8",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音小店盈利课全环节拆解",
+      "link": "https://pan.xunlei.com/s/VOoZCEmTBWyjiOXaRmYhvNUHA1?pwd=h89w",
+      "platform": "迅雷"
+    },
+    {
+      "title": "淘宝虚拟项目垂直玩法-文案资料",
+      "link": "https://pan.xunlei.com/s/VOoZCN9wS48pj1UpE5UlbW9AA1?pwd=8xhh",
+      "platform": "迅雷"
+    },
+    {
+      "title": "视频号AI+书单变现新玩法拆解",
+      "link": "https://pan.xunlei.com/s/VOoZCXVWeZeZVX395CSEdmXlA1?pwd=pfdb",
+      "platform": "迅雷"
+    },
+    {
+      "title": "小红书图书带货 10步爆单法",
+      "link": "https://pan.xunlei.com/s/VOoZCbwTVs7hrnOwT2cXYi_uA1?pwd=avfr",
+      "platform": "迅雷"
+    },
+    {
+      "title": "剪映视频剪辑从小白到大师教程合集",
+      "link": "https://pan.xunlei.com/s/VOoZCi9JZcV7JfjVnaBPCRypA1?pwd=x8wg",
+      "platform": "迅雷"
+    },
+    {
+      "title": "抖音AI图文短视频带货全流程玩法",
+      "link": "https://pan.xunlei.com/s/VOoZDKBJggtBP6tjlJw2_lLiA1?pwd=k6k6",
+      "platform": "迅雷"
+    },
+    {
+      "title": "99套小吃配方+创业落地指南",
+      "link": "https://pan.xunlei.com/s/VOoZ--zBciF-uIDezkzvVsD1A1?pwd=y34q",
+      "platform": "迅雷"
+    },
+    {
+      "title": "王德峰讲《道德经》《庄子》完结",
+      "link": "https://pan.xunlei.com/s/VOoZ9zw9hQVfWfBKdyaD73WvA1?pwd=s6eh",
+      "platform": "迅雷"
+    }
+  ]
+}

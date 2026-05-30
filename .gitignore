@@ -1,0 +1,11 @@
+# 银河录像局相关（待合作后更新）
+yhlx.html
+渠道合作申请邮件.txt
+网站介绍文案.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+nul

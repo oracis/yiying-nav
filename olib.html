@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OLIB 开源图书 · Z-Library 无限下载器</title>
+<meta name="description" content="OLIB 开源图书 - 免费开源 Z-Library 电子书下载工具，无需注册，无限下载">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-primary: #0f0f1a;
+    --bg-secondary: #1a1a2e;
+    --bg-card: rgba(255,255,255,0.04);
+    --border-glass: rgba(255,255,255,0.08);
+    --text-primary: #f0f0f5;
+    --text-secondary: #a0a0b8;
+    --text-muted: #606080;
+    --accent-blue: #6366f1;
+    --accent-purple: #8b5cf6;
+    --accent-green: #10b981;
+    --accent-yellow: #f59e0b;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Noto Sans SC', -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+
+  /* Navbar */
+  .navbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(15,15,26,0.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border-glass);
+  }
+  .navbar-inner {
+    max-width: 1400px; margin: 0 auto;
+    padding: 0 32px; height: 64px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 800; color: #fff; text-decoration: none; }
+  .logo-icon { font-size: 1.5rem; }
+  .nav-links { display: flex; gap: 8px; list-style: none; }
+  .nav-links a {
+    padding: 8px 18px; border-radius: 100px; font-size: 0.9rem; font-weight: 500;
+    color: var(--text-secondary); text-decoration: none; transition: all 0.25s;
+  }
+  .nav-links a:hover, .nav-links a.active { background: rgba(99,102,241,0.15); color: var(--accent-blue); }
+
+  /* Hero */
+  .hero {
+    padding: 140px 24px 80px;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(99,102,241,0.08) 0%, transparent 60%);
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 600px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(99,102,241,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; margin-bottom: 16px; }
+  .hero .subtitle { color: var(--accent-purple); font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; }
+  .hero p { color: var(--text-secondary); font-size: 1.05rem; max-width: 640px; margin: 0 auto 32px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 16px; border-radius: 100px;
+    background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.25);
+    font-size: 0.85rem; color: var(--accent-green); margin-bottom: 20px;
+  }
+  .hero-badge .dot {
+    width: 8px; height: 8px; background: var(--accent-green); border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  /* Buttons */
+  .btn-group { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 32px; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 36px; border-radius: 100px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff; font-size: 1rem; font-weight: 700;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16,1,0.3,1);
+    box-shadow: 0 4px 20px rgba(99,102,241,0.3);
+  }
+  .btn-primary:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 8px 30px rgba(99,102,241,0.45); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 36px; border-radius: 100px;
+    background: var(--bg-card); border: 1px solid var(--border-glass);
+    color: var(--text-primary); font-size: 1rem; font-weight: 600;
+    text-decoration: none; cursor: pointer; transition: all 0.3s;
+  }
+  .btn-secondary:hover { border-color: var(--accent-purple); background: rgba(139,92,246,0.08); }
+
+  /* Sections */
+  .section { max-width: 1400px; margin: 0 auto; padding: 80px 32px; }
+  .section-header { text-align: center; margin-bottom: 48px; }
+  .section-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 16px; border-radius: 100px;
+    background: rgba(99,102,241,0.1); border: 1px solid rgba(99,102,241,0.2);
+    font-size: 0.85rem; color: var(--accent-blue); font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .section-header h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 12px; }
+  .section-header p { color: var(--text-secondary); font-size: 1rem; }
+
+  /* Feature cards */
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .feature-card {
+    padding: 32px 28px; border-radius: var(--radius);
+    background: var(--bg-card); border: 1px solid var(--border-glass);
+    transition: all 0.35s cubic-bezier(0.16,1,0.3,1);
+  }
+  .feature-card:hover { transform: translateY(-4px); border-color: rgba(99,102,241,0.25); box-shadow: 0 12px 40px rgba(0,0,0,0.3); }
+  .feature-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; margin-bottom: 20px;
+  }
+  .feature-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; }
+  .feature-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; }
+
+  /* FAQ */
+  .faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+  .faq-item {
+    border-radius: 14px; overflow: hidden;
+    background: var(--bg-card); border: 1px solid var(--border-glass);
+    transition: all 0.3s;
+  }
+  .faq-item.open { border-color: rgba(99,102,241,0.3); }
+  .faq-q {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 24px; cursor: pointer; user-select: none;
+    font-size: 1rem; font-weight: 600;
+  }
+  .faq-q:hover { color: var(--accent-purple); }
+  .faq-a { padding: 0 24px 20px; color: var(--text-secondary); font-size: 0.95rem; line-height: 1.8; display: none; }
+  .faq-item.open .faq-a { display: block; }
+  .faq-arrow { transition: transform 0.3s; font-size: 0.8rem; color: var(--text-muted); }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+  /* Download section */
+  .download-section {
+    text-align: center; padding: 80px 32px;
+    background: linear-gradient(180deg, transparent 0%, rgba(99,102,241,0.06) 100%);
+  }
+  .download-section h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 12px; }
+  .download-section p { color: var(--text-secondary); margin-bottom: 36px; }
+
+  /* Footer */
+  .footer {
+    text-align: center; padding: 40px 32px;
+    border-top: 1px solid var(--border-glass);
+    color: var(--text-muted); font-size: 0.85rem;
+  }
+  .footer a { color: var(--accent-purple); text-decoration: none; }
+
+  /* Glow effects */
+  .bg-glow {
+    position: fixed; border-radius: 50%; filter: blur(120px);
+    pointer-events: none; z-index: 0; opacity: 0.5;
+  }
+  .bg-glow-1 { width: 600px; height: 600px; top: -200px; left: -100px; background: rgba(99,102,241,0.15); }
+  .bg-glow-2 { width: 500px; height: 500px; bottom: -150px; right: -100px; background: rgba(139,92,246,0.12); }
+  .bg-glow-3 { width: 400px; height: 400px; top: 50%; left: 50%; transform: translate(-50%,-50%); background: rgba(16,185,129,0.08); }
+
+  @media (max-width: 768px) {
+    .navbar-inner { padding: 0 16px; }
+    .nav-links { display: none; }
+    .section { padding: 60px 16px; }
+    .hero { padding: 120px 16px 60px; }
+    .btn-group { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+<div class="bg-glow bg-glow-3"></div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="./" class="logo">
+      <span class="logo-icon">📖</span> OLIBLE
+    </a>
+    <ul class="nav-links">
+      <li><a href="./">← 返回导航</a></li>
+      <li><a href="#features">功能特点</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#download">下载入口</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-badge"><span class="dot"></span> 永久免费 · 开源维护 · 无广告</div>
+  <p class="subtitle">OLIB 开源图书</p>
+  <h1>Z-Library 电子书<br>无限下载器</h1>
+  <p>本地极速检索，多格式一键获取，助你轻松探索全球海量知识财富。<br>界面简洁，无次数限制，开启自由阅读新体验！</p>
+  <div class="btn-group">
+    <a href="#download" class="btn-primary">⬇ 立即下载客户端</a>
+    <a href="#introduction" class="btn-secondary">📖 了解更多</a>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="section" id="introduction">
+  <div class="section-header">
+    <span class="section-tag">📖 网站介绍</span>
+    <h2>关于 OLIBLE 开源图书</h2>
+    <p>由 B站UP主 @拾壹0x7F 开发并开源的免费电子书搜索下载工具</p>
+  </div>
+  <div style="max-width:900px;margin:0 auto;">
+    <div style="padding:28px 32px;border-radius:var(--radius);background:var(--bg-card);border:1px solid var(--border-glass);margin-bottom:20px;">
+      <p style="color:var(--text-secondary);line-height:1.9;font-size:0.98rem;">
+        OLIBLE 开放图书是一款专为 PC 端 Windows 用户打造的免费电子书搜索下载工具。该工具通过内置通道直接对接 Z-Library 海量图书资源库，让用户<strong style="color:var(--text-primary);">无需注册账号、无需科学上网</strong>，也无需支付任何费用，即可在本地电脑上快速检索和下载全球范围内的电子书资源。
+      </p>
+    </div>
+    <div style="padding:28px 32px;border-radius:var(--radius);background:var(--bg-card);border:1px solid var(--border-glass);">
+      <p style="color:var(--text-secondary);line-height:1.9;font-size:0.98rem;">
+        自 2024 年底上线以来，OLIBLE 凭借"<strong style="color:var(--accent-green);">永久免费、无广告、持续更新</strong>"的承诺在开源社区迅速积累了大量用户，其 GitHub 开源仓库也获得了广泛关注。软件支持 EPUB、PDF、MOBI、AZW3、TXT 等多种主流电子书格式下载，用户下载后可直接导入手机、平板、Kindle 或各类阅读软件中使用。开发者明确宣布该工具将<strong style="color:var(--text-primary);">长期免费维护</strong>，并持续进行功能优化与版本迭代。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section" id="features" style="background:rgba(0,0,0,0.15);">
+  <div class="section-header">
+    <span class="section-tag">⚡ 功能特点</span>
+    <h2>为什么选择 OLIBLE？</h2>
+    <p>三大核心优势，打造极致下载体验</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon" style="background:rgba(99,102,241,0.12);color:var(--accent-blue);">🔍</div>
+      <h3>极速搜索多维检索</h3>
+      <p>支持通过书名、作者名、ISBN 号等多种维度进行检索，搜索结果毫秒级响应。用户还可以根据需求调整关键词精准度、使用同义词替换或切换繁体字进行搜索，以提升找到目标书籍的概率。每条搜索结果都会详细列出出版年份、作者、文件大小、格式类型等关键信息。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:rgba(16,185,129,0.12);color:var(--accent-green);">⬇</div>
+      <h3>一键下载多格式支持</h3>
+      <p>用户可通过右键菜单或点击下载按钮两种方式灵活获取书籍，操作方式简单直观。软件支持 EPUB、PDF、MOBI、AZW3、TXT 等市面上主流的电子书格式，下载完成后可直接在本地阅读，也能轻松导入 Calibre、Kindle、KOReader 等各类阅读设备与软件中。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:rgba(245,158,11,0.12);color:var(--accent-yellow);">⚙️</div>
+      <h3>自定义管理界面优化</h3>
+      <p>OLIBLE 允许用户自由设置书籍的本地保存路径，支持多级目录分类管理，方便用户按个人习惯整理电子书库。软件提供深色与浅色两种界面主题，用户可根据使用环境和个人偏好自由切换。此外，软件还具备智能去重引擎，能够自动识别并过滤重复资源。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="section-header">
+    <span class="section-tag">❓ 常见问题</span>
+    <h2>FAQ · 遇到问题？</h2>
+    <p>以下是最常遇到的问题和解决方案</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-q">
+        <span>⚠️ 为什么 Windows 安全中心会提示 OLIBLE 存在病毒威胁？</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">
+        由于 OLIBLE 并非通过微软官方应用商店分发，Windows Defender 可能会将其识别为潜在威胁。该软件本身已通过 VirusTotal 安全检测，确认无恶意代码。若遇到报毒提示，可在 Windows 安全中心中选择"允许此应用"，或暂时关闭实时保护后重新运行。安装其他第三方杀毒软件的用户通常不会遇到此类误报。
+      </div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-q">
+        <span>🔍 搜索书籍时找不到想要的结果怎么办？</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">
+        建议尝试以下方法：首先调整关键词，使用更精准的搜索词或同义词替换；其次检查搜索语言设置，繁体字书籍需切换为繁体中文进行检索；还可以在设置页面中适当增加单次展示数量（默认 50 本），以扩大检索范围。此外，部分冷门书籍可能尚未收录，可隔段时间再次尝试。
+      </div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-q">
+        <span>🐢 下载速度较慢或下载失败该如何处理？</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">
+        可进入软件设置页面尝试开启"加速模式"，该功能在部分网络环境下能显著提升下载速度。同时建议关闭代理工具或 VPN，因为 OLIBLE 采用直连通道，开启代理反而可能导致连接异常。若问题持续，可检查本地网络稳定性，或更换其他时间段重试。
+      </div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-q">
+        <span>📂 下载的书籍默认保存在哪里？如何更改存储位置？</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">
+        软件默认会在程序所在文件夹下自动创建一个名为 "download" 的子文件夹用于存放下载的电子书。用户可在设置页面中手动指定新的保存路径，建议提前设置好便于管理的目录结构，以便后续快速查找和整理已下载的图书资源。
+      </div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-q">
+        <span>🖥️ OLIBLE 是否支持 Mac 或 Linux 系统？</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">
+        目前 OLIBLE 主要提供 Windows 版本的单文件可执行程序（.exe 格式），暂未有官方发布的 Mac 或 Linux 原生版本。Mac 和 Linux 用户可关注开发者在 GitHub 上的开源项目动态，或尝试通过虚拟机、Wine 等兼容层方案运行 Windows 版本。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Download -->
+<section class="download-section" id="download">
+  <span class="section-tag">🚀 下载入口</span>
+  <h2>立即获取 OLIBLE</h2>
+  <p>选择最适合你的方式，开启自由阅读之旅</p>
+  <div class="btn-group">
+    <a href="https://pan.quark.cn/s/23da72b910d3" target="_blank" rel="noopener" class="btn-primary">
+      ⬇ 夸克网盘下载（客户端）
+    </a>
+    <a href="./#zlib" class="btn-secondary">
+      🌐 在线访问 Z-Library 镜像
+    </a>
+  </div>
+  <p style="margin-top:24px;color:var(--text-muted);font-size:0.85rem;">
+    ⚠️ 建议下载客户端以防域名丢失，随时随地开启快乐模式
+  </p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>OLIBLE 开源图书 &copy; 2024-2026 | <a href="./">返回 一应导航</a></p>
+  <p style="margin-top:8px;">开发者：B站UP主 <a href="https://space.bilibili.com/" target="_blank">@拾壹0x7F</a> | 永久免费 · 开源维护</p>
+</footer>
+
+<script>
+function toggleFaq(el) {
+  const isOpen = el.classList.contains('open');
+  // Close all
+  document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('open'));
+  // Toggle current
+  if (!isOpen) el.classList.add('open');
+}
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>

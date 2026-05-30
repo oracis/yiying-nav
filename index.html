@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一应导航 · 一站式资源入口</title>
+  <meta name="description" content="Z-Library 访问工具、电子书、APP、游戏、软件、教程一站式导航">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Noto Sans SC',sans-serif; background:#0f0f1a; color:#e0e0f0; min-height:100vh; overflow-x:hidden; }
+    .bg-g { position:fixed; border-radius:50%; filter:blur(120px); opacity:0.1; pointer-events:none; z-index:0; }
+    .bg-g1 { width:600px; height:600px; background:#165DFF; top:-200px; left:-100px; }
+    .bg-g2 { width:500px; height:500px; background:#8b5cf6; bottom:-150px; right:-100px; }
+    .navbar { position:fixed; top:0; left:0; right:0; z-index:100; background:rgba(15,15,26,0.85); backdrop-filter:blur(20px) saturate(180%); border-bottom:1px solid rgba(255,255,255,0.08); }
+    .navbar-inner { max-width:1280px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:0 24px; height:64px; }
+    .logo { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.1rem; color:#e0e0f0; text-decoration:none; }
+    .hero { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:80px 24px 40px; position:relative; z-index:1; }
+    .hero h1 { font-size:clamp(2rem,5vw,3.2rem); font-weight:900; margin-bottom:12px; background:linear-gradient(135deg,#e0e0f5,#8b5cf6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .hero .sub { color:#a0a0b8; font-size:1.1rem; margin-bottom:48px; }
+    .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; max-width:960px; width:100%; margin:0 auto 40px; }
+    .hub-card { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:36px 20px; border-radius:20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); text-decoration:none; transition:all 0.35s cubic-bezier(0.16,1,0.3,1); position:relative; overflow:hidden; }
+    .hub-card::before { content:''; position:absolute; inset:0; background:radial-gradient(circle at 50% 0%, var(--accent,#165DFF) 0%, transparent 70%); opacity:0; transition:opacity 0.35s; pointer-events:none; }
+    .hub-card:hover { transform:translateY(-8px) scale(1.04); box-shadow:0 24px 48px rgba(0,0,0,0.35); }
+    .hub-card:hover::before { opacity:0.08; }
+    .hub-card:hover { border-color:var(--accent,#165DFF); }
+    .hub-icon { font-size:2.5rem; margin-bottom:14px; position:relative; z-index:1; }
+    .hub-title { font-size:1.05rem; font-weight:800; color:#f0f0f5; position:relative; z-index:1; }
+    .hub-desc { font-size:0.78rem; color:#6b6b80; margin-top:6px; position:relative; z-index:1; }
+    .quick-links { max-width:960px; width:100%; margin:0 auto; position:relative; z-index:1; }
+    .quick-links h2 { font-size:1.1rem; font-weight:700; margin-bottom:16px; color:#a0a0b8; text-align:center; }
+    .link-row { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .link-pill { padding:10px 20px; border-radius:100px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#a0a0b8; text-decoration:none; font-size:0.85rem; transition:all 0.2s; }
+    .link-pill:hover { border-color:rgba(255,255,255,0.2); color:#e0e0f0; }
+    .footer { text-align:center; padding:40px 24px; border-top:1px solid rgba(255,255,255,0.08); color:#6b6b80; font-size:0.85rem; position:relative; z-index:1; }
+    @media (max-width:768px) {
+      .card-grid { grid-template-columns:repeat(2,1fr); gap:12px; }
+      .hub-card { padding:28px 14px; }
+      .hero { padding:100px 16px 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-g bg-g1"></div><div class="bg-g bg-g2"></div>
+  <nav class="navbar"><div class="navbar-inner"><a href="./" class="logo"><span style="font-size:1.4rem">📚</span> 一应导航</a></div></nav>
+
+  <section class="hero">
+    <h1>一应导航 · 一站式资源入口</h1>
+    <p class="sub">Z-Library 工具 · 电子书 · APP · 游戏软件 · 外部导航</p>
+
+    <div class="card-grid">
+      <a href="tools.html" class="hub-card" style="--accent:#165DFF;">
+        <span class="hub-icon">🔧</span>
+        <span class="hub-title">Z站访问工具</span>
+        <span class="hub-desc">客户端 · 镜像 · FAQ</span>
+      </a>
+      <a href="ebooks.html" class="hub-card" style="--accent:#f59e0b;">
+        <span class="hub-icon">📚</span>
+        <span class="hub-title">电子书图书馆</span>
+        <span class="hub-desc">教材 · 小说 · 传记</span>
+      </a>
+      <a href="apps.html" class="hub-card" style="--accent:#ec4899;">
+        <span class="hub-icon">📱</span>
+        <span class="hub-title">APP 应用库</span>
+        <span class="hub-desc">动漫 · 影视 · 音乐</span>
+      </a>
+      <a href="resource.html" class="hub-card" style="--accent:#f97316;">
+        <span class="hub-icon">🎮</span>
+        <span class="hub-title">资源百宝箱</span>
+        <span class="hub-desc">游戏 · 软件 · 编程</span>
+      </a>
+      <a href="nav.html" class="hub-card" style="--accent:#06b6d4;">
+        <span class="hub-icon">🗺️</span>
+        <span class="hub-title">导航大全</span>
+        <span class="hub-desc">AI · 影视 · 副业</span>
+      </a>
+    </div>
+
+    <div class="quick-links">
+      <h2>⚡ Z-Library 快捷入口</h2>
+      <div class="link-row">
+        <a href="https://z-lib.io/" target="_blank" class="link-pill">🔗 主镜像 z-lib.io</a>
+        <a href="https://z-lib.gl/" target="_blank" class="link-pill">🔗 备用镜像 z-lib.gl</a>
+        <a href="https://z-library.sk/" target="_blank" class="link-pill">🌐 官网 z-library.sk</a>
+        <a href="tools.html" class="link-pill">🔧 更多工具 →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><p>一应导航 &copy; 2026 · 资源均来源于网络，仅供学习交流</p></footer>
+</body>
+</html>
