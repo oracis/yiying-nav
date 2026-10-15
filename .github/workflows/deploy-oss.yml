@@ -1,0 +1,78 @@
+name: Deploy to Aliyun OSS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # AK/SK 是 RAM 子账号凭据，权限限yiying-nav-hk 单桶
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install oss2
+
+      - name: Upload site files to OSS
+        # 这个站是「仓库根目录 = 站点根目录」，不能直接 --dir .
+        # （会把 README/.github 之类也传上去）。这里显式列出要发布的文件。
+        #
+        # 注意 deploy_oss.py 的 --file 用 os.path.basename() 做 object key，
+        # 所以 --file favicon/x.png 传上去是 /x.png 而不是 /favicon/x.png。
+        # 因此图标统一用 --file逐个传，HTML 里引用的就是根路径 /icon-32.png 这种。
+        run: |
+          python scripts/deploy_oss.py \
+            --file index.html \
+            --file nav.html \
+            --file apps.html \
+            --file ebooks.html \
+            --file olib.html \
+            --file resource.html \
+            --file tools.html \
+            --file shared.css \
+            --file data.js \
+            --file data.json \
+            --file favicon/favicon.svg \
+            --file favicon/favicon.ico \
+            --file favicon/apple-touch-icon.png \
+            --file favicon/icon-16.png \
+            --file favicon/icon-32.png \
+            --file favicon/icon-48.png \
+            --file favicon/icon-64.png \
+            --file favicon/icon-128.png \
+            --file favicon/icon-192.png \
+            --file favicon/icon-512.png
+        env:
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION }}
+
+      - name: Verify
+        run: python scripts/deploy_oss.py --verify
+        env:
+          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION }}
+
+      - name: Verify all pages and favicon reachable
+        # 7 个页面都是独立入口，任何一个 404 都会表现为「某个标签页没图标」
+        run: |
+          base="https://${OSS_BUCKET}.oss-${OSS_REGION}.aliyuncs.com"
+          fail=0
+          for p in /index.html /nav.html /apps.html /ebooks.html /olib.html \
+                   /resource.html /tools.html /shared.css /data.js \
+                   /favicon.svg /favicon.ico /icon-32.png /apple-touch-icon.png; do
+            code=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code}' "$base$p")
+            printf '%-28s %s\n' "$p" "$code"
+            [ "$code" = "200" ] || fail=1
+          done
+          [ $fail -eq 0 ] || { echo "ERROR: 有资源不可达"; exit 1; }
+        env:
+          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION }}
